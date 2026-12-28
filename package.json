@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Local Russian and English voice input for DeepSeek Harness, powered by TinyASR",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",
@@ -44,6 +44,7 @@
     "locale",
     "scripts",
     "tests",
+    "docs",
     "icon.svg",
     "cordis.patch.yml",
     "index.json",
@@ -67,9 +68,10 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check:client": "node scripts/check-client.mjs",
+    "check:i18n": "node scripts/check-localization.mjs",
     "verify:assets": "node scripts/verify-assets.mjs",
     "test": "node tests/provider-smoke.mjs",
-    "check": "npm run build && npm run check:client && npm run verify:assets && npm test",
+    "check": "npm run build && npm run check:client && npm run check:i18n && npm run verify:assets && npm test",
     "prepack": "npm run check"
   },
   "engines": {

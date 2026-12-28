@@ -69,7 +69,7 @@ Silence or noise without speech reports **“No speech recognized”**. The firs
 
 ### Settings
 
-Open **Plugins → TinyASR voice input** to choose the recognition language (`auto`, Russian or English), the input device with a live level preview, and to inspect the current provider status. The selection is saved through DSH's speech settings into the active profile.
+Open **Plugins → TinyASR voice input** to choose the recognition language (`auto`, Russian or English), the recording duration (`1`, `2`, `3`, `5` or `10` minutes), the input device with a live level preview, and to inspect the current provider status. Language and microphone are saved through DSH's speech settings into the active profile. The duration is saved in the current browser profile and applies to the next recording.
 
 The default language is `auto`. To pin a language without the UI, set `language` on the `speech-to-text` row in `cordis.patch.yml` (values `auto`, `ru`, `en`) and reconnect/reload the row. When adding a profile override, include the complete config; a partial override replaces the whole `config` and drops required fields:
 
@@ -82,15 +82,17 @@ The default language is `auto`. To pin a language without the UI, set `language`
     language: ru
 ```
 
-### Changing the duration limit
+### Recording duration
 
-The default is **600 seconds (10 minutes)**. Keep these values in sync:
+By default a recording may last **10 minutes**. Choose **Recording duration** in the plugin card: **1, 2, 3, 5 or 10 minutes**. No configuration files need editing for normal use. The choice is stored in the browser profile (`localStorage`, key `dsh.tinyasr-voice.maxDurationSeconds`), applies to the next recording, and immediately drives the visible timer, the auto-stop warning, the auto-stop cutoff and the allowed WAV size.
+
+Deployers can change the maximum available duration by keeping these values in sync:
 
 - `api-speech-to-text.config.maxDurationSeconds` — remote and UI timer limit (default `600`);
 - `tinyasr-voice.config.maxDurationSeconds` — worker limit (default `600`);
 - `api-speech-to-text.config.maxAudioBytes` — must be at least `maxDurationSeconds * 32000 + 44` (default `20971520`, 20 MiB).
 
-The timer and warning read the Remote catalog automatically, and the worker reads its own configured limit. Longer recordings stay in browser and Host memory and travel as one base64 request, so raise the limit with care.
+The timer and warning read the Remote catalog automatically, and the worker reads its own configured limit. If the browser preference exceeds the configured maximum, the effective limit is clamped to the catalog maximum. Longer recordings stay in browser and Host memory and travel as one base64 request, so raise the hardware limit with care.
 
 ### Updating
 
@@ -112,14 +114,16 @@ The layout follows DSH package conventions: authored runtime files in `src/`, bu
 |---|---|
 | [`src/index.js`](src/index.js) | Host provider `tinyasr-local` for `ctx.speechToText`: provider registration, queue, cancellation, idle release, configured duration. |
 | [`src/worker.js`](src/worker.js) | Node.js `worker_threads` bridge to the TinyASR C/WebAssembly API: model loading, `tinylid_detect`/`tinylid_predict`, `tinyasr_file_*`, WAV validation, silence padding. |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modified MIT fork of DSH's `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1 client: timer, 30-second warning, auto-stop notice, EN/RU strings, settings keyed to this plugin. |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modified MIT fork of DSH's `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1 client: timer, 30-second warning, auto-stop notice, recording-duration selector (1/2/3/5/10 min, persisted per browser profile), eight-language strings, settings keyed to this plugin. |
 | [`lib/`](lib/) | Build output of `npm run build`; committed so Git/npm installations work without a build step. Package exports point here. |
 | [`cordis.patch.yml`](cordis.patch.yml) | Registers the provider and wires the shipped `speech-to-text`, `api-speech-to-text` hosts plus this bundle's client. The stock `ui-voice-input` row is replaced by this plugin's timer-aware client. |
 | [`models/`](models/) | Pinned TinyASR `en-ru-uk` INT4 pack, Silero VAD, `tinypar`, `tinylid` (gzip files, verified SHA-256). |
 | [`runtime/`](runtime/) | Unmodified upstream TinyASR 10 WebAssembly builds (SIMD relaxed and SIMD fallback). |
 | [`locale/*.json`](locale/) | Plugin Manager title and description in all eight DSH languages: `en`, `ru`, `zh`, `ja`, `es`, `fr`, `de`, `pt`. |
+| [`docs/`](docs/) | Plugin preview image (`preview.webp`) and localized one-image detail documents referenced by `meta.detail`. |
 | [`scripts/build.mjs`](scripts/build.mjs) | Copies `src/*` to `lib/*` and checks that the client module id matches the package name. |
 | [`scripts/check-client.mjs`](scripts/check-client.mjs) | Static contract checks for the client fork markers and built artifact freshness. |
+| [`scripts/check-localization.mjs`](scripts/check-localization.mjs) | Validates the eight locale files, eight README translations, language switchers and single-image detail documents. |
 | [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | Verifies SHA-256 of all model and WASM files. |
 | [`scripts/transcribe.mjs`](scripts/transcribe.mjs) | CLI diagnostic using the same `lib/worker.js` as the provider. |
 | [`tests/provider-smoke.mjs`](tests/provider-smoke.mjs) | Reproducible tests with synthetic RU/EN fixtures (long and short phrases), queueing, idle release and cancellation. |
@@ -137,7 +141,7 @@ npm run check
 npm pack
 ```
 
-`npm run check` runs the build, client fork contract checks, asset checksum verification and provider smoke tests. To diagnose a recording directly:
+`npm run check` runs the build, client fork contract checks, localization/preview checks, asset checksum verification and provider smoke tests. To diagnose a recording directly:
 
 ```bash
 node scripts/transcribe.mjs /absolute/path/recording.wav auto
@@ -148,7 +152,7 @@ The input must be canonical 16 kHz mono PCM16 WAV. The tests verify: Russian and
 ## Limitations
 
 - **TinyASR is ASR, not TTS.** Neither the model nor `dkaraush/tinyasr` can read text aloud. DSH has a separate **Read aloud** feature using DeepSeek TTS, unrelated to this plugin.
-- A single recording is limited to **10 minutes** by default. At the limit the current recording stops with a prior warning and a post-stop notice; to continue, record another fragment and it will be inserted at the cursor. The limit is configurable as described above.
+- A single recording uses the duration selected in the plugin card (**1, 2, 3, 5 or 10 minutes; default 10**). At the chosen limit the current recording stops with a prior warning and a post-stop notice; to continue, record another fragment and it will be inserted at the cursor. The server-side maximum is configurable as described above.
 - Switching away from the DSH window or hiding the tab cancels an active recording without a message. Finish dictation before switching apps.
 - Timer, warning, notice, settings and plugin-card strings are localized for all eight DSH UI languages: English, Russian, Simplified Chinese, Japanese, Spanish, French, German and Portuguese. Host error diagnostics from the TinyASR provider are written in Russian and appear under the localized failure prefix.
 - The plugin uses experimental DSH 0.4.0-rc.1 packages and a compiled client fork. A DSH upgrade requires updating the fork and re-running the checks; `engines.dsh` deliberately prevents an unverified 0.5+ install.

@@ -20,6 +20,15 @@ const required = [
   'role:`timer`',
   'remainingSeconds<=30',
   'finish(true)',
+  'DURATION_STORAGE_KEY="dsh.tinyasr-voice.maxDurationSeconds"',
+  'DURATION_OPTIONS=[60,120,180,300,600]',
+  'function readRecordingDuration()',
+  'function saveRecordingDuration(value)',
+  'maxDurationSeconds:effectiveDuration',
+  'maxAudioBytes:Math.min(catalog.maxAudioBytes,Math.ceil(effectiveDuration*32000+44))',
+  'value:durationSeconds',
+  'props.t(`durationTitle`)',
+  'props.t(`durationMinutes`,{minutes:seconds/60})',
   't(`recordingAutoStopped`)',
   'recordingWarning:`Auto-stop in {remaining}`',
   'recordingWarning:`Автостоп через {remaining}`',
@@ -48,6 +57,11 @@ if (!built.includes(`id:\`${pkg.name}\``)) throw new Error('Client module id doe
 if (!source.includes(`id:\`${pkg.name}\``)) throw new Error('Client source id does not match package name');
 if ((built.match(/recordingAutoStopped/g) ?? []).length < 9) {
   throw new Error('Client fork must contain auto-stop strings for all eight DSH locales plus the component usage');
+}
+for (const key of ['durationTitle', 'durationMinutes', 'durationHint']) {
+  if ((built.match(new RegExp(key, 'g')) ?? []).length < 9) {
+    throw new Error(`Client fork must localize ${key} for all eight DSH locales plus the settings control`);
+  }
 }
 
 for (const file of ['lib/index.js', 'lib/worker.js', 'lib/voice-ui.client.js']) {

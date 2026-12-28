@@ -69,7 +69,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 
 ### 設定
 
-**Plugins → TinyASR voice input** を開いて、認識言語（`auto`、ロシア語、英語）、ライブレベルプレビュー付きの入力デバイスを選択し、現在のプロバイダーの状態を確認できます。選択内容は DSH の音声設定を通じてアクティブなプロファイルに保存されます。
+**Plugins → TinyASR voice input** を開いて、認識言語（`auto`、ロシア語、英語）、録音時間（`1`、`2`、`3`、`5` または `10` 分）、ライブレベルプレビュー付きの入力デバイスを選択し、現在のプロバイダーの状態を確認できます。言語とマイクは DSH の音声設定を通じてアクティブなプロファイルに保存されます。録音時間は現在のブラウザープロファイルに保存され、次の録音に適用されます。
 
 デフォルトの言語は `auto` です。UI を使わずに言語を固定するには、`cordis.patch.yml` の `speech-to-text` 行に `language` を設定し（値は `auto`、`ru`、`en`）、その行を再接続/再読み込みします。プロファイルのオーバーライドを追加する場合は、完全な設定を含めてください。部分的なオーバーライドは `config` 全体を置き換え、必須フィールドを失わせます：
 
@@ -82,15 +82,17 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
     language: ru
 ```
 
-### 録音の上限時間を変更する
+### 録音時間
 
-デフォルトは **600 秒（10 分）** です。次の値は同期させてください：
+デフォルトでは、1 回の録音は最長 **10 分**です。プラグインカードで **Recording duration** を選択します：**1、2、3、5、または 10 分**。通常の使用では設定ファイルを編集する必要はありません。選択内容はブラウザープロファイル（`localStorage`、キー `dsh.tinyasr-voice.maxDurationSeconds`）に保存され、次の録音に適用されるとともに、表示されるタイマー、自動停止の警告、自動停止の打ち切り、許容される WAV サイズを即座に制御します。
+
+デプロイ担当者は、次の値を同期させることで利用可能な最大録音時間を変更できます：
 
 - `api-speech-to-text.config.maxDurationSeconds` — リモートおよび UI タイマーの上限（デフォルト `600`）；
 - `tinyasr-voice.config.maxDurationSeconds` — ワーカーの上限（デフォルト `600`）；
 - `api-speech-to-text.config.maxAudioBytes` — 少なくとも `maxDurationSeconds * 32000 + 44` である必要があります（デフォルト `20971520`、20 MiB）。
 
-タイマーと警告は Remote カタログを自動的に読み取り、ワーカーは自身に設定された上限を読み取ります。より長い録音はブラウザーと Host のメモリに保持され、1 つの base64 リクエストとして送信されるため、上限を引き上げる際は注意してください。
+タイマーと警告は Remote カタログを自動的に読み取り、ワーカーは自身に設定された上限を読み取ります。ブラウザーの設定値が設定済みの最大値を超える場合、有効な上限はカタログの最大値に制限（クランプ）されます。より長い録音はブラウザーと Host のメモリに保持され、1 つの base64 リクエストとして送信されるため、ハードウェアの上限を引き上げる際は注意してください。
 
 ### 更新
 
@@ -112,14 +114,16 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 |---|---|
 | [`src/index.js`](src/index.js) | `ctx.speechToText` 用のホストプロバイダー `tinyasr-local`：プロバイダー登録、キュー、キャンセル、アイドル時の解放、設定された時間。 |
 | [`src/worker.js`](src/worker.js) | TinyASR C/WebAssembly API への Node.js `worker_threads` ブリッジ：モデルの読み込み、`tinylid_detect`/`tinylid_predict`、`tinyasr_file_*`、WAV 検証、無音パディング。 |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | DSH の `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1 クライアントの改変 MIT フォーク：タイマー、30 秒の警告、自動停止の通知、EN/RU 文字列、このプラグインにキー付けされた設定。 |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | DSH の `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1 クライアントの改変 MIT フォーク：タイマー、30 秒の警告、自動停止の通知、録音時間セレクター（1/2/3/5/10 分、ブラウザープロファイルごとに永続化）、8 言語の文字列、このプラグインにキー付けされた設定。 |
 | [`lib/`](lib/) | `npm run build` のビルド出力。ビルド手順なしで Git/npm からのインストールが動作するようコミットされています。パッケージのエクスポートはここを指します。 |
 | [`cordis.patch.yml`](cordis.patch.yml) | プロバイダーを登録し、同梱の `speech-to-text` と `api-speech-to-text` のホスト、およびこのバンドルのクライアントを接続します。標準の `ui-voice-input` 行は、このプラグインのタイマー対応クライアントに置き換えられます。 |
 | [`models/`](models/) | 固定バージョンの TinyASR `en-ru-uk` INT4 パック、Silero VAD、`tinypar`、`tinylid`（gzip ファイル、SHA-256 検証済み）。 |
 | [`runtime/`](runtime/) | 未変更の上流 TinyASR 10 WebAssembly ビルド（SIMD relaxed と SIMD fallback）。 |
 | [`locale/*.json`](locale/) | プラグインマネージャーのすべての 8 つの DSH 言語でのタイトルと説明：`en`、`ru`、`zh`、`ja`、`es`、`fr`、`de`、`pt`。 |
+| [`docs/`](docs/) | プラグインのプレビュー画像（`preview.webp`）と、`meta.detail` から参照されるローカライズされた 1 画像の詳細ドキュメント。 |
 | [`scripts/build.mjs`](scripts/build.mjs) | `src/*` を `lib/*` にコピーし、クライアントモジュールの id がパッケージ名と一致することを確認します。 |
 | [`scripts/check-client.mjs`](scripts/check-client.mjs) | クライアントフォークのマーカーとビルド成果物の鮮度を確認する静的コントラクトチェック。 |
+| [`scripts/check-localization.mjs`](scripts/check-localization.mjs) | 8 つの locale ファイル、8 つの README 翻訳、言語スイッチャー、1 画像の詳細ドキュメントを検証します。 |
 | [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | すべてのモデルファイルと WASM ファイルの SHA-256 を検証します。 |
 | [`scripts/transcribe.mjs`](scripts/transcribe.mjs) | プロバイダーと同じ `lib/worker.js` を使用する CLI 診断ツール。 |
 | [`tests/provider-smoke.mjs`](tests/provider-smoke.mjs) | 合成 RU/EN フィクスチャ（長いフレーズと短いフレーズ）、キューイング、アイドル時の解放、キャンセルを対象とした再現可能なテスト。 |
@@ -137,7 +141,7 @@ npm run check
 npm pack
 ```
 
-`npm run check` は、ビルド、クライアントフォークのコントラクトチェック、アセットのチェックサム検証、プロバイダーのスモークテストを実行します。録音を直接診断するには：
+`npm run check` は、ビルド、クライアントフォークのコントラクトチェック、ローカライズ/プレビューのチェック、アセットのチェックサム検証、プロバイダーのスモークテストを実行します。録音を直接診断するには：
 
 ```bash
 node scripts/transcribe.mjs /absolute/path/recording.wav auto
@@ -148,7 +152,7 @@ node scripts/transcribe.mjs /absolute/path/recording.wav auto
 ## 制限事項
 
 - **TinyASR は ASR であり、TTS ではありません。** モデルも `dkaraush/tinyasr` もテキストを音読することはできません。DSH には DeepSeek TTS を使用する別の **Read aloud** 機能があり、このプラグインとは無関係です。
-- 1 回の録音はデフォルトで **10 分**に制限されています。上限に達すると、事前の警告と停止後の通知とともに現在の録音が停止します。続けるには別の断片を録音すると、カーソル位置に挿入されます。上限は上記のとおり設定できます。
+- 1 回の録音は、プラグインカードで選択した時間（**1、2、3、5、または 10 分。デフォルトは 10 分**）を使用します。選択した上限に達すると、事前の警告と停止後の通知とともに現在の録音が停止します。続けるには別の断片を録音すると、カーソル位置に挿入されます。サーバー側の最大値は上記のとおり設定できます。
 - DSH のウィンドウから別のアプリに切り替えたり、タブを隠したりすると、アクティブな録音はメッセージなしでキャンセルされます。アプリを切り替える前に音声入力を終えてください。
 - タイマー、警告、通知、設定、プラグインカードの文字列は、DSH の 8 つの UI 言語すべて（英語、ロシア語、簡体字中国語、日本語、スペイン語、フランス語、ドイツ語、ポルトガル語）向けにローカライズされています。TinyASR プロバイダーからのホストエラー診断はロシア語で書かれており、ローカライズされた失敗プレフィックスの下に表示されます。
 - このプラグインは実験的な DSH 0.4.0-rc.1 パッケージとコンパイル済みのクライアントフォークを使用しています。DSH をアップグレードするには、フォークを更新してチェックを再実行する必要があります。`engines.dsh` は、検証されていない 0.5+ へのインストールを意図的に防ぎます。

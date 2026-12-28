@@ -69,7 +69,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 
 ### 设置
 
-打开 **Plugins → TinyASR voice input** 以选择识别语言（`auto`、俄语或英语）、带有实时电平预览的输入设备，并查看当前提供程序状态。选择会通过 DSH 的语音设置保存到当前配置档案中。
+打开 **Plugins → TinyASR voice input** 以选择识别语言（`auto`、俄语或英语）、录音时长（`1`、`2`、`3`、`5` 或 `10` 分钟）、带有实时电平预览的输入设备，并查看当前提供程序状态。语言和麦克风会通过 DSH 的语音设置保存到当前配置档案中。时长保存在当前浏览器配置档案中，并应用于下一次录音。
 
 默认语言为 `auto`。若要在不使用 UI 的情况下固定语言，请在 `cordis.patch.yml` 的 `speech-to-text` 行上设置 `language`（取值为 `auto`、`ru`、`en`），然后重新连接/重新加载该行。添加配置档案覆盖项时，请包含完整配置；部分覆盖会替换整个 `config` 并丢失必需字段：
 
@@ -82,15 +82,17 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
     language: ru
 ```
 
-### 更改时长限制
+### 录音时长
 
-默认值为 **600 秒（10 分钟）**。请保持以下各项一致：
+默认情况下，一段录音最长可达 **10 分钟**。在插件卡片中选择 **Recording duration**：**1、2、3、5 或 10 分钟**。正常使用无需编辑配置文件。该选择存储在浏览器配置档案中（`localStorage`，键为 `dsh.tinyasr-voice.maxDurationSeconds`），应用于下一次录音，并立即驱动可见计时器、自动停止警告、自动停止截止点和允许的 WAV 大小。
+
+部署者可以通过保持以下各项一致来更改可用的最大时长：
 
 - `api-speech-to-text.config.maxDurationSeconds` — 远程和 UI 计时器限制（默认 `600`）；
 - `tinyasr-voice.config.maxDurationSeconds` — worker 限制（默认 `600`）；
 - `api-speech-to-text.config.maxAudioBytes` — 必须至少为 `maxDurationSeconds * 32000 + 44`（默认 `20971520`，20 MiB）。
 
-计时器和警告会自动读取 Remote 目录，worker 则读取自身配置的限制。更长的录音会保留在浏览器和 Host 内存中，并作为单个 base64 请求传输，因此请谨慎提高限制。
+计时器和警告会自动读取 Remote 目录，worker 则读取自身配置的限制。如果浏览器偏好设置超过配置的最大值，则有效限制会被限制为目录最大值。更长的录音会保留在浏览器和 Host 内存中，并作为单个 base64 请求传输，因此请谨慎提高硬件限制。
 
 ### 更新
 
@@ -112,14 +114,16 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 |---|---|
 | [`src/index.js`](src/index.js) | 用于 `ctx.speechToText` 的宿主提供程序 `tinyasr-local`：提供程序注册、队列、取消、空闲释放、配置的时长。 |
 | [`src/worker.js`](src/worker.js) | 连接 TinyASR C/WebAssembly API 的 Node.js `worker_threads` 桥接：模型加载、`tinylid_detect`/`tinylid_predict`、`tinyasr_file_*`、WAV 校验、静音填充。 |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | 基于 DSH 的 `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1 客户端的修改版 MIT fork：计时器、30 秒警告、自动停止提示、EN/RU 字符串、按此插件键控的设置。 |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | 基于 DSH 的 `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1 客户端的修改版 MIT fork：计时器、30 秒警告、自动停止提示、录音时长选择器（1/2/3/5/10 分钟，按浏览器配置档案持久化）、八种语言的字符串、按此插件键控的设置。 |
 | [`lib/`](lib/) | `npm run build` 的构建输出；已提交，因此 Git/npm 安装无需构建步骤即可工作。包导出指向此处。 |
 | [`cordis.patch.yml`](cordis.patch.yml) | 注册提供程序，并连接随附的 `speech-to-text`、`api-speech-to-text` 主机以及此捆绑包的客户端。原有的 `ui-voice-input` 行被此插件支持计时器的客户端替换。 |
 | [`models/`](models/) | 固定版本的 TinyASR `en-ru-uk` INT4 包、Silero VAD、`tinypar`、`tinylid`（gzip 文件，已验证 SHA-256）。 |
 | [`runtime/`](runtime/) | 未修改的上游 TinyASR 10 WebAssembly 构建（SIMD relaxed 和 SIMD fallback）。 |
 | [`locale/*.json`](locale/) | 插件管理器中全部八种 DSH 语言的标题与描述：`en`、`ru`、`zh`、`ja`、`es`、`fr`、`de`、`pt`。 |
+| [`docs/`](docs/) | 插件预览图片（`preview.webp`）以及由 `meta.detail` 引用的本地化单图详情文档。 |
 | [`scripts/build.mjs`](scripts/build.mjs) | 将 `src/*` 复制到 `lib/*`，并检查客户端模块 id 是否与包名匹配。 |
 | [`scripts/check-client.mjs`](scripts/check-client.mjs) | 对客户端 fork 标记和构建产物新鲜度的静态契约检查。 |
+| [`scripts/check-localization.mjs`](scripts/check-localization.mjs) | 校验八个 locale 文件、八种 README 翻译、语言切换器和单图详情文档。 |
 | [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | 验证所有模型和 WASM 文件的 SHA-256。 |
 | [`scripts/transcribe.mjs`](scripts/transcribe.mjs) | 使用与提供程序相同的 `lib/worker.js` 的 CLI 诊断工具。 |
 | [`tests/provider-smoke.mjs`](tests/provider-smoke.mjs) | 使用合成 RU/EN 夹具（长短语和短短语）、排队、空闲释放和取消的可复现测试。 |
@@ -137,7 +141,7 @@ npm run check
 npm pack
 ```
 
-`npm run check` 会运行构建、客户端 fork 契约检查、资产校验和验证以及提供程序冒烟测试。要直接诊断一段录音：
+`npm run check` 会运行构建、客户端 fork 契约检查、本地化/预览检查、资产校验和验证以及提供程序冒烟测试。要直接诊断一段录音：
 
 ```bash
 node scripts/transcribe.mjs /absolute/path/recording.wav auto
@@ -148,7 +152,7 @@ node scripts/transcribe.mjs /absolute/path/recording.wav auto
 ## 限制
 
 - **TinyASR 是 ASR，不是 TTS。** 模型和 `dkaraush/tinyasr` 都不能朗读文本。DSH 有单独的 **Read aloud** 功能，使用 DeepSeek TTS，与此插件无关。
-- 单次录音默认限制为 **10 分钟**。达到限制时，当前录音会在事先警告和停止后提示的情况下停止；要继续，请再录一段，它会插入到光标处。限制可按上文所述进行配置。
+- 单次录音使用插件卡片中选择的时长（**1、2、3、5 或 10 分钟；默认 10**）。达到所选限制时，当前录音会在事先警告和停止后提示的情况下停止；要继续，请再录一段，它会插入到光标处。服务器端上限可按上文所述进行配置。
 - 切换到其他 DSH 窗口或隐藏标签页会取消正在进行的录音且不会给出消息。请在切换应用前完成口述。
 - 计时器、警告、提示、设置和插件卡片字符串已针对 DSH 的全部八种 UI 语言进行了本地化：英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语。来自 TinyASR 提供程序的宿主错误诊断以俄语书写，并显示在本地化的失败前缀下。
 - 该插件使用实验性的 DSH 0.4.0-rc.1 包和编译后的客户端 fork。DSH 升级需要更新该 fork 并重新运行检查；`engines.dsh` 有意阻止未经核实的 0.5+ 安装。

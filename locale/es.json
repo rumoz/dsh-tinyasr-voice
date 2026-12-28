@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Entrada de voz TinyASR",
-    "description": "Añade reconocimiento de voz local en ruso e inglés al campo de mensaje de DSH. Pulsa el micrófono junto a Enviar, habla y pulsa el botón cuadrado Detener para insertar texto editable en el borrador. Elige el idioma y el micrófono en la tarjeta del complemento; el idioma se detecta automáticamente de forma predeterminada. Las grabaciones duran hasta 10 minutos, con un cronómetro visible, un aviso 30 segundos antes de la detención automática y un aviso posterior mientras la transcripción hasta el límite se inserta en el borrador. El audio permanece en este ordenador; TinyASR no puede leer texto en voz alta."
+    "description": "Añade reconocimiento de voz local en ruso e inglés al campo de mensaje de DSH. Pulsa el micrófono junto a Enviar, habla y pulsa el botón cuadrado Detener para insertar texto editable en el borrador. Elige el idioma, el micrófono y la duración de grabación (1, 2, 3, 5 o 10 minutos) en la tarjeta del complemento; el idioma se detecta automáticamente de forma predeterminada. Un cronómetro visible, un aviso 30 segundos antes de la detención automática y una notificación posterior dejan claro el límite mientras la transcripción hasta el límite se inserta en el borrador. El audio permanece en este ordenador; TinyASR no puede leer texto en voz alta.",
+    "detail": "docs/DETAIL.es.md"
   }
 }

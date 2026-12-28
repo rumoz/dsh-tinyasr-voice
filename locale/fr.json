@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Saisie vocale TinyASR",
-    "description": "Ajoute la reconnaissance vocale locale en russe et en anglais au champ de message de DSH. Cliquez sur le micro à côté d’Envoyer, parlez, puis cliquez sur le bouton carré Arrêter pour insérer le texte modifiable dans le brouillon. Choisissez la langue et le micro dans la fiche du plugin ; la langue est détectée automatiquement par défaut. Les enregistrements durent jusqu’à 10 minutes, avec un minuteur visible, un avertissement 30 secondes avant l’arrêt automatique, puis une notification tandis que la transcription jusqu’à la limite est insérée dans le brouillon. L’audio reste sur cet ordinateur ; TinyASR ne peut pas lire le texte à voix haute."
+    "description": "Ajoute la reconnaissance vocale locale en russe et en anglais au champ de message de DSH. Cliquez sur le micro à côté d’Envoyer, parlez, puis cliquez sur le bouton carré Arrêter pour insérer le texte modifiable dans le brouillon. Choisissez la langue, le micro et la durée d’enregistrement (1, 2, 3, 5 ou 10 minutes) dans la fiche du plugin ; la langue est détectée automatiquement par défaut. Un minuteur visible, un avertissement 30 secondes avant l’arrêt automatique et une notification après l’arrêt rendent la limite explicite tandis que la transcription jusqu’à la limite est insérée dans le brouillon. L’audio reste sur cet ordinateur ; TinyASR ne peut pas lire le texte à voix haute.",
+    "detail": "docs/DETAIL.fr.md"
   }
 }

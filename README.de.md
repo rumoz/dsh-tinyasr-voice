@@ -69,7 +69,7 @@ Stille oder Geräusche ohne Sprache melden **„Keine Sprache erkannt“**. Die 
 
 ### Einstellungen
 
-Öffnen Sie **Plugins → TinyASR voice input**, um die Erkennungssprache (`auto`, Russisch oder Englisch) und das Eingabegerät mit Live-Pegelvorschau zu wählen und den aktuellen Status des Anbieters zu prüfen. Die Auswahl wird über die Spracheingabe-Einstellungen von DSH im aktiven Profil gespeichert.
+Öffnen Sie **Plugins → TinyASR voice input**, um die Erkennungssprache (`auto`, Russisch oder Englisch), die Aufnahmedauer (`1`, `2`, `3`, `5` oder `10` Minuten), das Eingabegerät mit Live-Pegelvorschau zu wählen und den aktuellen Status des Anbieters zu prüfen. Sprache und Mikrofon werden über die Spracheingabe-Einstellungen von DSH im aktiven Profil gespeichert. Die Dauer wird im aktuellen Browserprofil gespeichert und gilt für die nächste Aufnahme.
 
 Die Standardsprache ist `auto`. Um eine Sprache ohne die UI festzulegen, setzen Sie `language` in der Zeile `speech-to-text` in `cordis.patch.yml` (Werte `auto`, `ru`, `en`) und verbinden Sie die Zeile neu bzw. laden Sie sie neu. Wenn Sie ein Profil-Override hinzufügen, geben Sie die vollständige Konfiguration an; ein Teil-Override ersetzt die gesamte `config` und entfernt erforderliche Felder:
 
@@ -82,15 +82,17 @@ Die Standardsprache ist `auto`. Um eine Sprache ohne die UI festzulegen, setzen 
     language: ru
 ```
 
-### Ändern des Dauerlimits
+### Aufnahmedauer
 
-Der Standardwert ist **600 Sekunden (10 Minuten)**. Halten Sie diese Werte synchron:
+Standardmäßig kann eine Aufnahme **10 Minuten** dauern. Wählen Sie **Aufnahmedauer** in der Plugin-Karte: **1, 2, 3, 5 oder 10 Minuten**. Für die normale Nutzung müssen keine Konfigurationsdateien bearbeitet werden. Die Auswahl wird im Browserprofil gespeichert (`localStorage`, Schlüssel `dsh.tinyasr-voice.maxDurationSeconds`), gilt für die nächste Aufnahme und steuert sofort den sichtbaren Timer, die Auto-Stopp-Warnung, die Auto-Stopp-Grenze und die zulässige WAV-Größe.
+
+Betreiber können die maximal verfügbare Dauer ändern, indem sie diese Werte synchron halten:
 
 - `api-speech-to-text.config.maxDurationSeconds` — Limit für Remote und UI-Timer (Standard `600`);
 - `tinyasr-voice.config.maxDurationSeconds` — Worker-Limit (Standard `600`);
 - `api-speech-to-text.config.maxAudioBytes` — muss mindestens `maxDurationSeconds * 32000 + 44` betragen (Standard `20971520`, 20 MiB).
 
-Timer und Warnung lesen den Remote-Katalog automatisch aus, und der Worker liest sein eigenes konfiguriertes Limit. Längere Aufnahmen bleiben im Speicher von Browser und Host und werden als eine einzige base64-Anfrage übertragen; erhöhen Sie das Limit daher mit Vorsicht.
+Timer und Warnung lesen den Remote-Katalog automatisch aus, und der Worker liest sein eigenes konfiguriertes Limit. Wenn die Browsereinstellung das konfigurierte Maximum überschreitet, wird das wirksame Limit auf das Katalogmaximum begrenzt. Längere Aufnahmen bleiben im Speicher von Browser und Host und werden als eine einzige base64-Anfrage übertragen; erhöhen Sie das Hardwarelimit daher mit Vorsicht.
 
 ### Aktualisierung
 
@@ -112,14 +114,16 @@ Die Struktur folgt den DSH-Paketkonventionen: erstellte Runtime-Dateien in `src/
 |---|---|
 | [`src/index.js`](src/index.js) | Host-Anbieter `tinyasr-local` für `ctx.speechToText`: Anbieterregistrierung, Warteschlange, Abbruch, Freigabe bei Leerlauf, konfigurierte Dauer. |
 | [`src/worker.js`](src/worker.js) | Node.js-`worker_threads`-Brücke zur TinyASR-C/WebAssembly-API: Modellladen, `tinylid_detect`/`tinylid_predict`, `tinyasr_file_*`, WAV-Validierung, Stille-Auffüllung. |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modifizierter MIT-Fork des DSH-Clients `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1: Timer, 30-Sekunden-Warnung, Auto-Stopp-Hinweis, EN/RU-Zeichenketten, auf dieses Plugin abgestimmte Einstellungen. |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modifizierter MIT-Fork des DSH-Clients `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1: Timer, 30-Sekunden-Warnung, Auto-Stopp-Hinweis, Auswahl der Aufnahmedauer (1/2/3/5/10 Min., pro Browserprofil gespeichert), Zeichenketten in acht Sprachen, auf dieses Plugin abgestimmte Einstellungen. |
 | [`lib/`](lib/) | Build-Ausgabe von `npm run build`; eingecheckt, damit Git-/npm-Installationen ohne Build-Schritt funktionieren. Die Paketexporte zeigen hierher. |
 | [`cordis.patch.yml`](cordis.patch.yml) | Registriert den Anbieter und verbindet die mitgelieferten Hosts `speech-to-text` und `api-speech-to-text` sowie den Client dieses Bundles. Die vorhandene `ui-voice-input`-Zeile wird durch den Client dieses Plugins mit Timer-Unterstützung ersetzt. |
 | [`models/`](models/) | Angeheftetes TinyASR-INT4-Paket `en-ru-uk`, Silero VAD, `tinypar`, `tinylid` (gzip-Dateien, SHA-256 verifiziert). |
 | [`runtime/`](runtime/) | Unveränderte TinyASR-10-WebAssembly-Builds (relaxed SIMD und SIMD-Fallback). |
 | [`locale/*.json`](locale/) | Titel und Beschreibung des Plugin-Managers in allen acht DSH-Sprachen: `en`, `ru`, `zh`, `ja`, `es`, `fr`, `de`, `pt`. |
+| [`docs/`](docs/) | Plugin-Vorschaubild (`preview.webp`) und lokalisierte Detaildokumente mit einem Bild, auf die `meta.detail` verweist. |
 | [`scripts/build.mjs`](scripts/build.mjs) | Kopiert `src/*` nach `lib/*` und prüft, ob die Client-Modul-ID mit dem Paketnamen übereinstimmt. |
 | [`scripts/check-client.mjs`](scripts/check-client.mjs) | Statische Vertragsprüfungen für die Fork-Marker des Clients und die Aktualität des Build-Artefakts. |
+| [`scripts/check-localization.mjs`](scripts/check-localization.mjs) | Prüft die acht Locale-Dateien, die acht README-Übersetzungen, die Sprachumschalter und die Detaildokumente mit einem Bild. |
 | [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | Überprüft die SHA-256 aller Modell- und WASM-Dateien. |
 | [`scripts/transcribe.mjs`](scripts/transcribe.mjs) | CLI-Diagnose mit demselben `lib/worker.js` wie der Anbieter. |
 | [`tests/provider-smoke.mjs`](tests/provider-smoke.mjs) | Reproduzierbare Tests mit synthetischen RU/EN-Fixtures (lange und kurze Phrasen), Warteschlange, Freigabe bei Leerlauf und Abbruch. |
@@ -137,7 +141,7 @@ npm run check
 npm pack
 ```
 
-`npm run check` führt den Build, die Vertragsprüfungen des Client-Forks, die Prüfsummenverifikation der Assets und die Provider-Smoke-Tests aus. Zur direkten Diagnose einer Aufnahme:
+`npm run check` führt den Build, die Vertragsprüfungen des Client-Forks, die Lokalisierungs- und Vorschauprüfungen, die Prüfsummenverifikation der Assets und die Provider-Smoke-Tests aus. Zur direkten Diagnose einer Aufnahme:
 
 ```bash
 node scripts/transcribe.mjs /absolute/path/recording.wav auto
@@ -148,7 +152,7 @@ Die Eingabe muss eine kanonische 16-kHz-Mono-PCM16-WAV-Datei sein. Die Tests pr�
 ## Einschränkungen
 
 - **TinyASR ist ASR, nicht TTS.** Weder das Modell noch `dkaraush/tinyasr` können Text laut vorlesen. DSH verfügt über eine separate Funktion **Read aloud** mit DeepSeek TTS, die nichts mit diesem Plugin zu tun hat.
-- Eine einzelne Aufnahme ist standardmäßig auf **10 Minuten** begrenzt. Bei Erreichen des Limits wird die aktuelle Aufnahme mit vorheriger Warnung und einem Hinweis nach dem Stopp beendet; um fortzufahren, nehmen Sie ein weiteres Fragment auf, das an der Cursorposition eingefügt wird. Das Limit ist wie oben beschrieben konfigurierbar.
+- Eine einzelne Aufnahme verwendet die in der Plugin-Karte ausgewählte Dauer (**1, 2, 3, 5 oder 10 Minuten; Standard 10**). Beim gewählten Limit wird die aktuelle Aufnahme mit vorheriger Warnung und einem Hinweis nach dem Stopp beendet; um fortzufahren, nehmen Sie ein weiteres Fragment auf, das an der Cursorposition eingefügt wird. Das serverseitige Maximum ist wie oben beschrieben konfigurierbar.
 - Wenn Sie aus dem DSH-Fenster wechseln oder den Tab ausblenden, wird eine aktive Aufnahme ohne Meldung abgebrochen. Schließen Sie das Diktat ab, bevor Sie die Anwendung wechseln.
 - Timer-, Warnungs-, Hinweis-, Einstellungs- und Plugin-Karten-Zeichenketten sind für alle acht DSH-UI-Sprachen lokalisiert: Englisch, Russisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Französisch, Deutsch und Portugiesisch. Die Host-Fehlerdiagnosen des TinyASR-Anbieters sind auf Russisch verfasst und erscheinen unter dem lokalisierten Fehlerpräfix.
 - Das Plugin verwendet experimentelle DSH-0.4.0-rc.1-Pakete und einen kompilierten Client-Fork. Ein DSH-Upgrade erfordert die Aktualisierung des Forks und das erneute Ausführen der Prüfungen; `engines.dsh` verhindert absichtlich eine ungeprüfte Installation auf 0.5+.

@@ -2,6 +2,18 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] — 2026-12-28
+
+### Added
+
+- Plugin preview image `docs/preview.webp` with single-image localized detail documents (`meta.detail`) for all eight DSH languages.
+- **Recording duration selector in the plugin card:** choose 1, 2, 3, 5 or 10 minutes without editing configuration files. The choice is stored in the browser profile and applied to the next recording; timer, warning, auto-stop and WAV size follow the selected limit.
+- `npm run check:i18n` validates all eight locales, README translations, language switchers and one-image detail documents in CI.
+
+### Changed
+
+- Version bumped to `1.3.0`; DeepSeek Harness compatibility remains `0.4.0-rc.1` (`engines.dsh: ^0.4.0-rc.1`).
+
 ## [1.2.0] — 2026-12-28
 
 ### Added

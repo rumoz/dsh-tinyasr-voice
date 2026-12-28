@@ -1,0 +1,45 @@
+#!/usr/bin/env node
+/** Verify all eight DSH locales, README translations and the single-image plugin detail document. */
+import { readFileSync, statSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const languages = ['de', 'en', 'es', 'fr', 'ja', 'pt', 'ru', 'zh'];
+const preview = join(root, 'docs/preview.webp');
+const previewBytes = readFileSync(preview);
+if (previewBytes.length === 0 || previewBytes.length > 5 * 1024 * 1024) {
+  throw new Error('docs/preview.webp must be non-empty and at most 5 MiB');
+}
+if (previewBytes.subarray(0, 4).toString('ascii') !== 'RIFF' || previewBytes.subarray(8, 12).toString('ascii') !== 'WEBP') {
+  throw new Error('docs/preview.webp is not a WebP image');
+}
+if (statSync(preview).size <= 0) throw new Error('docs/preview.webp is empty');
+
+for (const code of languages) {
+  const locale = JSON.parse(readFileSync(join(root, `locale/${code}.json`), 'utf8'));
+  const { title, description, detail } = locale.meta ?? {};
+  if (typeof title !== 'string' || title.trim() === '') throw new Error(`locale/${code}.json: missing title`);
+  if (typeof description !== 'string' || description.trim() === '') throw new Error(`locale/${code}.json: missing description`);
+  if (detail !== `docs/DETAIL${code === 'en' ? '' : `.${code}`}.md`) {
+    throw new Error(`locale/${code}.json: unexpected meta.detail ${detail}`);
+  }
+  const detailPath = join(root, detail);
+  const lines = readFileSync(detailPath, 'utf8').trimEnd().split('\n');
+  if (lines.length !== 1 || !/^!\[[^\]]+\]\(preview\.webp\)$/.test(lines[0])) {
+    throw new Error(`${detail}: plugin detail must be exactly one image line referencing preview.webp`);
+  }
+  const readmePath = join(root, `README${code === 'en' ? '' : `.${code}`}.md`);
+  const readme = readFileSync(readmePath, 'utf8');
+  const switcher = readme.split('\n').slice(0, 16).join('\n');
+  for (const target of languages) {
+    if (target === code) continue;
+    const file = `README${target === 'en' ? '' : `.${target}`}.md`;
+    if (!switcher.includes(file)) throw new Error(`${readmePath}: language switcher does not link ${file}`);
+  }
+  if (!readme.includes('0.4.0-rc.1')) throw new Error(`${readmePath}: missing DSH compatibility version`);
+}
+
+if (statSync(preview).size > 5 * 1024 * 1024) throw new Error('preview exceeds DSH detail image limit');
+
+console.log(`PASS localization: ${languages.length} locales, ${languages.length} README translations, ${languages.length} one-image detail documents, preview ${previewBytes.length} bytes`);
