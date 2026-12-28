@@ -1,0 +1,33 @@
+# Changelog
+
+All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
+
+## [1.1.0] — 2026-12-28
+
+### Added
+
+- Visible recording timer (`elapsed / limit`) in the composer.
+- 30-second warning before auto-stop, with English and Russian strings.
+- Explicit post-auto-stop notice while the transcript up to the limit stays inserted in the draft.
+- In-app language and microphone settings in the plugin card.
+- Public package metadata, bilingual README, GitHub Actions CI/release workflows and DSH plugin-market index.
+
+### Changed
+
+- Recording limit raised from 120 seconds to **600 seconds (10 minutes)**; Remote accepts up to 20 MiB WAV and the worker receives the configured limit.
+- Browser voice UI is now a maintained fork bundled with the plugin instead of relying on the stock Voice Input bundle row.
+- Failed language detection for very short clips falls back to raw-audio probabilities; clips under 1.8 seconds are padded with silence.
+- Package layout follows DSH conventions: authored files in `src/`, built exports in `lib/`, tests in `tests/`.
+
+### Compatibility
+
+- Built and tested with **DeepSeek Harness 0.4.0-rc.1**.
+- `engines.dsh: ^0.4.0-rc.1`, Node.js `>=22`, tested with Node.js 24.22.1.
+
+## [1.0.0] — 2026-12-28
+
+### Added
+
+- Local Russian/English speech recognition provider `tinyasr-local` backed by TinyASR `en-ru-uk` INT4, Silero VAD, `tinypar` and `tinylid` in WebAssembly.
+- Microphone control in the DSH composer, editable transcript insertion into the draft, cancellation and idle worker release.
+- Pinned model/WASM checksums and provider smoke tests.

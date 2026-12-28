@@ -1,0 +1,42 @@
+#!/usr/bin/env node
+/** Static contract checks for the timer-aware fork of the DSH voice-input client. */
+import { readFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
+const source = readFileSync(join(root, 'src/voice-ui.client.js'), 'utf8');
+const built = readFileSync(join(root, 'lib/voice-ui.client.js'), 'utf8');
+if (source !== built) throw new Error('lib/voice-ui.client.js is stale; run npm run build');
+
+const required = [
+  'Modified fork of @deepseek-ai/dsh-experimental-client-ui-voice-input',
+  `id:\`${pkg.name}\``,
+  `key:\`${pkg.name}\``,
+  `openBundle(\`${pkg.name}\`)`,
+  'function formatRecordingClock',
+  'setInterval(tick,250)',
+  'role:`timer`',
+  'remainingSeconds<=30',
+  'finish(true)',
+  't(`recordingAutoStopped`)',
+  'recordingWarning:`Auto-stop in {remaining}`',
+  'recordingWarning:`Автостоп через {remaining}`',
+  'recordingAutoStopped:`Recording limit reached.',
+  'recordingAutoStopped:`Достигнут лимит записи.',
+];
+for (const marker of required) {
+  if (!built.includes(marker)) throw new Error(`Client fork is missing marker: ${marker}`);
+}
+if (built.includes('@deepseek-ai/dsh-experimental-voice-input-bundle')) {
+  throw new Error('Client fork still points settings at the stock Voice Input bundle');
+}
+if (!built.includes(`id:\`${pkg.name}\``)) throw new Error('Client module id does not match package name');
+if (!source.includes(`id:\`${pkg.name}\``)) throw new Error('Client source id does not match package name');
+
+for (const file of ['lib/index.js', 'lib/worker.js', 'lib/voice-ui.client.js']) {
+  const content = readFileSync(join(root, file), 'utf8');
+  if (content.length === 0) throw new Error(`${file} is empty`);
+}
+console.log(`PASS client fork checks (${required.length} markers, package ${pkg.name}@${pkg.version})`);

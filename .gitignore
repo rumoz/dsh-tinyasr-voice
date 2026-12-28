@@ -1,0 +1,18 @@
+# Dependencies and local tooling
+node_modules/
+*.log
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Pack and release outputs (use GitHub Releases / npm publish)
+dist/
+*.tgz
+*.cpuprofile
+coverage/
+
+# DSH Plugin Market detail cache
+.plugin-market-cache/
+.plugin-market/repositories/

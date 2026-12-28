@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TinyASR voice input",
+    "description": "Adds local Russian and English speech recognition to the DSH message composer. Click the microphone beside Send, speak, then click the Stop square to put editable text into your draft. Choose the language and microphone in the plugin card; language is detected automatically by default. Recordings last up to 10 minutes with a visible timer, a 30-second warning before auto-stop, and a notice after auto-stop while the transcript up to the limit is inserted into the draft. Audio stays on this computer; TinyASR cannot read text aloud."
+  }
+}

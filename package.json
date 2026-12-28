@@ -1,0 +1,98 @@
+{
+  "name": "dsh-tinyasr-voice",
+  "version": "1.1.0",
+  "description": "Local Russian and English voice input for DeepSeek Harness, powered by TinyASR",
+  "license": "GPL-3.0-or-later",
+  "author": "Viktor (rumoz)",
+  "homepage": "https://github.com/rumoz/dsh-tinyasr-voice#readme",
+  "bugs": {
+    "url": "https://github.com/rumoz/dsh-tinyasr-voice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rumoz/dsh-tinyasr-voice.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "tinyasr",
+    "speech-to-text",
+    "voice-input",
+    "asr",
+    "russian",
+    "english",
+    "local-first"
+  ],
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/voice-ui.client.js",
+    "./src/*": "./src/*",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "models",
+    "runtime",
+    "locale",
+    "scripts",
+    "tests",
+    "icon.svg",
+    "cordis.patch.yml",
+    "index.json",
+    "README.md",
+    "README.ru.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "LICENSE",
+    "LICENSE.tinyasr",
+    "LICENSE.silero-vad",
+    "LICENSE.dsh-client-ui-voice-input"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:client": "node scripts/check-client.mjs",
+    "verify:assets": "node scripts/verify-assets.mjs",
+    "test": "node tests/provider-smoke.mjs",
+    "check": "npm run build && npm run check:client && npm run verify:assets && npm test",
+    "prepack": "npm run check"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-primitives",
+        "@deepseek-ai/dsh-api-gateway",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ],
+      "platform": "web",
+      "external": [
+        "@deepseek-ai/dsh-api-gateway/client"
+      ]
+    }
+  }
+}
