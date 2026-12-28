@@ -13,6 +13,8 @@
 
 `dsh-tinyasr-voice` est un plugin gratuit et open source qui ajoute un bouton micro au champ de rédaction des messages de DSH. **Les 37 packs de langues TinyASR actuels sont pris en charge — 75 langues et variantes d’écriture.** Choisissez une édition de pack de langues dans Discover avant l’installation, ou installez n’importe quelle édition et ajoutez d’autres packs plus tard dans la fiche du plugin. Dictez dans une langue installée, appuyez sur Arrêter, relisez la transcription modifiable dans le brouillon et envoyez-la vous-même.
 
+**Un pack présélectionné ne supprime ni ne désactive jamais de langues.** Il détermine seulement quel pack est téléchargé en premier. Toutes les langues de ce pack restent disponibles et sélectionnables dans la fiche du plugin. Par exemple, `en-ru-uk` expose l’anglais, le russe et l’ukrainien ; passer de l’un à l’autre ne nécessite aucun téléchargement supplémentaire. N’importe quelle édition peut ajouter tous les autres packs de la même manière.
+
 > Plugin communautaire. Sans affiliation ni approbation de DeepSeek ou de Telegram Messenger.
 
 ## Pourquoi TinyASR voice input ?

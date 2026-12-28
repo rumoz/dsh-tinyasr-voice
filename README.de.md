@@ -13,6 +13,8 @@
 
 `dsh-tinyasr-voice` ist ein kostenloses Open-Source-Plugin, das dem Nachrichtenfeld von DSH eine Mikrofon-Schaltfläche hinzufügt. **Alle 37 aktuellen TinyASR-Sprachpakete — 75 Sprachen und Schriftvarianten — werden unterstützt.** Wählen Sie vor der Installation eine Sprachpaket-Edition in Discover oder installieren Sie eine beliebige Edition und fügen Sie später in der Plugin-Karte weitere Pakete hinzu. Diktieren Sie in einer installierten Sprache, drücken Sie Stopp, prüfen Sie die bearbeitbare Transkription im Entwurf und senden Sie sie selbst ab.
 
+**Ein vorausgewähltes Paket entfernt niemals Sprachen und deaktiviert sie nicht.** Es entscheidet nur, welches Paket zuerst heruntergeladen wird. Jede Sprache in diesem Paket bleibt verfügbar und in der Plugin-Karte auswählbar. Beispielsweise stellt `en-ru-uk` Englisch, Russisch und Ukrainisch bereit; ein Wechsel zwischen ihnen erfordert keinen zusätzlichen Download. Jede Edition kann auf demselben Weg jedes andere Paket hinzufügen.
+
 > Community-Plugin. Steht in keiner Verbindung zu DeepSeek oder Telegram Messenger und wird von ihnen nicht unterstützt.
 
 ## Warum TinyASR-Spracheingabe?

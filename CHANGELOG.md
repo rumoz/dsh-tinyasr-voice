@@ -2,6 +2,15 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+> **Current releases are universal.** Since 1.4.0, all 37 current TinyASR language packs (75 languages and script variants) are supported, and every language inside a selected pack is available — a preselected pack only decides what is downloaded first. Earlier 1.3.x notes below describe historical limitations that have been removed.
+
+## [Unreleased]
+
+### Changed
+
+- Clarified in all 8 READMEs, this changelog and the GitHub release notes that a preselected pack never removes or disables languages: `en-ru-uk` exposes all three of its languages (`en`, `ru`, `uk`), and every edition can add any other current TinyASR pack.
+- Reworded the 1.3.2 and 1.3.3 history entries so the earlier Russian/English-only scope is explicitly historical and marked as superseded by the universal 1.4.0+ support.
+
 ## [1.4.1] — 2026-12-28
 
 ### Fixed
@@ -28,16 +37,16 @@ All notable changes to `dsh-tinyasr-voice` are documented here. This project fol
 
 ### Changed
 
-- Added a direct, honest comparison **“TinyASR upstream vs this plugin”** to all 8 READMEs: upstream covers 75 languages and script variants in 38 INT4 packs (~30–38 MiB each), while this bundle contains only `en-ru-uk` and exposes Russian and English today.
-- Upgraded the tagline and descriptions to lead with local speech recognition powered by the 75-language TinyASR library, while clearly stating the current bundle scope.
+- Added a direct, honest comparison **“TinyASR upstream vs this plugin”** to all 8 READMEs. At that release, the bundle included only `en-ru-uk` and exposed Russian and English; 1.4.0 replaced that limitation with support for all 37 current packs and all 75 languages and script variants.
+- Upgraded the tagline and descriptions to lead with local speech recognition powered by the 75-language TinyASR library, describing the scope available at that release.
 - Expanded the benefits with upstream speed figures (~155× realtime on Apple M5 Pro with 4 threads, ~65× single-threaded WASM) alongside our measured M1 Pro timings.
-- Explicitly listed upstream features not yet surfaced in the DSH UI: the other 37 language packs, Ukrainian weights already in `en-ru-uk`, live partial streaming, end-of-turn detection and word timestamps.
+- Listed upstream features not yet surfaced in the DSH UI at that release: additional language packs, Ukrainian support from `en-ru-uk`, live partial streaming, end-of-turn detection and word timestamps. Additional packs and Ukrainian support were enabled in 1.4.0; streaming, end-of-turn detection and timestamps remain unimplemented.
 
 ## [1.3.2] — 2026-12-28
 
 ### Changed
 
-- Clarified the language model everywhere: speech recognition supports **Russian and English** with a selectable language (`auto`, `ru`, `en`), while the plugin card, UI and documentation are localized in **8 DSH languages** (English, Russian, Simplified Chinese, Japanese, Spanish, French, German, Portuguese).
+- Clarified the language scope of that earlier release: speech recognition exposed **Russian and English** with a selectable language (`auto`, `ru`, `en`), while the plugin card, UI and documentation were localized in **8 DSH languages** (English, Russian, Simplified Chinese, Japanese, Spanish, French, German, Portuguese). The bundled `en-ru-uk` pack already contained Ukrainian weights, but 1.3.2 did not yet expose them; 1.4.0+ exposes every language in each installed pack, including `uk` in `en-ru-uk`.
 - Added clear benefits to all 8 READMEs: free and open source (no account, API key or cloud fees), fast measured on-device recognition, WER benchmarks and exact smoke-test wording, language choice, interface languages and local privacy.
 - Updated plugin-card descriptions, `package.json`, Discover metadata and GitHub repository description/topics to match the same wording.
 
@@ -100,6 +109,6 @@ All notable changes to `dsh-tinyasr-voice` are documented here. This project fol
 
 ### Added
 
-- Local Russian/English speech recognition provider `tinyasr-local` backed by TinyASR `en-ru-uk` INT4, Silero VAD, `tinypar` and `tinylid` in WebAssembly.
+- At that release, the local speech recognition provider `tinyasr-local` exposed Russian and English, backed by TinyASR `en-ru-uk` INT4, Silero VAD, `tinypar` and `tinylid` in WebAssembly. Since 1.4.0, every language in each installed pack is exposed, including `uk` in `en-ru-uk`.
 - Microphone control in the DSH composer, editable transcript insertion into the draft, cancellation and idle worker release.
 - Pinned model/WASM checksums and provider smoke tests.

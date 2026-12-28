@@ -48,6 +48,7 @@ for (const code of languages) {
 const english = readFileSync(join(root, 'README.md'), 'utf8');
 for (const marker of [
   '## Why TinyASR voice input?',
+  '**A preselected pack never removes or disables languages.**',
   '**Free and open source.**',
   '**Fast on-device recognition.**',
   '**Clear, accurate text.**',
