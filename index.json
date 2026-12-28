@@ -11,14 +11,14 @@
     "pt": "Entrada de voz TinyASR para DSH"
   },
   "description": {
-    "en": "Local Russian and English voice input for DeepSeek Harness, built for DSH 0.4.0-rc.1.",
-    "ru": "Локальный голосовой ввод на русском и английском для DeepSeek Harness, для DSH 0.4.0-rc.1.",
-    "zh": "面向 DeepSeek Harness 的本地俄语和英语语音输入，适用于 DSH 0.4.0-rc.1。",
-    "ja": "DeepSeek Harness 向けのロシア語・英語ローカル音声入力。DSH 0.4.0-rc.1 対応。",
-    "es": "Entrada de voz local en ruso e inglés para DeepSeek Harness, creada para DSH 0.4.0-rc.1.",
-    "fr": "Saisie vocale locale en russe et en anglais pour DeepSeek Harness, conçue pour DSH 0.4.0-rc.1.",
-    "de": "Lokale Spracheingabe für Russisch und Englisch für DeepSeek Harness, erstellt für DSH 0.4.0-rc.1.",
-    "pt": "Entrada de voz local em russo e inglês para DeepSeek Harness, criada para DSH 0.4.0-rc.1."
+    "en": "Free, fast and accurate local Russian and English voice input for DeepSeek Harness. UI and docs in 8 languages.",
+    "ru": "Бесплатный, быстрый и точный локальный голосовой ввод на русском и английском для DeepSeek Harness. Интерфейс и документация на 8 языках.",
+    "zh": "面向 DeepSeek Harness 的免费、快速、准确的本地俄语和英语语音输入。界面和文档提供 8 种语言。",
+    "ja": "DeepSeek Harness 向けの無料・高速・高精度なローカル音声入力（ロシア語・英語）。UI とドキュメントは 8 言語対応。",
+    "es": "Entrada de voz local gratuita, rápida y precisa en ruso e inglés para DeepSeek Harness. Interfaz y documentación en 8 idiomas.",
+    "fr": "Saisie vocale locale gratuite, rapide et précise en russe et en anglais pour DeepSeek Harness. Interface et documentation en 8 langues.",
+    "de": "Kostenlose, schnelle und genaue lokale Spracheingabe für Russisch und Englisch für DeepSeek Harness. Oberfläche und Dokumentation in 8 Sprachen.",
+    "pt": "Entrada de voz local gratuita, rápida e precisa em russo e inglês para DeepSeek Harness. Interface e documentação em 8 idiomas."
   },
   "metadata": {
     "categories": {
@@ -88,14 +88,14 @@
         "pt": "Entrada de voz TinyASR"
       },
       "description": {
-        "en": "Adds local Russian and English speech recognition to the DSH message composer. Click the microphone beside Send, speak, then click the Stop square to put editable text into your draft. Choose the language, microphone and recording duration (1, 2, 3, 5 or 10 minutes) in the plugin card; language is detected automatically by default. A visible timer, a 30-second warning before auto-stop and a notice after auto-stop keep the limit clear while the transcript up to the limit is inserted into the draft. Audio stays on this computer; TinyASR cannot read text aloud.",
-        "ru": "Добавляет локальное распознавание русской и английской речи в поле ввода DSH. Нажмите микрофон рядом с кнопкой отправки, говорите и нажмите квадрат «Стоп» — редактируемый текст появится в черновике. В карточке плагина выберите язык, микрофон и длительность записи (1, 2, 3, 5 или 10 минут); язык по умолчанию определяется автоматически. Таймер виден на экране, за 30 секунд появляется визуальное предупреждение, после автостопа текст до лимита вставляется в черновик и показывается уведомление. Аудио не покидает компьютер; TinyASR не умеет озвучивать текст.",
-        "zh": "为 DSH 消息输入框添加本地俄语和英语语音识别。点击发送按钮旁的麦克风，说话后点击方形停止按钮，可编辑的文本会插入草稿。可在插件卡片中选择语言、麦克风和录音时长（1、2、3、5 或 10 分钟）；默认自动识别语言。可见计时器、自动停止前 30 秒的警示以及停止后的通知让上限一目了然，停止时会把上限前的文字插入草稿。音频不会离开这台电脑；TinyASR 无法朗读文本。",
-        "ja": "DSH のメッセージ入力欄に、ロシア語と英語のローカル音声認識を追加します。送信ボタンの横にあるマイクをクリックして話し、四角い停止ボタンを押すと、編集可能なテキストが下書きに挿入されます。言語、マイク、録音時間（1・2・3・5・10 分）はプラグインカードで選択でき、言語は既定で自動検出されます。経過が分かるタイマー、自動停止 30 秒前の警告、停止後の通知で上限が明確になり、停止時には上限までのテキストが下書きに挿入されます。音声はこのコンピューター内で処理され、TinyASR はテキストを読み上げられません。",
-        "es": "Añade reconocimiento de voz local en ruso e inglés al campo de mensaje de DSH. Pulsa el micrófono junto a Enviar, habla y pulsa el botón cuadrado Detener para insertar texto editable en el borrador. Elige el idioma, el micrófono y la duración de grabación (1, 2, 3, 5 o 10 minutos) en la tarjeta del complemento; el idioma se detecta automáticamente de forma predeterminada. Un cronómetro visible, un aviso 30 segundos antes de la detención automática y una notificación posterior dejan claro el límite mientras la transcripción hasta el límite se inserta en el borrador. El audio permanece en este ordenador; TinyASR no puede leer texto en voz alta.",
-        "fr": "Ajoute la reconnaissance vocale locale en russe et en anglais au champ de message de DSH. Cliquez sur le micro à côté d’Envoyer, parlez, puis cliquez sur le bouton carré Arrêter pour insérer le texte modifiable dans le brouillon. Choisissez la langue, le micro et la durée d’enregistrement (1, 2, 3, 5 ou 10 minutes) dans la fiche du plugin ; la langue est détectée automatiquement par défaut. Un minuteur visible, un avertissement 30 secondes avant l’arrêt automatique et une notification après l’arrêt rendent la limite explicite tandis que la transcription jusqu’à la limite est insérée dans le brouillon. L’audio reste sur cet ordinateur ; TinyASR ne peut pas lire le texte à voix haute.",
-        "de": "Fügt lokale Spracherkennung für Russisch und Englisch in das Nachrichtenfeld von DSH ein. Klicken Sie auf das Mikrofon neben Senden, sprechen Sie und klicken Sie auf die quadratische Stopp-Schaltfläche, um bearbeitbaren Text in den Entwurf einzufügen. Sprache, Mikrofon und Aufnahmedauer (1, 2, 3, 5 oder 10 Minuten) lassen sich in der Plugin-Karte wählen; die Sprache wird standardmäßig automatisch erkannt. Ein sichtbarer Timer, eine Warnung 30 Sekunden vor dem automatischen Stopp und ein Hinweis nach dem Stopp machen das Limit klar, während die Transkription bis zum Limit in den Entwurf eingefügt wird. Audio bleibt auf diesem Computer; TinyASR kann Text nicht vorlesen.",
-        "pt": "Adiciona reconhecimento de voz local em russo e inglês ao campo de mensagem do DSH. Clique no microfone junto a Enviar, fale e clique no botão quadrado Parar para inserir texto editável no rascunho. Escolha o idioma, o microfone e a duração da gravação (1, 2, 3, 5 ou 10 minutos) no cartão do plugin; o idioma é detetado automaticamente por predefinição. Um temporizador visível, um aviso 30 segundos antes da paragem automática e uma notificação depois da paragem tornam o limite claro, enquanto a transcrição até ao limite é inserida no rascunho. O áudio fica neste computador; o TinyASR não consegue ler texto em voz alta."
+        "en": "Free, fast and accurate local voice input for DeepSeek Harness, powered by TinyASR. Recognizes Russian and English speech; UI, plugin card and docs are available in 8 DSH languages. Click the microphone beside Send, speak, then click Stop to insert editable text into the draft. Choose speech language (auto, ru, en), microphone and recording duration (1, 2, 3, 5 or 10 minutes) in the plugin card. No account, API key or cloud fees; audio stays on this computer. TinyASR cannot read text aloud.",
+        "ru": "Бесплатный, быстрый и точный локальный голосовой ввод для DeepSeek Harness на базе TinyASR. Распознаёт русскую и английскую речь; интерфейс, карточка плагина и документация доступны на 8 языках DSH. Нажмите микрофон рядом с кнопкой отправки, говорите и нажмите «Стоп» — редактируемый текст появится в черновике. В карточке плагина выберите язык распознавания (auto, ru, en), микрофон и длительность записи (1, 2, 3, 5 или 10 минут). Аккаунт, API-ключ и оплата не нужны; аудио остаётся на компьютере. TinyASR не умеет озвучивать текст.",
+        "zh": "免费、快速、准确的本地语音输入插件，为 DeepSeek Harness 提供 TinyASR 支持。可识别俄语和英语语音；界面、插件卡片和文档提供 8 种 DSH 界面语言。点击发送按钮旁的麦克风，说话后点击“停止”，可编辑的文本会插入草稿。可在插件卡片中选择识别语言（auto、ru、en）、麦克风和录音时长（1、2、3、5 或 10 分钟）。无需账号、API 密钥或付费；音频保留在本机。TinyASR 无法朗读文本。",
+        "ja": "TinyASR を搭載した、DeepSeek Harness 向けの無料・高速・高精度なローカル音声入力プラグインです。ロシア語と英語の音声を認識します。プラグインカード、UI、ドキュメントは 8 つの DSH 言語で利用できます。送信ボタンの横にあるマイクをクリックして話し、停止ボタンを押すと、編集可能なテキストが下書きに挿入されます。プラグインカードで認識言語（auto・ロシア語・英語）、マイク、録音時間（1・2・3・5・10 分）を選択できます。アカウント、API キー、料金は不要で、音声はこのコンピューター内で処理されます。TinyASR はテキストを読み上げられません。",
+        "es": "Entrada de voz local gratuita, rápida y precisa para DeepSeek Harness, impulsada por TinyASR. Reconoce voz en ruso e inglés; la tarjeta del complemento, la interfaz y la documentación están disponibles en 8 idiomas de DSH. Pulsa el micrófono junto a Enviar, habla y pulsa Detener para insertar texto editable en el borrador. Elige el idioma de reconocimiento (auto, ruso o inglés), el micrófono y la duración de grabación (1, 2, 3, 5 o 10 minutos) en la tarjeta del complemento. Sin cuenta, clave API ni pagos; el audio permanece en este ordenador. TinyASR no puede leer texto en voz alta.",
+        "fr": "Saisie vocale locale gratuite, rapide et précise pour DeepSeek Harness, propulsée par TinyASR. Reconnaît la voix en russe et en anglais ; la fiche du plugin, l’interface et la documentation sont disponibles en 8 langues DSH. Cliquez sur le micro à côté d’Envoyer, parlez et cliquez sur Arrêter pour insérer le texte modifiable dans le brouillon. Choisissez la langue de reconnaissance (auto, russe ou anglais), le micro et la durée d’enregistrement (1, 2, 3, 5 ou 10 minutes) dans la fiche du plugin. Sans compte, clé API ni frais ; l’audio reste sur cet ordinateur. TinyASR ne peut pas lire le texte à voix haute.",
+        "de": "Kostenlose, schnelle und genaue lokale Spracheingabe für DeepSeek Harness auf Basis von TinyASR. Erkennt Russisch und Englisch; Plugin-Karte, Oberfläche und Dokumentation sind in 8 DSH-Sprachen verfügbar. Klicken Sie auf das Mikrofon neben Senden, sprechen Sie und klicken Sie auf Stopp, um bearbeitbaren Text in den Entwurf einzufügen. Wählen Sie in der Plugin-Karte die Erkennungssprache (auto, Russisch oder Englisch), das Mikrofon und die Aufnahmedauer (1, 2, 3, 5 oder 10 Minuten). Kein Konto, kein API-Schlüssel und keine Gebühren; Audio bleibt auf diesem Computer. TinyASR kann Text nicht vorlesen.",
+        "pt": "Entrada de voz local gratuita, rápida e precisa para DeepSeek Harness, com tecnologia TinyASR. Reconhece voz em russo e inglês; o cartão do plugin, a interface e a documentação estão disponíveis em 8 idiomas DSH. Clique no microfone junto a Enviar, fale e clique em Parar para inserir texto editável no rascunho. Escolha o idioma de reconhecimento (auto, russo ou inglês), o microfone e a duração da gravação (1, 2, 3, 5 ou 10 minutos) no cartão do plugin. Sem conta, chave API ou pagamentos; o áudio fica neste computador. O TinyASR não consegue ler texto em voz alta."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -155,6 +155,18 @@
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
             "commit": "0079158366e5394a45f4d933b5d4dc984b88e554"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
+          "version": "1.3.2",
+          "publishTimestamp": 1798489679,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rumoz/dsh-tinyasr-voice",
+            "commit": "43806f1388dbddfdf96acab40f8bb002acc2266d"
           },
           "engines": {
             "dsh": "^0.4.0-rc.1"
