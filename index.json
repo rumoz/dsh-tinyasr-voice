@@ -100,14 +100,14 @@
         "pt": "Entrada de voz TinyASR — Inglês, Russo e Ucraniano"
       },
       "description": {
-        "en": "TinyASR voice input with the English, Russian, and Ukrainian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Английский, Русский и Украинский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 英语、俄语和乌克兰语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "英語、ロシア語、ウクライナ語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Inglés, Ruso y Ucraniano preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Anglais, Russe et Ukrainien présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Englisch, Russisch und Ukrainisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Inglês, Russo e Ucraniano pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the English, Russian, and Ukrainian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Английский, Русский и Украинский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 英语、俄语和乌克兰语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "英語、ロシア語、ウクライナ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Inglés, Ruso y Ucraniano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Anglais, Russe et Ukrainien présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Englisch, Russisch und Ukrainisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Inglês, Russo e Ucraniano pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -126,12 +126,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/en-ru-uk"
           },
           "engines": {
@@ -153,14 +153,14 @@
         "pt": "Entrada de voz TinyASR — Espanhol, Italiano e Português"
       },
       "description": {
-        "en": "TinyASR voice input with the Spanish, Italian, and Portuguese language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Испанский, Итальянский и Португальский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 西班牙语、意大利语和葡萄牙语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "スペイン語、イタリア語、ポルトガル語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Español, Italiano y Portugués preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Espagnol, Italien et Portugais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Spanisch, Italienisch und Portugiesisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Espanhol, Italiano e Português pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Spanish, Italian, and Portuguese language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Испанский, Итальянский и Португальский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 西班牙语、意大利语和葡萄牙语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "スペイン語、イタリア語、ポルトガル語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Español, Italiano y Portugués preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Espagnol, Italien et Portugais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Spanisch, Italienisch und Portugiesisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Espanhol, Italiano e Português pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -179,12 +179,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/en-es-it-pt"
           },
           "engines": {
@@ -206,14 +206,14 @@
         "pt": "Entrada de voz TinyASR — Uzbeque"
       },
       "description": {
-        "en": "TinyASR voice input with the Uzbek language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Узбекский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 乌兹别克语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ウズベク語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Uzbeko preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Ouzbek présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Usbekisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Uzbeque pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Uzbek language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Узбекский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 乌兹别克语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ウズベク語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Uzbeko preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Ouzbek présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Usbekisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Uzbeque pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -232,12 +232,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/uz"
           },
           "engines": {
@@ -259,14 +259,14 @@
         "pt": "Entrada de voz TinyASR — Persa"
       },
       "description": {
-        "en": "TinyASR voice input with the Persian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Персидский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 波斯语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ペルシア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Persa preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Persan présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Persisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Persa pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Persian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Персидский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 波斯语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ペルシア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Persa preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Persan présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Persisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Persa pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -285,12 +285,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/fa"
           },
           "engines": {
@@ -312,14 +312,14 @@
         "pt": "Entrada de voz TinyASR — Khmer"
       },
       "description": {
-        "en": "TinyASR voice input with the Khmer language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Кхмерский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 高棉语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "クメール語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Jemer preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Khmer présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Khmer. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Khmer pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Khmer language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Кхмерский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 高棉语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "クメール語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Jemer preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Khmer présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Khmer. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Khmer pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -338,12 +338,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/en-km"
           },
           "engines": {
@@ -365,14 +365,14 @@
         "pt": "Entrada de voz TinyASR — Árabe"
       },
       "description": {
-        "en": "TinyASR voice input with the Arabic language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Арабский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 阿拉伯语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "アラビア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Árabe preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Arabe présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Arabisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Árabe pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Arabic language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Арабский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 阿拉伯语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "アラビア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Árabe preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Arabe présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Arabisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Árabe pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -391,12 +391,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/ar"
           },
           "engines": {
@@ -418,14 +418,14 @@
         "pt": "Entrada de voz TinyASR — Indonésio e Malaio"
       },
       "description": {
-        "en": "TinyASR voice input with the Indonesian and Malay language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Индонезийский и Малайский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 印度尼西亚语和马来语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "インドネシア語、マレー語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Indonesio y Malayo preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Indonésien et Malais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Indonesisch und Malaiisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Indonésio e Malaio pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Indonesian and Malay language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Индонезийский и Малайский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 印度尼西亚语和马来语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "インドネシア語、マレー語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Indonesio y Malayo preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Indonésien et Malais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Indonesisch und Malaiisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Indonésio e Malaio pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -444,12 +444,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/id-ms"
           },
           "engines": {
@@ -471,14 +471,14 @@
         "pt": "Entrada de voz TinyASR — Francês e Alemão"
       },
       "description": {
-        "en": "TinyASR voice input with the French and German language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Французский и Немецкий. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 法语和德语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "フランス語、ドイツ語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Francés y Alemán preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Français et Allemand présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Französisch und Deutsch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Francês e Alemão pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the French and German language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Французский и Немецкий. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 法语和德语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "フランス語、ドイツ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Francés y Alemán preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Français et Allemand présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Französisch und Deutsch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Francês e Alemão pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -497,12 +497,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/fr-de"
           },
           "engines": {
@@ -524,14 +524,14 @@
         "pt": "Entrada de voz TinyASR — Chinês"
       },
       "description": {
-        "en": "TinyASR voice input with the Chinese language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Китайский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 中文 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "中国語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Chino preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Chinois présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Chinesisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Chinês pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Chinese language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Китайский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 中文 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "中国語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Chino preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Chinois présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Chinesisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Chinês pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -550,12 +550,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/zh"
           },
           "engines": {
@@ -577,14 +577,14 @@
         "pt": "Entrada de voz TinyASR — Turco e Azerbaijano"
       },
       "description": {
-        "en": "TinyASR voice input with the Turkish and Azerbaijani language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Турецкий и Азербайджанский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 土耳其语和阿塞拜疆语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "トルコ語、アゼルバイジャン語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Turco y Azerbaiyano preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Turc et Azerbaïdjanais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Türkisch und Aserbaidschanisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Turco e Azerbaijano pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Turkish and Azerbaijani language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Турецкий и Азербайджанский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 土耳其语和阿塞拜疆语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "トルコ語、アゼルバイジャン語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Turco y Azerbaiyano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Turc et Azerbaïdjanais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Türkisch und Aserbaidschanisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Turco e Azerbaijano pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -603,12 +603,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/tr-az"
           },
           "engines": {
@@ -630,14 +630,14 @@
         "pt": "Entrada de voz TinyASR — Hindi, Marati e Urdu"
       },
       "description": {
-        "en": "TinyASR voice input with the Hindi, Marathi, and Urdu language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Хинди, Маратхи и Урду. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 印地语、马拉地语和乌尔都语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ヒンディー語、マラーティー語、ウルドゥー語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Hindi, Maratí y Urdu preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Hindi, Marathi et Ourdou présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Hindi, Marathi und Urdu. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Hindi, Marati e Urdu pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Hindi, Marathi, and Urdu language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Хинди, Маратхи и Урду. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 印地语、马拉地语和乌尔都语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ヒンディー語、マラーティー語、ウルドゥー語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Hindi, Maratí y Urdu preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Hindi, Marathi et Ourdou présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Hindi, Marathi und Urdu. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Hindi, Marati e Urdu pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -656,12 +656,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/hi-mr-ur"
           },
           "engines": {
@@ -683,14 +683,14 @@
         "pt": "Entrada de voz TinyASR — Polonês, Tcheco e Eslovaco"
       },
       "description": {
-        "en": "TinyASR voice input with the Polish, Czech, and Slovak language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Польский, Чешский и Словацкий. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 波兰语、捷克语和斯洛伐克语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ポーランド語、チェコ語、スロバキア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Polaco, Checo y Eslovaco preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Polonais, Tchèque et Slovaque présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Polnisch, Tschechisch und Slowakisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Polonês, Tcheco e Eslovaco pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Polish, Czech, and Slovak language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Польский, Чешский и Словацкий. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 波兰语、捷克语和斯洛伐克语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ポーランド語、チェコ語、スロバキア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Polaco, Checo y Eslovaco preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Polonais, Tchèque et Slovaque présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Polnisch, Tschechisch und Slowakisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Polonês, Tcheco e Eslovaco pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -709,12 +709,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/pl-cs-sk"
           },
           "engines": {
@@ -736,14 +736,14 @@
         "pt": "Entrada de voz TinyASR — Búlgaro, Sérvio, Croata, Bósnio, Esloveno e Macedônio"
       },
       "description": {
-        "en": "TinyASR voice input with the Bulgarian, Serbian, Croatian, Bosnian, Slovenian, and Macedonian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Болгарский, Сербский, Хорватский, Боснийский, Словенский и Македонский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 保加利亚语、塞尔维亚语、克罗地亚语、波斯尼亚语、斯洛文尼亚语和马其顿语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ブルガリア語、セルビア語、クロアチア語、ボスニア語、スロベニア語、マケドニア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Búlgaro, Serbio, Croata, Bosnio, Esloveno y Macedonio preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Bulgare, Serbe, Croate, Bosniaque, Slovène et Macédonien présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Bulgarisch, Serbisch, Kroatisch, Bosnisch, Slowenisch und Mazedonisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Búlgaro, Sérvio, Croata, Bósnio, Esloveno e Macedônio pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Bulgarian, Serbian, Croatian, Bosnian, Slovenian, and Macedonian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Болгарский, Сербский, Хорватский, Боснийский, Словенский и Македонский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 保加利亚语、塞尔维亚语、克罗地亚语、波斯尼亚语、斯洛文尼亚语和马其顿语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ブルガリア語、セルビア語、クロアチア語、ボスニア語、スロベニア語、マケドニア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Búlgaro, Serbio, Croata, Bosnio, Esloveno y Macedonio preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Bulgare, Serbe, Croate, Bosniaque, Slovène et Macédonien présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Bulgarisch, Serbisch, Kroatisch, Bosnisch, Slowenisch und Mazedonisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Búlgaro, Sérvio, Croata, Bósnio, Esloveno e Macedônio pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -762,12 +762,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/bg-sr-hr-bs-sl-mk"
           },
           "engines": {
@@ -789,14 +789,14 @@
         "pt": "Entrada de voz TinyASR — Coreano"
       },
       "description": {
-        "en": "TinyASR voice input with the Korean language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Корейский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 韩语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "韓国語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Coreano preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Coréen présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Koreanisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Coreano pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Korean language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Корейский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 韩语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "韓国語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Coreano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Coréen présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Koreanisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Coreano pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -815,12 +815,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/ko"
           },
           "engines": {
@@ -842,14 +842,14 @@
         "pt": "Entrada de voz TinyASR — Vietnamita"
       },
       "description": {
-        "en": "TinyASR voice input with the Vietnamese language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Вьетнамский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 越南语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ベトナム語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Vietnamita preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Vietnamien présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Vietnamesisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Vietnamita pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Vietnamese language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Вьетнамский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 越南语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ベトナム語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Vietnamita preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Vietnamien présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Vietnamesisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Vietnamita pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -868,12 +868,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/vi"
           },
           "engines": {
@@ -895,14 +895,14 @@
         "pt": "Entrada de voz TinyASR — Holandês, Sueco, Norueguês, Dinamarquês, Islandês e Africâner"
       },
       "description": {
-        "en": "TinyASR voice input with the Dutch, Swedish, Norwegian, Danish, Icelandic, and Afrikaans language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Нидерландский, Шведский, Норвежский, Датский, Исландский и Африкаанс. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 荷兰语、瑞典语、挪威语、丹麦语、冰岛语和南非荷兰语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "オランダ語、スウェーデン語、ノルウェー語、デンマーク語、アイスランド語、アフリカーンス語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Neerlandés, Sueco, Noruego, Danés, Islandés y Afrikáans preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Néerlandais, Suédois, Norvégien, Danois, Islandais et Afrikaans présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Niederländisch, Schwedisch, Norwegisch, Dänisch, Isländisch und Afrikaans. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Holandês, Sueco, Norueguês, Dinamarquês, Islandês e Africâner pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Dutch, Swedish, Norwegian, Danish, Icelandic, and Afrikaans language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Нидерландский, Шведский, Норвежский, Датский, Исландский и Африкаанс. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 荷兰语、瑞典语、挪威语、丹麦语、冰岛语和南非荷兰语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "オランダ語、スウェーデン語、ノルウェー語、デンマーク語、アイスランド語、アフリカーンス語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Neerlandés, Sueco, Noruego, Danés, Islandés y Afrikáans preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Néerlandais, Suédois, Norvégien, Danois, Islandais et Afrikaans présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Niederländisch, Schwedisch, Norwegisch, Dänisch, Isländisch und Afrikaans. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Holandês, Sueco, Norueguês, Dinamarquês, Islandês e Africâner pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -921,12 +921,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/nl-sv-no-da-is-af"
           },
           "engines": {
@@ -948,14 +948,14 @@
         "pt": "Entrada de voz TinyASR — Japonês"
       },
       "description": {
-        "en": "TinyASR voice input with the Japanese language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Японский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 日语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "日本語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Japonés preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Japonais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Japanisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Japonês pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Japanese language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Японский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 日语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "日本語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Japonés preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Japonais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Japanisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Japonês pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -974,12 +974,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/ja"
           },
           "engines": {
@@ -1001,14 +1001,14 @@
         "pt": "Entrada de voz TinyASR — Hebraico"
       },
       "description": {
-        "en": "TinyASR voice input with the Hebrew language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Иврит. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 希伯来语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ヘブライ語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Hebreo preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Hébreu présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Hebräisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Hebraico pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Hebrew language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Иврит. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 希伯来语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ヘブライ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Hebreo preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Hébreu présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Hebräisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Hebraico pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1027,12 +1027,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/he"
           },
           "engines": {
@@ -1054,14 +1054,14 @@
         "pt": "Entrada de voz TinyASR — Cazaque e Quirguiz"
       },
       "description": {
-        "en": "TinyASR voice input with the Kazakh and Kyrgyz language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Казахский и Киргизский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 哈萨克语和吉尔吉斯语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "カザフ語、キルギス語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Kazajo y Kirguís preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Kazakh et Kirghize présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Kasachisch und Kirgisisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Cazaque e Quirguiz pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Kazakh and Kyrgyz language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Казахский и Киргизский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 哈萨克语和吉尔吉斯语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "カザフ語、キルギス語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Kazajo y Kirguís preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Kazakh et Kirghize présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Kasachisch und Kirgisisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Cazaque e Quirguiz pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1080,12 +1080,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/kk-ky"
           },
           "engines": {
@@ -1107,14 +1107,14 @@
         "pt": "Entrada de voz TinyASR — Tailandês e Laosiano"
       },
       "description": {
-        "en": "TinyASR voice input with the Thai and Lao language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Тайский и Лаосский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 泰语和老挝语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "タイ語、ラオ語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Tailandés y Lao preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Thaï et Lao présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Thailändisch und Laotisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Tailandês e Laosiano pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Thai and Lao language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Тайский и Лаосский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 泰语和老挝语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "タイ語、ラオ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Tailandés y Lao preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Thaï et Lao présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Thailändisch und Laotisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Tailandês e Laosiano pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1133,12 +1133,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/th-lo"
           },
           "engines": {
@@ -1160,14 +1160,14 @@
         "pt": "Entrada de voz TinyASR — Birmanês"
       },
       "description": {
-        "en": "TinyASR voice input with the Burmese language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Бирманский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 缅甸语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ミャンマー語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Birmano preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Birman présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Birmanisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Birmanês pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Burmese language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Бирманский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 缅甸语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ミャンマー語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Birmano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Birman présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Birmanisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Birmanês pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1186,12 +1186,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/my"
           },
           "engines": {
@@ -1213,14 +1213,14 @@
         "pt": "Entrada de voz TinyASR — Guzerate, Bengali, Panjabi, Cingalês, Oriá e Assamês"
       },
       "description": {
-        "en": "TinyASR voice input with the Gujarati, Bangla, Punjabi, Sinhala, Odia, and Assamese language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Гуджарати, Бенгальский, Панджаби, Сингальский, Ория и Ассамский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 古吉拉特语、孟加拉语、旁遮普语、僧伽罗语、奥里亚语和阿萨姆语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "グジャラート語、ベンガル語、パンジャブ語、シンハラ語、オディア語、アッサム語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Guyaratí, Bengalí, Punyabí, Cingalés, Oriya y Asamés preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Goudjarati, Bengali, Pendjabi, Cingalais, Odia et Assamais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Gujarati, Bengalisch, Punjabi, Singhalesisch, Oriya und Assamesisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Guzerate, Bengali, Panjabi, Cingalês, Oriá e Assamês pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Gujarati, Bangla, Punjabi, Sinhala, Odia, and Assamese language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Гуджарати, Бенгальский, Панджаби, Сингальский, Ория и Ассамский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 古吉拉特语、孟加拉语、旁遮普语、僧伽罗语、奥里亚语和阿萨姆语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "グジャラート語、ベンガル語、パンジャブ語、シンハラ語、オディア語、アッサム語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Guyaratí, Bengalí, Punyabí, Cingalés, Oriya y Asamés preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Goudjarati, Bengali, Pendjabi, Cingalais, Odia et Assamais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Gujarati, Bengalisch, Punjabi, Singhalesisch, Oriya und Assamesisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Guzerate, Bengali, Panjabi, Cingalês, Oriá e Assamês pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1239,12 +1239,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/gu-bn-pa-si-or-as"
           },
           "engines": {
@@ -1266,14 +1266,14 @@
         "pt": "Entrada de voz TinyASR — Tâmil, Télugo, Canarim e Malaiala"
       },
       "description": {
-        "en": "TinyASR voice input with the Tamil, Telugu, Kannada, and Malayalam language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Тамильский, Телугу, Каннада и Малаялам. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 泰米尔语、泰卢固语、卡纳达语和马拉雅拉姆语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "タミル語、テルグ語、カンナダ語、マラヤーラム語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Tamil, Telugu, Canarés y Malayálam preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Tamoul, Télougou, Kannada et Malayalam présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tamil, Telugu, Kannada und Malayalam. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Tâmil, Télugo, Canarim e Malaiala pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Tamil, Telugu, Kannada, and Malayalam language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Тамильский, Телугу, Каннада и Малаялам. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 泰米尔语、泰卢固语、卡纳达语和马拉雅拉姆语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "タミル語、テルグ語、カンナダ語、マラヤーラム語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Tamil, Telugu, Canarés y Malayálam preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Tamoul, Télougou, Kannada et Malayalam présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tamil, Telugu, Kannada und Malayalam. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Tâmil, Télugo, Canarim e Malaiala pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1292,12 +1292,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/ta-te-kn-ml"
           },
           "engines": {
@@ -1319,14 +1319,14 @@
         "pt": "Entrada de voz TinyASR — Húngaro, Finlandês e Estoniano"
       },
       "description": {
-        "en": "TinyASR voice input with the Hungarian, Finnish, and Estonian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Венгерский, Финский и Эстонский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 匈牙利语、芬兰语和爱沙尼亚语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ハンガリー語、フィンランド語、エストニア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Húngaro, Finés y Estonio preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Hongrois, Finnois et Estonien présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Ungarisch, Finnisch und Estnisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Húngaro, Finlandês e Estoniano pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Hungarian, Finnish, and Estonian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Венгерский, Финский и Эстонский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 匈牙利语、芬兰语和爱沙尼亚语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ハンガリー語、フィンランド語、エストニア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Húngaro, Finés y Estonio preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Hongrois, Finnois et Estonien présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Ungarisch, Finnisch und Estnisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Húngaro, Finlandês e Estoniano pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1345,12 +1345,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/hu-fi-et"
           },
           "engines": {
@@ -1372,14 +1372,14 @@
         "pt": "Entrada de voz TinyASR — Romeno e Albanês"
       },
       "description": {
-        "en": "TinyASR voice input with the Romanian and Albanian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Румынский и Албанский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 罗马尼亚语和阿尔巴尼亚语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ルーマニア語、アルバニア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Rumano y Albanés preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Roumain et Albanais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Rumänisch und Albanisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Romeno e Albanês pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Romanian and Albanian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Румынский и Албанский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 罗马尼亚语和阿尔巴尼亚语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ルーマニア語、アルバニア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Rumano y Albanés preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Roumain et Albanais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Rumänisch und Albanisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Romeno e Albanês pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1398,12 +1398,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/ro-sq"
           },
           "engines": {
@@ -1425,14 +1425,14 @@
         "pt": "Entrada de voz TinyASR — Grego"
       },
       "description": {
-        "en": "TinyASR voice input with the Greek language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Греческий. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 希腊语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ギリシャ語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Griego preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Grec présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Griechisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Grego pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Greek language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Греческий. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 希腊语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ギリシャ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Griego preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Grec présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Griechisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Grego pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1451,12 +1451,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/el"
           },
           "engines": {
@@ -1478,14 +1478,14 @@
         "pt": "Entrada de voz TinyASR — Georgiano e Armênio"
       },
       "description": {
-        "en": "TinyASR voice input with the Georgian and Armenian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Грузинский и Армянский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 格鲁吉亚语和亚美尼亚语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ジョージア語、アルメニア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Georgiano y Armenio preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Géorgien et Arménien présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Georgisch und Armenisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Georgiano e Armênio pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Georgian and Armenian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Грузинский и Армянский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 格鲁吉亚语和亚美尼亚语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ジョージア語、アルメニア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Georgiano y Armenio preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Géorgien et Arménien présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Georgisch und Armenisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Georgiano e Armênio pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1504,12 +1504,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/ka-hy"
           },
           "engines": {
@@ -1531,14 +1531,14 @@
         "pt": "Entrada de voz TinyASR — Cantonês"
       },
       "description": {
-        "en": "TinyASR voice input with the Cantonese language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Кантонский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 粤语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "広東語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Cantonés preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Cantonais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Kantonesisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Cantonês pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Cantonese language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Кантонский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 粤语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "広東語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Cantonés preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Cantonais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Kantonesisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Cantonês pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1557,12 +1557,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/yue"
           },
           "engines": {
@@ -1584,14 +1584,14 @@
         "pt": "Entrada de voz TinyASR — Lituano e Letão"
       },
       "description": {
-        "en": "TinyASR voice input with the Lithuanian and Latvian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Литовский и Латышский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 立陶宛语和拉脱维亚语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "リトアニア語、ラトビア語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Lituano y Letón preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Lituanien et Letton présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Litauisch und Lettisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Lituano e Letão pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Lithuanian and Latvian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Литовский и Латышский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 立陶宛语和拉脱维亚语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "リトアニア語、ラトビア語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Lituano y Letón preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Lituanien et Letton présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Litauisch und Lettisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Lituano e Letão pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1610,12 +1610,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/lt-lv"
           },
           "engines": {
@@ -1637,14 +1637,14 @@
         "pt": "Entrada de voz TinyASR — Curdo"
       },
       "description": {
-        "en": "TinyASR voice input with the Kurdish language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Курдский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 库尔德语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "クルド語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Kurdo preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Kurde présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Kurdisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Curdo pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Kurdish language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Курдский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 库尔德语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "クルド語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Kurdo preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Kurde présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Kurdisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Curdo pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1663,12 +1663,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/ku"
           },
           "engines": {
@@ -1690,14 +1690,14 @@
         "pt": "Entrada de voz TinyASR — Tártaro e Bashkir"
       },
       "description": {
-        "en": "TinyASR voice input with the Tatar and Bashkir language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Татарский и Башкирский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 鞑靼语和巴什基尔语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "タタール語、バシキール語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Tártaro y Baskir preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Tatar et Bachkir présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tatarisch und Baschkirisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Tártaro e Bashkir pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Tatar and Bashkir language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Татарский и Башкирский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 鞑靼语和巴什基尔语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "タタール語、バシキール語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Tártaro y Baskir preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Tatar et Bachkir présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tatarisch und Baschkirisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Tártaro e Bashkir pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1716,12 +1716,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/tt-ba"
           },
           "engines": {
@@ -1743,14 +1743,14 @@
         "pt": "Entrada de voz TinyASR — Mongol"
       },
       "description": {
-        "en": "TinyASR voice input with the Mongolian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Монгольский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 蒙古语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "モンゴル語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Mongol preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Mongol présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Mongolisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Mongol pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Mongolian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Монгольский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 蒙古语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "モンゴル語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Mongol preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Mongol présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Mongolisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Mongol pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1769,12 +1769,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/mn"
           },
           "engines": {
@@ -1796,14 +1796,14 @@
         "pt": "Entrada de voz TinyASR — Tadjique"
       },
       "description": {
-        "en": "TinyASR voice input with the Tajik language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Таджикский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 塔吉克语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "タジク語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Tayiko preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Tadjik présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tadschikisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Tadjique pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Tajik language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Таджикский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 塔吉克语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "タジク語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Tayiko preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Tadjik présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tadschikisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Tadjique pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1822,12 +1822,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/tg"
           },
           "engines": {
@@ -1849,14 +1849,14 @@
         "pt": "Entrada de voz TinyASR — Turcomeno"
       },
       "description": {
-        "en": "TinyASR voice input with the Turkmen language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Туркменский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 土库曼语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "トルクメン語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Turcomano preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Turkmène présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Turkmenisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Turcomeno pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Turkmen language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Туркменский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 土库曼语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "トルクメン語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Turcomano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Turkmène présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Turkmenisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Turcomeno pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1875,12 +1875,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/tk"
           },
           "engines": {
@@ -1902,14 +1902,14 @@
         "pt": "Entrada de voz TinyASR — Amárico"
       },
       "description": {
-        "en": "TinyASR voice input with the Amharic language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Амхарский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 阿姆哈拉语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "アムハラ語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Amárico preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Amharique présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Amharisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Amárico pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Amharic language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Амхарский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 阿姆哈拉语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "アムハラ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Amárico preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Amharique présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Amharisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Amárico pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1928,12 +1928,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/am"
           },
           "engines": {
@@ -1955,14 +1955,14 @@
         "pt": "Entrada de voz TinyASR — Bielorrusso"
       },
       "description": {
-        "en": "TinyASR voice input with the Belarusian language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Белорусский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 白俄罗斯语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ベラルーシ語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Bielorruso preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Biélorusse présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Belarussisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Bielorrusso pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Belarusian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Белорусский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 白俄罗斯语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ベラルーシ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Bielorruso preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Biélorusse présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Belarussisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Bielorrusso pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -1981,12 +1981,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/be"
           },
           "engines": {
@@ -2008,14 +2008,14 @@
         "pt": "Entrada de voz TinyASR — Bengali"
       },
       "description": {
-        "en": "TinyASR voice input with the Bangla language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Бенгальский. Устанавливает общий плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 孟加拉语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "ベンガル語 の言語パックを選択した TinyASR 音声入力です。共通プラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Bengalí preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Bengali présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Bengalisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Bengali pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the Bangla language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Бенгальский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 孟加拉语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ベンガル語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Bengalí preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Bengali présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Bengalisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Bengali pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -2034,12 +2034,12 @@
       },
       "versions": [
         {
-          "version": "1.4.0",
-          "publishTimestamp": 1798491595,
+          "version": "1.4.1",
+          "publishTimestamp": 1798491753,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "7c910a4ba6260e8ff1336a029230d2c6fbe9be4b",
+            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
             "path": "packs/bn"
           },
           "engines": {
