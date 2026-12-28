@@ -1,0 +1,164 @@
+# dsh-tinyasr-voice
+
+**Lokale Spracheingabe für Russisch und Englisch in [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), auf Basis von [TinyASR](https://github.com/dkaraush/tinyasr).**
+
+[![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or-later-blue.svg)](LICENSE)
+[![DSH 0.4.0-rc.1](https://img.shields.io/badge/DSH-0.4.0--rc.1-6f7cf6.svg)](#kompatibilität)
+
+[English](README.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | Deutsch | [Português](README.pt.md)
+
+`dsh-tinyasr-voice` fügt dem Nachrichtenfeld von DSH eine Mikrofon-Schaltfläche hinzu. Diktieren Sie eine Aufgabe auf Russisch oder Englisch, drücken Sie Stopp, prüfen Sie die bearbeitbare Transkription im Entwurf und senden Sie sie selbst ab. Audio wird auf Ihrem Computer verarbeitet und nie an einen Cloud-Dienst gesendet.
+
+> Community-Plugin. Steht in keiner Verbindung zu DeepSeek oder Telegram Messenger und wird von ihnen nicht unterstützt.
+
+## Kompatibilität
+
+| Komponente | Unterstützt |
+|---|---|
+| **DeepSeek Harness** | **0.4.0-rc.1** — mit genau dieser Version erstellt und getestet |
+| Angegebener Bereich | `engines.dsh: ^0.4.0-rc.1` (DSH prüft ihn bei der Installation) |
+| Ältere DSH-Versionen | Nicht unterstützt: Ihnen fehlen der experimentelle Sprachdienst und die Sprach-UI, die dieses Bundle verwendet |
+| Zukünftige DSH 0.5+ | Nicht angegeben; das Bundle bindet experimentelle Client-Pakete von 0.4.0-rc.1 ein und benötigt möglicherweise ein Update |
+| Node.js | `>=22`; getestet mit Node `24.22.1` |
+| Host-Plattformen | macOS (getestet auf Apple Silicon); Node.js-Worker und WebAssembly sind plattformunabhängig |
+
+Die Karte des installierten Plugins zeigt **TinyASR voice input** / **Голосовой ввод TinyASR**. Wenn DSH das Bundle wegen Inkompatibilität ablehnt, umgehen Sie die Prüfung nicht: Die experimentelle Client-API ist versionsempfindlich.
+
+## Installation
+
+Das Repository ist sowohl ein DSH-Bundle als auch ein Plugin-Marktindex (`index.json` im Repository-Stamm).
+
+### Variante A — Installation über die DSH-Registerkarte Discover (empfohlen)
+
+1. Öffnen Sie **Plugins** in der DSH-Seitenleiste.
+2. Aktivieren Sie unter **Experimental plugins** die Option **Custom plugin indexes**.
+3. Öffnen Sie **Discover → Add index source** und geben Sie Folgendes ein:
+
+   ```text
+   git+https://github.com/rumoz/dsh-tinyasr-voice.git
+   ```
+
+   DSH liest `index.json` aus dem Standardzweig.
+4. Wählen Sie **TinyASR voice input** und klicken Sie auf **Install**. Die Bestätigung zeigt den angehefteten Git-Commit; bestätigen Sie ihn.
+
+DSH prüft `engines.dsh` vor der Installation. Das Git-Paket enthält die Modelldateien, daher ist kein separater Schritt zum Herunterladen der Modelle erforderlich.
+
+### Variante B — Bundle manuell hinzufügen
+
+Klonen Sie das Repository (oder entpacken Sie das Tarball-Archiv der Version) und wählen Sie dessen Stammverzeichnis unter **Plugins → Add plugin** aus:
+
+```bash
+git clone https://github.com/rumoz/dsh-tinyasr-voice.git
+```
+
+Das Stammverzeichnis ist das Bundle: `cordis.patch.yml`, `lib/`, `models/`, `runtime/` und `locale/` befinden sich alle darin. Python, Rust oder ein Compiler sind nicht erforderlich. Die Installation umfasst etwa 41 MiB, größtenteils die mitgelieferten TinyASR-Modelle.
+
+Das neueste gepackte Archiv ist unter [GitHub Releases](https://github.com/rumoz/dsh-tinyasr-voice/releases) verfügbar. Prüfen Sie es mit der veröffentlichten `SHA256SUMS.txt`.
+
+## Verwendung
+
+1. Klicken Sie auf das **Mikrofon** zwischen Modellauswahl und Senden. Erlauben Sie bei der ersten Verwendung den Mikrofonzugriff in macOS und DSH.
+2. Sprechen Sie Russisch oder Englisch. Die gesprochene Sprache wird automatisch von `tinylid` erkannt (mit einem Fallback über die Wahrscheinlichkeit des Rohaudios für sehr kurze Aufnahmen); Aufnahmen kürzer als 1,8 Sekunden werden mit Stille aufgefüllt, damit Ein-Wort-Befehle erkannt werden. Gemischt russisch-englische Rede wird in der vorherrschenden Sprache erkannt.
+3. Während der Aufnahme werden eine Wellenform und ein Live-Timer wie `0:05 / 10:00` angezeigt. In den letzten 30 Sekunden wird der Timer zu einer Warnung, **„Automatischer Stopp in 0:30“** / **„Автостоп через 0:30“**, die jede Sekunde aktualisiert wird.
+4. Klicken Sie auf die quadratische Schaltfläche **Stoppen Sie und transkribieren Sie**, um vorzeitig zu beenden. Nach 10 Minuten wird die Aufnahme automatisch beendet und transkribiert: Die Transkription bis zum Limit wird in den Entwurf eingefügt, und die Aufnahmezeile behält den Hinweis **„Aufnahmelimit erreicht. Die Transkription bis zum Limit wurde in den Entwurf eingefügt; bitte erneut aufnehmen, um fortzufahren.“** (die russische Übersetzung ist enthalten). Die Grenze ist daher im Voraus sichtbar und niemals stillschweigend.
+5. Verwenden Sie das Kreuz oder `Esc`, um abzubrechen und das Audio zu verwerfen. Sie können den eingefügten Text vor dem Senden bearbeiten; DSH sendet ihn nie automatisch. Wenn sich der Entwurf während der Erkennung ändert, bleibt die Transkription erhalten und kann an der Cursorposition eingefügt werden.
+
+Stille oder Geräusche ohne Sprache melden **„Keine Sprache erkannt“**. Die erste Erkennung nach dem Start des Workers lädt die WebAssembly-Laufzeit und die Modelle (etwa 0,4 Sekunden auf einem Apple M1 Pro); danach wird eine 3,5-Sekunden-Phrase in etwa 0,7 Sekunden transkribiert. Eine 125-Sekunden-Aufnahme wurde angenommen und in etwa 7,5 Sekunden vollständig transkribiert.
+
+### Einstellungen
+
+Öffnen Sie **Plugins → TinyASR voice input**, um die Erkennungssprache (`auto`, Russisch oder Englisch) und das Eingabegerät mit Live-Pegelvorschau zu wählen und den aktuellen Status des Anbieters zu prüfen. Die Auswahl wird über die Spracheingabe-Einstellungen von DSH im aktiven Profil gespeichert.
+
+Die Standardsprache ist `auto`. Um eine Sprache ohne die UI festzulegen, setzen Sie `language` in der Zeile `speech-to-text` in `cordis.patch.yml` (Werte `auto`, `ru`, `en`) und verbinden Sie die Zeile neu bzw. laden Sie sie neu. Wenn Sie ein Profil-Override hinzufügen, geben Sie die vollständige Konfiguration an; ein Teil-Override ersetzt die gesamte `config` und entfernt erforderliche Felder:
+
+```yaml
+- id: speech-to-text
+  name: "@deepseek-ai/dsh-experimental-speech-to-text"
+  config:
+    defaultProvider: tinyasr-local
+    autoOrder: [tinyasr-local]
+    language: ru
+```
+
+### Ändern des Dauerlimits
+
+Der Standardwert ist **600 Sekunden (10 Minuten)**. Halten Sie diese Werte synchron:
+
+- `api-speech-to-text.config.maxDurationSeconds` — Limit für Remote und UI-Timer (Standard `600`);
+- `tinyasr-voice.config.maxDurationSeconds` — Worker-Limit (Standard `600`);
+- `api-speech-to-text.config.maxAudioBytes` — muss mindestens `maxDurationSeconds * 32000 + 44` betragen (Standard `20971520`, 20 MiB).
+
+Timer und Warnung lesen den Remote-Katalog automatisch aus, und der Worker liest sein eigenes konfiguriertes Limit. Längere Aufnahmen bleiben im Speicher von Browser und Host und werden als eine einzige base64-Anfrage übertragen; erhöhen Sie das Limit daher mit Vorsicht.
+
+### Aktualisierung
+
+Installieren Sie die neuere Version aus derselben Discover-Quelle oder holen Sie sich das Repository bzw. die Version und ersetzen Sie das lokale Bundle. Der Kompatibilitätsbereich wird erneut geprüft. Zwischengespeicherte Profile werden durch Updates nicht verändert; die Modelle befinden sich im installierten Paket.
+
+## Datenschutz und Sicherheit
+
+- Die Mikrofonaufnahme, das Resampling auf 16 kHz und die WAV-Kodierung finden im DSH-Client statt.
+- Die WAV-Aufnahme wird nur an das lokale authentifizierte DSH-Remote und den host-lokalen Anbieter `tinyasr-local` gesendet. Anbieter und Worker (`src/index.js`, `src/worker.js`) stellen keine Netzwerkanfragen.
+- Audio wird weder in das DSH-Sitzungsprotokoll noch in eine Datei geschrieben; nur der Text, den Sie zum Senden auswählen, wird Teil der Unterhaltung. Temporäres Audio bleibt im Speicher, und der Worker beendet sich nach fünf Minuten Leerlauf, bei Deaktivierung des Plugins oder sofort, wenn die Erkennung abgebrochen wird.
+- Das Plugin führt vertrauenswürdigen Host-Code innerhalb von DSH aus, wie jedes DSH-Bundle. Prüfen Sie den Quellcode in [src/](src/) oder installieren Sie aus dem im Index angehefteten Commit.
+- Um eine Sicherheitslücke zu melden, folgen Sie [SECURITY.md](SECURITY.md); hängen Sie keine privaten Audiodaten oder Zugangsdaten an ein öffentliches Issue an.
+
+## Architektur und Repository-Struktur
+
+Die Struktur folgt den DSH-Paketkonventionen: erstellte Runtime-Dateien in `src/`, kompilierte Paketexporte in `lib/`, Tests und Fixtures in `tests/`, lokalisierte Anzeigemetadaten in `locale/` und ein statischer Plugin-Marktindex im Repository-Stamm.
+
+| Pfad | Zweck |
+|---|---|
+| [`src/index.js`](src/index.js) | Host-Anbieter `tinyasr-local` für `ctx.speechToText`: Anbieterregistrierung, Warteschlange, Abbruch, Freigabe bei Leerlauf, konfigurierte Dauer. |
+| [`src/worker.js`](src/worker.js) | Node.js-`worker_threads`-Brücke zur TinyASR-C/WebAssembly-API: Modellladen, `tinylid_detect`/`tinylid_predict`, `tinyasr_file_*`, WAV-Validierung, Stille-Auffüllung. |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modifizierter MIT-Fork des DSH-Clients `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1: Timer, 30-Sekunden-Warnung, Auto-Stopp-Hinweis, EN/RU-Zeichenketten, auf dieses Plugin abgestimmte Einstellungen. |
+| [`lib/`](lib/) | Build-Ausgabe von `npm run build`; eingecheckt, damit Git-/npm-Installationen ohne Build-Schritt funktionieren. Die Paketexporte zeigen hierher. |
+| [`cordis.patch.yml`](cordis.patch.yml) | Registriert den Anbieter und verbindet die mitgelieferten Hosts `speech-to-text` und `api-speech-to-text` sowie den Client dieses Bundles. Die vorhandene `ui-voice-input`-Zeile wird durch den Client dieses Plugins mit Timer-Unterstützung ersetzt. |
+| [`models/`](models/) | Angeheftetes TinyASR-INT4-Paket `en-ru-uk`, Silero VAD, `tinypar`, `tinylid` (gzip-Dateien, SHA-256 verifiziert). |
+| [`runtime/`](runtime/) | Unveränderte TinyASR-10-WebAssembly-Builds (relaxed SIMD und SIMD-Fallback). |
+| [`locale/*.json`](locale/) | Titel und Beschreibung des Plugin-Managers in allen acht DSH-Sprachen: `en`, `ru`, `zh`, `ja`, `es`, `fr`, `de`, `pt`. |
+| [`scripts/build.mjs`](scripts/build.mjs) | Kopiert `src/*` nach `lib/*` und prüft, ob die Client-Modul-ID mit dem Paketnamen übereinstimmt. |
+| [`scripts/check-client.mjs`](scripts/check-client.mjs) | Statische Vertragsprüfungen für die Fork-Marker des Clients und die Aktualität des Build-Artefakts. |
+| [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | Überprüft die SHA-256 aller Modell- und WASM-Dateien. |
+| [`scripts/transcribe.mjs`](scripts/transcribe.mjs) | CLI-Diagnose mit demselben `lib/worker.js` wie der Anbieter. |
+| [`tests/provider-smoke.mjs`](tests/provider-smoke.mjs) | Reproduzierbare Tests mit synthetischen RU/EN-Fixtures (lange und kurze Phrasen), Warteschlange, Freigabe bei Leerlauf und Abbruch. |
+| [`index.json`](index.json) | DSH-Plugin-Marktindex Format 1 für Discover; Version an einen Commit und `engines.dsh` gebunden. |
+| [`.github/workflows/`](.github/workflows/) | CI bei Pushes/PRs und taggesteuerte Release-Artefakte (`.tgz` + `SHA256SUMS.txt`). |
+
+### Build und Tests
+
+Voraussetzungen: Node.js 22 oder neuer und npm. Zur Laufzeit werden keine Abhängigkeiten benötigt; die Modelle und WASM werden mit dem Paket ausgeliefert.
+
+```bash
+npm ci
+npm run build
+npm run check
+npm pack
+```
+
+`npm run check` führt den Build, die Vertragsprüfungen des Client-Forks, die Prüfsummenverifikation der Assets und die Provider-Smoke-Tests aus. Zur direkten Diagnose einer Aufnahme:
+
+```bash
+node scripts/transcribe.mjs /absolute/path/recording.wav auto
+```
+
+Die Eingabe muss eine kanonische 16-kHz-Mono-PCM16-WAV-Datei sein. Die Tests prüfen: automatische Erkennung von Russisch und Englisch; kurze Befehle „Привет!“ und „Hello!“; 125-Sekunden-Audio wird akzeptiert und transkribiert; Warteschlange, Abbruch, Freigabe des Workers bei Leerlauf und Weitergabe des konfigurierten Limits.
+
+## Einschränkungen
+
+- **TinyASR ist ASR, nicht TTS.** Weder das Modell noch `dkaraush/tinyasr` können Text laut vorlesen. DSH verfügt über eine separate Funktion **Read aloud** mit DeepSeek TTS, die nichts mit diesem Plugin zu tun hat.
+- Eine einzelne Aufnahme ist standardmäßig auf **10 Minuten** begrenzt. Bei Erreichen des Limits wird die aktuelle Aufnahme mit vorheriger Warnung und einem Hinweis nach dem Stopp beendet; um fortzufahren, nehmen Sie ein weiteres Fragment auf, das an der Cursorposition eingefügt wird. Das Limit ist wie oben beschrieben konfigurierbar.
+- Wenn Sie aus dem DSH-Fenster wechseln oder den Tab ausblenden, wird eine aktive Aufnahme ohne Meldung abgebrochen. Schließen Sie das Diktat ab, bevor Sie die Anwendung wechseln.
+- Timer-, Warnungs-, Hinweis-, Einstellungs- und Plugin-Karten-Zeichenketten sind für alle acht DSH-UI-Sprachen lokalisiert: Englisch, Russisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Französisch, Deutsch und Portugiesisch. Die Host-Fehlerdiagnosen des TinyASR-Anbieters sind auf Russisch verfasst und erscheinen unter dem lokalisierten Fehlerpräfix.
+- Das Plugin verwendet experimentelle DSH-0.4.0-rc.1-Pakete und einen kompilierten Client-Fork. Ein DSH-Upgrade erfordert die Aktualisierung des Forks und das erneute Ausführen der Prüfungen; `engines.dsh` verhindert absichtlich eine ungeprüfte Installation auf 0.5+.
+- Aktivieren Sie das mitgelieferte Bundle **Voice Input** (`@deepseek-ai/dsh-experimental-voice-input-bundle`) nicht zusammen mit diesem Plugin: Beide registrieren die Zeilen `speech-to-text` und `api-speech-to-text`. Wenn Voice Input aktiviert ist, deaktivieren Sie es zuerst.
+- Es wird keine offizielle Unterstützung durch DeepSeek oder Telegram impliziert. TinyASR und seine Modelle sind GPL-3.0-or-later; das Plugin ist ebenfalls GPL-3.0-or-later.
+
+## Lizenz
+
+Das Plugin sowie die TinyASR-Modelle und -Laufzeit werden unter **GPL-3.0-or-later** vertrieben. Siehe [LICENSE](LICENSE) und [LICENSE.tinyasr](LICENSE.tinyasr). Silero VAD ist MIT ([LICENSE.silero-vad](LICENSE.silero-vad)). Die Browserhälfte ist ein modifizierter Fork des MIT-lizenzierten Voice-Input-Clients von DSH ([LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)); die Änderungen sind in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) aufgeführt.
+
+Modellquelle: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), Revision `7a22af6ecb5b28aab96afb92be6b528b079a4d7d`. Laufzeitquelle: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), Commit `39021c5372df3d311c9968583c60331e03ab097b`. Genaue Digests stehen in [`models/README.md`](models/README.md) und [`runtime/README.md`](runtime/README.md).
+
+Die Versionsgeschichte finden Sie in [CHANGELOG.md](CHANGELOG.md), den Entwicklungsablauf in [CONTRIBUTING.md](CONTRIBUTING.md) und die private Meldung von Sicherheitslücken in [SECURITY.md](SECURITY.md).

@@ -2,6 +2,20 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] — 2026-12-28
+
+### Added
+
+- Full localization for all eight DSH UI languages: English, Russian, Simplified Chinese, Japanese, Spanish, French, German and Portuguese.
+- Plugin Manager metadata in `locale/{de,en,es,fr,ja,pt,ru,zh}.json`.
+- Localized timer, 30-second warning and auto-stop notice strings in the client fork for all eight languages.
+- Localized README translations (`README.de.md`, `README.es.md`, `README.fr.md`, `README.ja.md`, `README.pt.md`, `README.ru.md`, `README.zh.md`) with a shared language switcher.
+- Localized Discover index metadata in all eight languages.
+
+### Changed
+
+- Version bumped to `1.2.0`; package compatibility remains DeepSeek Harness 0.4.0-rc.1.
+
 ## [1.1.0] — 2026-12-28
 
 ### Added

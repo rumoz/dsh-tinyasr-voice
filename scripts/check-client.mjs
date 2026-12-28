@@ -23,8 +23,20 @@ const required = [
   't(`recordingAutoStopped`)',
   'recordingWarning:`Auto-stop in {remaining}`',
   'recordingWarning:`Автостоп через {remaining}`',
+  'recordingWarning:`{remaining} 后自动停止`',
+  '"recordingWarning":`あと {remaining} で自動停止`',
+  'recordingWarning:`Detención automática en {remaining}`',
+  'recordingWarning:`Arrêt automatique dans {remaining}`',
+  'recordingWarning:`Automatischer Stopp in {remaining}`',
+  'recordingWarning:`Paragem automática em {remaining}`',
   'recordingAutoStopped:`Recording limit reached.',
   'recordingAutoStopped:`Достигнут лимит записи.',
+  'recordingAutoStopped:`已达到录音上限。',
+  '"recordingAutoStopped":`録音の上限に達しました。',
+  'recordingAutoStopped:`Se alcanzó el límite de grabación.',
+  'recordingAutoStopped:`Limite d’enregistrement atteinte.',
+  'recordingAutoStopped:`Aufnahmelimit erreicht.',
+  'recordingAutoStopped:`Limite de gravação atingido.',
 ];
 for (const marker of required) {
   if (!built.includes(marker)) throw new Error(`Client fork is missing marker: ${marker}`);
@@ -34,6 +46,9 @@ if (built.includes('@deepseek-ai/dsh-experimental-voice-input-bundle')) {
 }
 if (!built.includes(`id:\`${pkg.name}\``)) throw new Error('Client module id does not match package name');
 if (!source.includes(`id:\`${pkg.name}\``)) throw new Error('Client source id does not match package name');
+if ((built.match(/recordingAutoStopped/g) ?? []).length < 9) {
+  throw new Error('Client fork must contain auto-stop strings for all eight DSH locales plus the component usage');
+}
 
 for (const file of ['lib/index.js', 'lib/worker.js', 'lib/voice-ui.client.js']) {
   const content = readFileSync(join(root, file), 'utf8');

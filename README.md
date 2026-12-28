@@ -7,7 +7,7 @@
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or-later-blue.svg)](LICENSE)
 [![DSH 0.4.0-rc.1](https://img.shields.io/badge/DSH-0.4.0--rc.1-6f7cf6.svg)](#compatibility)
 
-English | [Русский](README.ru.md)
+English | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
 `dsh-tinyasr-voice` adds a microphone button to the DSH message composer. Dictate a task in Russian or English, press Stop, review the editable transcript in the draft, and send it yourself. Audio is processed on your computer and never sent to a cloud service.
 
@@ -117,7 +117,7 @@ The layout follows DSH package conventions: authored runtime files in `src/`, bu
 | [`cordis.patch.yml`](cordis.patch.yml) | Registers the provider and wires the shipped `speech-to-text`, `api-speech-to-text` hosts plus this bundle's client. The stock `ui-voice-input` row is replaced by this plugin's timer-aware client. |
 | [`models/`](models/) | Pinned TinyASR `en-ru-uk` INT4 pack, Silero VAD, `tinypar`, `tinylid` (gzip files, verified SHA-256). |
 | [`runtime/`](runtime/) | Unmodified upstream TinyASR 10 WebAssembly builds (SIMD relaxed and SIMD fallback). |
-| [`locale/en.json`](locale/en.json), [`locale/ru.json`](locale/ru.json) | Plugin Manager title and description in English and Russian. |
+| [`locale/*.json`](locale/) | Plugin Manager title and description in all eight DSH languages: `en`, `ru`, `zh`, `ja`, `es`, `fr`, `de`, `pt`. |
 | [`scripts/build.mjs`](scripts/build.mjs) | Copies `src/*` to `lib/*` and checks that the client module id matches the package name. |
 | [`scripts/check-client.mjs`](scripts/check-client.mjs) | Static contract checks for the client fork markers and built artifact freshness. |
 | [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | Verifies SHA-256 of all model and WASM files. |
@@ -150,7 +150,7 @@ The input must be canonical 16 kHz mono PCM16 WAV. The tests verify: Russian and
 - **TinyASR is ASR, not TTS.** Neither the model nor `dkaraush/tinyasr` can read text aloud. DSH has a separate **Read aloud** feature using DeepSeek TTS, unrelated to this plugin.
 - A single recording is limited to **10 minutes** by default. At the limit the current recording stops with a prior warning and a post-stop notice; to continue, record another fragment and it will be inserted at the cursor. The limit is configurable as described above.
 - Switching away from the DSH window or hiding the tab cancels an active recording without a message. Finish dictation before switching apps.
-- English and Russian UI strings are localized for the timer, notices and settings; Host error diagnostics are written in Russian and appear under the English failure prefix in an English locale. Other DSH UI languages keep upstream translations for the legacy voice-input controls, while the new timer strings are translated only in English and Russian.
+- Timer, warning, notice, settings and plugin-card strings are localized for all eight DSH UI languages: English, Russian, Simplified Chinese, Japanese, Spanish, French, German and Portuguese. Host error diagnostics from the TinyASR provider are written in Russian and appear under the localized failure prefix.
 - The plugin uses experimental DSH 0.4.0-rc.1 packages and a compiled client fork. A DSH upgrade requires updating the fork and re-running the checks; `engines.dsh` deliberately prevents an unverified 0.5+ install.
 - Do not enable the stock **Voice Input** bundle (`@deepseek-ai/dsh-experimental-voice-input-bundle`) together with this plugin: both register `speech-to-text` and `api-speech-to-text` rows. If Voice Input is enabled, disable it first.
 - No official DeepSeek or Telegram support is implied. TinyASR and its models are GPL-3.0-or-later; the plugin is also GPL-3.0-or-later.
