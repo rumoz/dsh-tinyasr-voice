@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: English, Russian, Ukrainian (en-ru-uk.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-en-ru-uk'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

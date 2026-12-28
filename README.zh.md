@@ -38,7 +38,7 @@
 | 语音活动检测 | 内置 Silero VAD | Silero VAD 随包提供，并由 TinyASR 和 `tinylid` 使用。 |
 | 速度 | 上游基准测试：Apple M5 Pro（4 线程）上约 155× 实时速度，单线程 WASM 约 65× | 在 Apple M1 Pro 上实测：语言包加载约 0.4 秒，3.5 秒的短语约 0.7 秒，125 秒的录音约 7.5 秒。 |
 | 运行时 | 带 C API 的 Rust 库，原生多线程、WebAssembly SIMD 和 relaxed SIMD | Node.js worker 中的官方单线程 WebAssembly 构建；安装时无需 Python、Rust 或编译器。 |
-| 语言包交付 | 语言包位于仓库 / Hugging Face 中 | 37 个轻量级 Discover 版本依赖共享核心包；所选 `~30–38 MiB` 语言包在激活时或在插件卡片中选择时下载，经 SHA-256 校验并缓存。 |
+| 语言包交付 | 语言包位于仓库 / Hugging Face 中 | 37 个自包含的 Discover 版本携带共享插件代码和资产；所选 `~30–38 MiB` 语言包在激活时或在插件卡片中选择时下载，经 SHA-256 校验并缓存。 |
 | 许可证与费用 | GPL-3.0-or-later，免费且开源 | GPL-3.0-or-later；无需账户、API 密钥、订阅或按分钟计费的云服务费用。 |
 
 **仍存在的差异：** 此 DSH 集成尚未呈现 TinyASR 的实时部分流式传输、话语结束事件或词级时间戳，并且使用的是单线程 WebAssembly 运行时而非原生多线程。这些是 UI/运行时层面的增强，而非缺少语言覆盖。
@@ -76,7 +76,7 @@
 4. 搜索 **TinyASR**。Discover 会显示 **37 个语言包版本**，每个版本以其包含的语言命名，例如 **TinyASR voice input — English, Russian, and Ukrainian** 或 **TinyASR voice input — Chinese**。
 5. 选择包含所需语言的版本并点击 **Install**。确认信息会固定该版本的提交和 `packs/<pack-id>` 源目录。
 
-每个版本都依赖共享核心包 `dsh-tinyasr-voice` 并预选其语言包。激活后，所选语言包会自动从固定的 Hugging Face 修订版（或 HF-Mirror）下载，按其 SHA-256 校验并缓存。进度和取消会显示在插件卡片中。无需手动下载。
+每个版本都是一个自包含的包，包含共享插件代码和资产以及预先选定的语言包。激活后，所选语言包会自动从固定的 Hugging Face 修订版（或 HF-Mirror）下载，按其 SHA-256 校验并缓存。进度和取消会显示在插件卡片中。无需手动下载。
 
 **安装一个版本即可。** 额外的语言包会在该已安装插件的卡片内添加，因此无需再安装另一个版本。
 
@@ -163,7 +163,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 | [`lib/`](lib/) | `npm run build` 的构建输出；已提交，因此 Git/npm 安装无需构建步骤即可工作。包导出指向此处。 |
 | [`cordis.patch.yml`](cordis.patch.yml) | 根/核心注册：提供程序配置 `defaultPack: en-ru-uk`、`autoDownload: true`、随附的 `speech-to-text` 和 `api-speech-to-text` 主机以及共享客户端行。 |
 | [`packs.json`](packs.json) | 37 个当前上游语言包的固定目录：ID、文件、语言代码、大小、SHA-256 摘要、Hugging Face 修订版和来源。 |
-| [`packs/<id>/`](packs/) | 37 个生成的轻量级 Discover 版本。每个版本都有本地化元数据、预览、图标，以及一个选择 `defaultPack` 的补丁和对共享核心包的依赖。 |
+| [`packs/<id>/`](packs/) | 37 个生成的自包含 Discover 版本。每个版本都携带共享插件代码和资产，以及本地化元数据、预览、图标和一个选择 `defaultPack` 以自动下载的补丁。 |
 | [`models/`](models/) | 捆绑在核心中的共享 TinyASR 资产：Silero VAD、`tinypar` 和 `tinylid`（gzip，已验证 SHA-256）。语言包不存储在 Git 中。 |
 | [`runtime/`](runtime/) | 未修改的上游 TinyASR 10 WebAssembly 构建（SIMD relaxed 和 SIMD fallback）。 |
 | [`locale/*.json`](locale/) | 插件管理器中全部八种 DSH 语言的标题与描述：`en`、`ru`、`zh`、`ja`、`es`、`fr`、`de`、`pt`。 |

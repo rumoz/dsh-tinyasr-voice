@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Dutch, Swedish, Norwegian, Danish, Icelandic, Afrikaans (nl-sv-no-da-is-af.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-nl-sv-no-da-is-af'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

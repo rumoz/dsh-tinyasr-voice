@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Tatar, Bashkir (tt-ba.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-tt-ba'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

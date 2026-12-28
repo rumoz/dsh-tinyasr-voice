@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Hindi, Marathi, Urdu (hi-mr-ur.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-hi-mr-ur'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

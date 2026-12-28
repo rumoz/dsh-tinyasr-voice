@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Amharic (am.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-am'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

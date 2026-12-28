@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Hungarian, Finnish, Estonian (hu-fi-et.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-hu-fi-et'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

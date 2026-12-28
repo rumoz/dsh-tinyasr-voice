@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Vietnamese (vi.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-vi'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

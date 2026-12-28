@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Kazakh, Kyrgyz (kk-ky.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-kk-ky'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

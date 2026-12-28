@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Arabic (standard + 11 dialects) (ar.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-ar'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

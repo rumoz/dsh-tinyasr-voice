@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Turkish, Azerbaijani (tr-az.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-tr-az'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

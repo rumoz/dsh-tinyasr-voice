@@ -2,12 +2,19 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.4.1] — 2026-12-28
+
+### Fixed
+
+- Discover language-pack editions are now self-contained packages carrying the shared plugin code and assets instead of using a nested Git dependency; pnpm's `ERR_PNPM_EXOTIC_SUBDEP` policy is avoided and installation from Discover works normally.
+- Shared assets in the generated editions are identical Git blobs, so repository object storage is not multiplied by the 37 editions.
+
 ## [1.4.0] — 2026-12-28
 
 ### Added
 
 - **All 37 current TinyASR language packs** (75 languages and script variants) are now supported. Each pack is about 30–38 MiB and is downloaded on demand from the pinned Hugging Face revision or HF-Mirror, verified by exact size and SHA-256 and cached in `$DSH_HOME/cache/tinyasr-voice/packs`.
-- **37 Discover editions** under `packs/<id>/`, one per language pack. Choose an edition before installation; its bundle depends on the shared core and preselects that pack for automatic download on activation.
+- **37 Discover editions** under `packs/<id>/`, one per language pack. Choose an edition before installation; each is self-contained with the shared plugin code/assets and preselects that pack for automatic download on activation.
 - **In-card pack switching:** the plugin card lists all 75 languages and variants. Selecting a language whose pack is not cached shows DSH's native **Download and prepare** control with source choice, measured progress, retry and cancel; other packs can be added later to the same installation.
 - Pack-aware worker lifecycle: switching packs restarts the WASM worker with the selected `.tzf` and language set; `tinylid` now detects languages within the active pack, including German verified end-to-end with the downloaded `fr-de` pack.
 - New `packs.json` pinned catalog, `src/packs.js` downloader/cache, `scripts/build-variants.mjs`, `scripts/build-index.mjs`, `scripts/check-packs.mjs`, and `tests/pack-download-smoke.mjs`.

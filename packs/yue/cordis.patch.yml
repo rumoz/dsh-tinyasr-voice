@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Cantonese (yue.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-yue'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

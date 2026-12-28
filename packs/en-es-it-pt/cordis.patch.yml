@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Spanish, Italian, Portuguese (en-es-it-pt.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-en-es-it-pt'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

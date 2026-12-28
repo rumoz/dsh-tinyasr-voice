@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Indonesian, Malay (id-ms.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-id-ms'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

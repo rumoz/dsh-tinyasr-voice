@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Entrada de voz TinyASR — Bengalí",
-    "description": "Entrada de voz TinyASR con el paquete de idioma Bengalí preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+    "description": "Entrada de voz TinyASR con el paquete de idioma Bengalí preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
     "detail": "docs/DETAIL.md"
   }
 }

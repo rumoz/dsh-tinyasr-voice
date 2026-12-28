@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Uzbek (uz.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-uz'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

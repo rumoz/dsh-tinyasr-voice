@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Gujarati, Bengali, Punjabi, Sinhala, Odia, Assamese (gu-bn-pa-si-or-as.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-gu-bn-pa-si-or-as'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

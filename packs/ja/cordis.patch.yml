@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Japanese (Standard, Hiragana, Katakana) (ja.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-ja'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

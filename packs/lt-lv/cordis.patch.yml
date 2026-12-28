@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Lithuanian, Latvian (lt-lv.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-lt-lv'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

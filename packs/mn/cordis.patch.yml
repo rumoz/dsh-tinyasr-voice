@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Mongolian (mn.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-mn'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

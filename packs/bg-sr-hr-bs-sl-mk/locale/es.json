@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Entrada de voz TinyASR — Búlgaro, Serbio, Croata, Bosnio, Esloveno y Macedonio",
-    "description": "Entrada de voz TinyASR con el paquete de idioma Búlgaro, Serbio, Croata, Bosnio, Esloveno y Macedonio preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+    "description": "Entrada de voz TinyASR con el paquete de idioma Búlgaro, Serbio, Croata, Bosnio, Esloveno y Macedonio preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
     "detail": "docs/DETAIL.md"
   }
 }

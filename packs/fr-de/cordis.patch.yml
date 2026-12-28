@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: French, German (fr-de.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-fr-de'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

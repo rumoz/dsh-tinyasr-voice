@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Belarusian (be.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-be'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

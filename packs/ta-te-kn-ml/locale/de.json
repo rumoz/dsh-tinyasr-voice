@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR-Spracheingabe — Tamil, Telugu, Kannada und Malayalam",
-    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tamil, Telugu, Kannada und Malayalam. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Tamil, Telugu, Kannada und Malayalam. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
     "detail": "docs/DETAIL.md"
   }
 }

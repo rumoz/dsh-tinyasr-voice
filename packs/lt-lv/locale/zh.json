@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR 语音输入 — 立陶宛语和拉脱维亚语",
-    "description": "预选 立陶宛语和拉脱维亚语 语言包的 TinyASR 语音输入。安装共享插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+    "description": "预选 立陶宛语和拉脱维亚语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
     "detail": "docs/DETAIL.md"
   }
 }

@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Bengali (bn.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-bn'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

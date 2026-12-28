@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR voice input — Thai and Lao",
-    "description": "TinyASR voice input with the Thai and Lao language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+    "description": "TinyASR voice input with the Thai and Lao language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
     "detail": "docs/DETAIL.md"
   }
 }

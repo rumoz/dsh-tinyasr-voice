@@ -38,7 +38,7 @@ A comparação baseia-se no [README do TinyASR upstream](https://github.com/dkar
 | Deteção de atividade de voz | Silero VAD integrado | O Silero VAD está incluído e é utilizado pelo TinyASR e pelo `tinylid`. |
 | Velocidade | Benchmarks upstream: ~155× em tempo real num Apple M5 Pro (4 threads), ~65× com WASM de thread única | Medido num Apple M1 Pro: ~0,4 s para carregar o pacote, ~0,7 s para uma frase de 3,5 segundos, ~7,5 s para uma gravação de 125 segundos. |
 | Runtime | Biblioteca Rust com API C, multi-threading nativo, WebAssembly SIMD e relaxed SIMD | Build WebAssembly oficial de thread única num worker Node.js; não é necessário Python, Rust nem compilador na instalação. |
-| Distribuição dos pacotes | Os pacotes de idioma residem no repositório / Hugging Face | 37 edições Discover leves dependem do pacote central partilhado; o pacote selecionado `~30–38 MiB` é transferido na ativação ou quando escolhido na ficha do plugin, verificado por SHA-256 e colocado em cache. |
+| Distribuição dos pacotes | Os pacotes de idioma residem no repositório / Hugging Face | 37 edições Discover autónomas incluem o código e os recursos partilhados do plugin; o pacote selecionado `~30–38 MiB` é transferido na ativação ou quando escolhido na ficha do plugin, verificado por SHA-256 e colocado em cache. |
 | Licença e custo | GPL-3.0-or-later, gratuito e de código aberto | GPL-3.0-or-later; sem conta, chave API, subscrição ou taxa de nuvem por minuto. |
 
 **Diferenças restantes:** Esta integração DSH ainda não apresenta o streaming em direto com texto parcial, os eventos de fim de intervenção nem as marcas temporais por palavra do TinyASR, e utiliza o runtime WebAssembly de thread única em vez de multi-threading nativo. Trata-se de melhorias de UI/runtime, não de cobertura de idiomas em falta.
@@ -76,7 +76,7 @@ O repositório é simultaneamente o pacote central partilhado, um conjunto de ed
 4. Pesquise por **TinyASR**. O Discover mostra **37 edições de pacotes de idioma**, cada uma com os seus idiomas no título, por exemplo **Entrada de voz TinyASR — Inglês, Russo e Ucraniano** ou **Entrada de voz TinyASR — Chinês**.
 5. Selecione a edição para os idiomas de que necessita e clique em **Install**. A confirmação fixa o commit dessa edição e o diretório de origem `packs/<pack-id>`.
 
-Cada edição depende do pacote central partilhado `dsh-tinyasr-voice` e pré-seleciona o seu pacote. Após a ativação, o pacote escolhido é transferido automaticamente da revisão fixada do Hugging Face (ou HF-Mirror), verificado em relação ao seu SHA-256 e colocado em cache. O progresso e o cancelamento são apresentados na ficha do plugin. Não é necessária qualquer transferência manual.
+Cada edição é um pacote autónomo com o código e os recursos partilhados do plugin e um pacote pré-selecionado. Após a ativação, o pacote escolhido é transferido automaticamente da revisão fixada do Hugging Face (ou HF-Mirror), verificado em relação ao seu SHA-256 e colocado em cache. O progresso e o cancelamento são apresentados na ficha do plugin. Não é necessária qualquer transferência manual.
 
 **Instale uma edição.** Os pacotes de idioma adicionais são adicionados na ficha desse plugin instalado, pelo que não é necessário instalar outra edição em paralelo.
 
@@ -163,7 +163,7 @@ A estrutura segue as convenções de pacotes do DSH: ficheiros de runtime criado
 | [`lib/`](lib/) | Resultado de `npm run build`; versionado para que as instalações Git/npm funcionem sem uma etapa de compilação. As exportações do pacote apontam para aqui. |
 | [`cordis.patch.yml`](cordis.patch.yml) | Registo da raiz/núcleo: configuração do fornecedor `defaultPack: en-ru-uk`, `autoDownload: true`, os Hosts `speech-to-text` e `api-speech-to-text` fornecidos e a linha de cliente partilhada. |
 | [`packs.json`](packs.json) | Catálogo fixado dos 37 pacotes de idioma upstream atuais: IDs, ficheiros, códigos de idioma, tamanhos, resumos SHA-256, revisão do Hugging Face e origens. |
-| [`packs/<id>/`](packs/) | 37 edições Discover leves geradas. Cada uma tem metadados localizados, pré-visualização, ícone e um patch que seleciona `defaultPack`, além de uma dependência do pacote central partilhado. |
+| [`packs/<id>/`](packs/) | 37 edições Discover autónomas geradas. Cada uma inclui o código e os recursos partilhados do plugin, além de metadados localizados, pré-visualização, ícone e um patch que seleciona `defaultPack` para transferência automática. |
 | [`models/`](models/) | Recursos TinyASR partilhados incluídos no núcleo: Silero VAD, `tinypar` e `tinylid` (gzip, SHA-256 verificado). Os pacotes de idioma não são armazenados no Git. |
 | [`runtime/`](runtime/) | Builds WebAssembly originais do TinyASR 10, sem alterações (SIMD relaxed e fallback SIMD). |
 | [`locale/*.json`](locale/) | Título e descrição do Plugin Manager em todos os oito idiomas do DSH: `en`, `ru`, `zh`, `ja`, `es`, `fr`, `de`, `pt`. |

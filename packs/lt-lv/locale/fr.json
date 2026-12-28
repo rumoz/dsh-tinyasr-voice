@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Saisie vocale TinyASR — Lituanien et Letton",
-    "description": "Saisie vocale TinyASR avec le pack de langue Lituanien et Letton présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+    "description": "Saisie vocale TinyASR avec le pack de langue Lituanien et Letton présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
     "detail": "docs/DETAIL.md"
   }
 }

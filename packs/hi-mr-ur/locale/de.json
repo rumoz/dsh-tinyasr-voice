@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR-Spracheingabe — Hindi, Marathi und Urdu",
-    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Hindi, Marathi und Urdu. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Hindi, Marathi und Urdu. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
     "detail": "docs/DETAIL.md"
   }
 }

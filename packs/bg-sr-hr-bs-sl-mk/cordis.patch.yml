@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Bulgarian, Serbian, Croatian, Bosnian, Slovenian, Macedonian (bg-sr-hr-bs-sl-mk.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-bg-sr-hr-bs-sl-mk'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

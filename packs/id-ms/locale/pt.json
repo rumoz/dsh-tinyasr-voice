@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Entrada de voz TinyASR — Indonésio e Malaio",
-    "description": "Entrada de voz TinyASR com o pacote de idioma Indonésio e Malaio pré-selecionado. Instala o plugin partilhado e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin.",
+    "description": "Entrada de voz TinyASR com o pacote de idioma Indonésio e Malaio pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin.",
     "detail": "docs/DETAIL.md"
   }
 }

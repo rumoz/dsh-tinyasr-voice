@@ -1,7 +1,7 @@
 # Generated TinyASR language-pack edition: Hebrew (he.tzf.gz).
 - insert:
     - id: tinyasr-voice
-      name: 'dsh-tinyasr-voice'
+      name: 'dsh-tinyasr-voice-he'
       config:
         providerId: tinyasr-local
         idleTimeoutMs: 300000

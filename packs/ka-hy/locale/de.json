@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR-Spracheingabe — Georgisch und Armenisch",
-    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Georgisch und Armenisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Georgisch und Armenisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
     "detail": "docs/DETAIL.md"
   }
 }
