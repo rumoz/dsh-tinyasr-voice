@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TinyASR-Spracheingabe — Niederländisch, Schwedisch, Norwegisch, Dänisch, Isländisch und Afrikaans",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Niederländisch, Schwedisch, Norwegisch, Dänisch, Isländisch und Afrikaans. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "detail": "docs/DETAIL.md"
+  }
+}

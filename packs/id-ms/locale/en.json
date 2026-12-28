@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TinyASR voice input — Indonesian and Malay",
+    "description": "TinyASR voice input with the Indonesian and Malay language pack preselected. Installs the shared plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+    "detail": "docs/DETAIL.md"
+  }
+}

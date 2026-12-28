@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TinyASR-Spracheingabe — Rumänisch und Albanisch",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Rumänisch und Albanisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "detail": "docs/DETAIL.md"
+  }
+}

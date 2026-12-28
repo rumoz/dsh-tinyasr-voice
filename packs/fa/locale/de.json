@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TinyASR-Spracheingabe — Persisch",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Persisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TinyASR-Spracheingabe — Thailändisch und Laotisch",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Thailändisch und Laotisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "detail": "docs/DETAIL.md"
+  }
+}

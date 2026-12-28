@@ -11,10 +11,11 @@
 
 Included TinyASR assets:
 
-- `models/en-ru-uk.tzf.gz` — INT4 ASR pack for English, Russian and Ukrainian. This plugin exposes English and Russian only.
 - `models/tinypar.tpar.gz` — paragraph/punctuation model.
 - `models/tinylid.bin.gz` — spoken-language identification model.
 - `runtime/tinyasr-relaxed.wasm`, `runtime/tinyasr.wasm` — unmodified upstream WebAssembly builds.
+
+TinyASR language packs (`*.tzf.gz`) are **not stored in this repository**. `packs.json` pins 37 current packs from the same TinyASR revision; each pack is downloaded on demand from Hugging Face / HF-Mirror, verified by exact size and SHA-256, and cached under `$DSH_HOME/cache/tinyasr-voice/packs`. The upstream repository also contains a 38th legacy `en-fa.tzf.gz` file that is not offered by its current web client and is not listed by this plugin.
 
 The model card states that the models were trained primarily on YODAS v3 (ESPnet, CC BY 3.0), a corpus of Creative Commons-licensed YouTube audio. See the model card for per-source attribution.
 

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Saisie vocale TinyASR",
-    "description": "Reconnaissance vocale locale gratuite, rapide et précise pour DeepSeek Harness, propulsée par TinyASR (75 langues en amont). Ce paquet reconnaît le russe et l’anglais ; l’interface, la fiche du plugin et la documentation sont disponibles en 8 langues DSH. Cliquez sur le micro à côté d’Envoyer, parlez et cliquez sur Arrêter pour insérer le texte modifiable dans le brouillon. Choisissez la langue de reconnaissance (auto, ru, en), le micro et la durée d’enregistrement (1, 2, 3, 5 ou 10 minutes) dans la fiche du plugin. Sans compte, clé API ni frais ; l’audio reste sur cet ordinateur. TinyASR ne peut pas lire le texte à voix haute.",
+    "description": "Reconnaissance vocale locale gratuite, rapide et précise pour DeepSeek Harness, propulsée par TinyASR (75 langues via 37 packs à la demande). Choisissez un pack de langue avant l’installation dans Discover ou ajoutez-en d’autres dans la fiche du plugin ; l’interface, la fiche et la documentation sont disponibles en 8 langues DSH. Cliquez sur le micro à côté d’Envoyer, parlez et cliquez sur Arrêter pour insérer le texte modifiable dans le brouillon. Sans compte, clé API ni frais ; l’audio reste sur cet ordinateur. TinyASR ne peut pas lire le texte à voix haute.",
     "detail": "docs/DETAIL.fr.md"
   }
 }

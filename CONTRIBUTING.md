@@ -4,7 +4,7 @@ Thanks for helping improve local voice input for DeepSeek Harness.
 
 ## Development setup
 
-Requirements: Node.js 22 or newer, npm, Git. Python/Rust are not needed: models and WebAssembly builds are committed and verified by checksum.
+Requirements: Node.js 22 or newer, npm, Git. Python/Rust are not needed: shared models and WebAssembly builds are committed and verified by checksum.
 
 ```bash
 npm ci
@@ -13,10 +13,11 @@ npm run check
 npm pack --dry-run
 ```
 
-- `src/index.js` and `src/worker.js` are the Host runtime sources.
+- `src/index.js`, `src/packs.js` and `src/worker.js` are the Host runtime sources.
 - `src/voice-ui.client.js` is a modified MIT fork of DSH's compiled `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1 client. Treat it as a vendored generated artifact; preserve the upstream header and license notice. Runtime edits belong in this file, then run `npm run build` to copy all sources into `lib/`.
 - `lib/` is committed because Git and npm installations must work without a build step. `npm run check:client` fails when `lib/voice-ui.client.js` differs from `src/`.
-- Models and WASM live in `models/` and `runtime/`. Do not replace them without updating sizes, SHA-256 values, `models/README.md` or `runtime/README.md`, and `scripts/verify-assets.mjs`.
+- Shared ASR assets live in `models/` (Silero VAD, `tinypar`, `tinylid`) and `runtime/` (WASM). Do not replace them without updating sizes, SHA-256 values, `models/README.md` or `runtime/README.md`, and `scripts/verify-assets.mjs`.
+- Language packs are **not stored in Git**. Their pinned catalog is `packs.json`; `scripts/build-variants.mjs` generates the 37 Discover editions in `packs/<id>/`, and `scripts/build-index.mjs` builds `index.json`. The test suite uses `en-ru-uk` from the shared on-demand cache under `$DSH_HOME/cache/tinyasr-voice/packs`.
 
 ## Pull requests
 
@@ -25,7 +26,8 @@ npm pack --dry-run
 - Update `CHANGELOG.md` under the next version heading.
 - Keep English `README.md` and Russian `README.ru.md` in sync when changing behavior, installation or limitations.
 - Maintain compatibility with the declared DSH range or update `engines.dsh` together with evidence of testing. Do not widen compatibility without testing the experimental client against that DSH release.
-- Add tests for provider or timer behavior where it can be tested without a live desktop UI.
+- Add tests for provider, pack download/cache or timer behavior where it can be tested without a live desktop UI.
+- When changing `packs.json`, run `npm run build:variants`; after committing the generated `packs/`, run `npm run build:index -- --commit "$(git rev-parse HEAD)"` and commit `index.json` separately.
 
 ## Updating the DSH client fork
 

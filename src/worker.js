@@ -15,7 +15,14 @@ import { gunzipSync } from 'node:zlib';
 const root = workerData.packageDir;
 const MODELS = join(root, 'models');
 const RUNTIME = join(root, 'runtime');
-const CANDIDATES = 'ru,en';
+const PACK_PATH = workerData.packPath;
+const PACK_ID = workerData.packId || 'language pack';
+const LANGUAGES = Array.isArray(workerData.languages) && workerData.languages.length > 0
+  ? workerData.languages
+  : ['ru', 'en'];
+const languageBase = code => String(code).replaceAll('_', '-').split('-')[0];
+const CANDIDATE_BASES = [...new Set(LANGUAGES.map(languageBase))];
+const CANDIDATES = CANDIDATE_BASES.join(',');
 const BEAM = 4;
 const SAMPLE_RATE = 16000;
 const MAX_DURATION_SECONDS = Number.isFinite(workerData.maxDurationSeconds) && workerData.maxDurationSeconds > 0
@@ -32,6 +39,15 @@ let asrModel = 0;
 let lidModel = 0;
 let loaded = false;
 let decoder = new TextDecoder();
+
+/** Map a base language returned by tinylid to the exact code accepted by this pack. */
+function resolvePackLanguage(value) {
+  if (!value) return null;
+  const lower = String(value).toLowerCase();
+  const exact = LANGUAGES.find(code => code.toLowerCase() === lower);
+  if (exact) return exact;
+  return LANGUAGES.find(code => languageBase(code).toLowerCase() === lower) ?? null;
+}
 
 function readGzip(path) {
   return new Uint8Array(gunzipSync(readFileSync(path)));
@@ -88,7 +104,8 @@ function loadEngine() {
   memory = x.memory;
 
   vadBytes = readGzip(join(MODELS, 'silero_vad.onnx.gz'));
-  const asrBytes = readGzip(join(MODELS, 'en-ru-uk.tzf.gz'));
+  if (!PACK_PATH) throw new Error(`TinyASR: путь к языковому пакету ${PACK_ID} не задан`);
+  const asrBytes = readGzip(PACK_PATH);
   const paraBytes = readGzip(join(MODELS, 'tinypar.tpar.gz'));
   const lidBytes = readGzip(join(MODELS, 'tinylid.bin.gz'));
 
@@ -99,7 +116,7 @@ function loadEngine() {
   const loadError = takeError(err, 512);
   freeTiny(asr);
   freeTiny(vad);
-  if (!asrModel) throw new Error(loadError || 'TinyASR: не удалось загрузить модель en-ru-uk');
+  if (!asrModel) throw new Error(loadError || `TinyASR: не удалось загрузить языковой пакет ${PACK_ID}`);
 
   const para = putTiny(paraBytes);
   const perr = newErrorBuffer();
@@ -195,7 +212,8 @@ function detectLanguage(samples) {
     if (status === 1) {
       const language = readString(outPtr);
       const probability = new Float32Array(memory.buffer, probPtr, 1)[0];
-      if (language === 'ru' || language === 'en') return { language, probability };
+      const resolved = resolvePackLanguage(language);
+      if (resolved) return { language: resolved, probability };
     }
   } finally {
     if (audioPtr) x.tinylid_dealloc(audioPtr, samples.length * 4);
@@ -204,7 +222,8 @@ function detectLanguage(samples) {
     freeTiny(candidates);
   }
   // Very short clips can fall below the VAD-based detector's speech threshold.
-  // Fall back to tinylid_predict on the raw clip and compare Russian with English.
+  // Very short clips can fall below the VAD-based detector's speech threshold.
+  // Fall back to tinylid_predict on the raw clip and compare this pack's languages.
   return predictLanguage(samples);
 }
 
@@ -218,18 +237,22 @@ function predictLanguage(samples) {
     const status = x.tinylid_predict(lidModel, audioPtr, samples.length, SAMPLE_RATE, 0, probsPtr);
     if (status !== 0) return null;
     const probabilities = new Float32Array(memory.buffer, probsPtr, count);
-    let ru = 0;
-    let en = 0;
+    const allowed = new Set(CANDIDATE_BASES.map(code => code.toLowerCase()));
+    const best = new Map();
     for (let i = 0; i < count; i++) {
       const language = readString(x.tinylid_language(lidModel, i));
-      if (language === 'ru') ru = probabilities[i];
-      else if (language === 'en') en = probabilities[i];
+      const base = languageBase(language).toLowerCase();
+      if (allowed.has(base)) best.set(base, Math.max(best.get(base) ?? 0, probabilities[i]));
     }
-    const total = ru + en;
+    const total = [...best.values()].reduce((sum, value) => sum + value, 0);
     if (total <= 0) return null;
-    return ru >= en
-      ? { language: 'ru', probability: total > 0 ? ru / total : 0 }
-      : { language: 'en', probability: en / total };
+    let topBase = '';
+    let top = -1;
+    for (const [base, value] of best) {
+      if (value > top) { top = value; topBase = base; }
+    }
+    const language = LANGUAGES.find(code => languageBase(code).toLowerCase() === topBase) ?? null;
+    return language ? { language, probability: top / total } : null;
   } finally {
     if (audioPtr) x.tinylid_dealloc(audioPtr, samples.length * 4);
     if (probsPtr) x.tinylid_dealloc(probsPtr, count * 4);
@@ -285,13 +308,18 @@ function handleTranscribe(message) {
   loadEngine();
   const original = decodeWave(message.audio);
   const audioSeconds = original.length / SAMPLE_RATE;
-  if (original.length === 0) return { text: '', language: message.language === 'auto' ? 'ru' : message.language, audioSeconds, inferenceSeconds: 0 };
+  if (original.length === 0) {
+    return { text: '', language: message.language === 'auto' ? LANGUAGES[0] : message.language, audioSeconds, inferenceSeconds: 0 };
+  }
   const samples = padShortClip(original);
-  let language = message.language === 'ru' || message.language === 'en' ? message.language : null;
+  let language = message.language === 'auto' ? null : resolvePackLanguage(message.language);
+  if (message.language !== 'auto' && !language) {
+    throw new Error(`TinyASR: язык ${message.language} не входит в выбранный пакет ${PACK_ID}`);
+  }
   let detection = null;
   if (!language) {
     detection = detectLanguage(samples);
-    if (!detection) return { text: '', language: 'ru', audioSeconds, inferenceSeconds: (performance.now() - started) / 1000 };
+    if (!detection) return { text: '', language: LANGUAGES[0], audioSeconds, inferenceSeconds: (performance.now() - started) / 1000 };
     language = detection.language;
   }
   const result = transcribeWithLanguage(samples, language);

@@ -9,6 +9,8 @@
         idleTimeoutMs: 300000
         maxPending: 4
         maxDurationSeconds: 600
+        defaultPack: en-ru-uk
+        autoDownload: true
     - id: speech-to-text
       name: '@deepseek-ai/dsh-experimental-speech-to-text'
       config:

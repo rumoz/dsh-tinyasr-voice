@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "TinyASR-Spracheingabe — Vietnamesisch",
+    "description": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Vietnamesisch. Installiert das gemeinsame Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "dsh-tinyasr-voice-uz",
+  "version": "1.4.0",
+  "description": "TinyASR voice input for DeepSeek Harness — Uzbek language pack (uz.tzf.gz)",
+  "license": "GPL-3.0-or-later",
+  "author": "Viktor (rumoz)",
+  "homepage": "https://github.com/rumoz/dsh-tinyasr-voice#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rumoz/dsh-tinyasr-voice.git"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg"
+  ],
+  "dependencies": {
+    "dsh-tinyasr-voice": "github:rumoz/dsh-tinyasr-voice#v1.4.0"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Entrada de voz TinyASR — Kurdo",
+    "description": "Entrada de voz TinyASR con el paquete de idioma Kurdo preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+    "detail": "docs/DETAIL.md"
+  }
+}

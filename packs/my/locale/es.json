@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Entrada de voz TinyASR — Birmano",
+    "description": "Entrada de voz TinyASR con el paquete de idioma Birmano preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,23 @@
+# Generated TinyASR language-pack edition: Khmer (en-km.tzf.gz).
+- insert:
+    - id: tinyasr-voice
+      name: 'dsh-tinyasr-voice'
+      config:
+        providerId: tinyasr-local
+        idleTimeoutMs: 300000
+        maxPending: 4
+        maxDurationSeconds: 600
+        defaultPack: 'en-km'
+        autoDownload: true
+    - id: speech-to-text
+      name: '@deepseek-ai/dsh-experimental-speech-to-text'
+      config:
+        defaultProvider: tinyasr-local
+        autoOrder:
+          - tinyasr-local
+        language: auto
+    - id: api-speech-to-text
+      name: '@deepseek-ai/dsh-experimental-api-speech-to-text'
+      config:
+        maxAudioBytes: 20971520
+        maxDurationSeconds: 600

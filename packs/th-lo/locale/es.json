@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Entrada de voz TinyASR — Tailandés y Lao",
+    "description": "Entrada de voz TinyASR con el paquete de idioma Tailandés y Lao preseleccionado. Instala el complemento compartido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+    "detail": "docs/DETAIL.md"
+  }
+}

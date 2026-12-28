@@ -2,6 +2,21 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.4.0] — 2026-12-28
+
+### Added
+
+- **All 37 current TinyASR language packs** (75 languages and script variants) are now supported. Each pack is about 30–38 MiB and is downloaded on demand from the pinned Hugging Face revision or HF-Mirror, verified by exact size and SHA-256 and cached in `$DSH_HOME/cache/tinyasr-voice/packs`.
+- **37 Discover editions** under `packs/<id>/`, one per language pack. Choose an edition before installation; its bundle depends on the shared core and preselects that pack for automatic download on activation.
+- **In-card pack switching:** the plugin card lists all 75 languages and variants. Selecting a language whose pack is not cached shows DSH's native **Download and prepare** control with source choice, measured progress, retry and cancel; other packs can be added later to the same installation.
+- Pack-aware worker lifecycle: switching packs restarts the WASM worker with the selected `.tzf` and language set; `tinylid` now detects languages within the active pack, including German verified end-to-end with the downloaded `fr-de` pack.
+- New `packs.json` pinned catalog, `src/packs.js` downloader/cache, `scripts/build-variants.mjs`, `scripts/build-index.mjs`, `scripts/check-packs.mjs`, and `tests/pack-download-smoke.mjs`.
+- README and plugin descriptions updated in all 8 languages; installable variants include localized metadata, preview image and icon.
+
+### Changed
+
+- The ASR model is no longer committed in Git or bundled in the core package; the core is about 8 MiB, shared assets remain bundled, and language packs are cached outside the package. `en-ru-uk` is the default pack for the root core package.
+
 ## [1.3.3] — 2026-12-28
 
 ### Changed

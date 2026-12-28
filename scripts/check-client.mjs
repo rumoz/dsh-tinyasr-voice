@@ -29,6 +29,8 @@ const required = [
   'value:durationSeconds',
   'props.t(`durationTitle`)',
   'props.t(`durationMinutes`,{minutes:seconds/60})',
+  'for(const code of languages){if(languageNames[code])continue',
+  'new Intl.DisplayNames([locale],{type:`language`,fallback:`none`})',
   't(`recordingAutoStopped`)',
   'recordingWarning:`Auto-stop in {remaining}`',
   'recordingWarning:`Автостоп через {remaining}`',

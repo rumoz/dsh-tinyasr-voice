@@ -21,8 +21,8 @@ for (const code of languages) {
   const { title, description, detail } = locale.meta ?? {};
   if (typeof title !== 'string' || title.trim() === '') throw new Error(`locale/${code}.json: missing title`);
   if (typeof description !== 'string' || description.trim() === '') throw new Error(`locale/${code}.json: missing description`);
-  if (!description.includes('TinyASR') || !description.includes('8') || !description.includes('75')) {
-    throw new Error(`locale/${code}.json: description must name TinyASR, its 75 upstream languages and the 8 interface languages`);
+  if (!description.includes('TinyASR') || !description.includes('8') || !description.includes('75') || !description.includes('37')) {
+    throw new Error(`locale/${code}.json: description must name TinyASR, its 37 packs / 75 languages and the 8 interface languages`);
   }
   if (detail !== `docs/DETAIL${code === 'en' ? '' : `.${code}`}.md`) {
     throw new Error(`locale/${code}.json: unexpected meta.detail ${detail}`);
@@ -51,14 +51,18 @@ for (const marker of [
   '**Free and open source.**',
   '**Fast on-device recognition.**',
   '**Clear, accurate text.**',
-  '**Choose the speech language.**',
+  '**75 languages, one plugin.**',
+  '**Choose any supported language.**',
   '**Interface and documentation in 8 languages.**',
   '**Private by design.**',
   '## TinyASR upstream vs this plugin',
   '**75 languages and script variants**',
-  '**38 compact INT4 language packs**',
+  '37 current INT4 language packs',
   '| Speech recognition languages |',
-  '**Not all upstream TinyASR languages are bundled.**',
+  '### Language-pack cache',
+  '37 language-pack editions',
+  '**One Discover edition per installation.**',
+  '**First use of a new pack needs a download.**',
 ]) {
   if (!english.includes(marker)) throw new Error(`README.md: missing documentation highlight ${marker}`);
 }

@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const source = join(root, 'src');
 const output = join(root, 'lib');
-const files = ['index.js', 'worker.js', 'voice-ui.client.js'];
+const files = ['index.js', 'packs.js', 'worker.js', 'voice-ui.client.js'];
 const packageJson = JSON.parse(await readFile(join(root, 'package.json'), 'utf8'));
 
 await mkdir(output, { recursive: true });

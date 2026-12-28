@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Saisie vocale TinyASR — Turc et Azerbaïdjanais",
+    "description": "Saisie vocale TinyASR avec le pack de langue Turc et Azerbaïdjanais présélectionné. Installe le plugin partagé et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}
