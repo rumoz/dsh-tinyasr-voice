@@ -1,6 +1,6 @@
 # dsh-tinyasr-voice
 
-**Local Russian and English voice input for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), powered by [TinyASR](https://github.com/dkaraush/tinyasr).**
+**Free, fast and accurate local voice input for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), powered by [TinyASR](https://github.com/dkaraush/tinyasr). Dictate in Russian or English; the interface and documentation are available in 8 DSH languages.**
 
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
@@ -11,14 +11,25 @@ English | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](
 
 ![TinyASR Voice Input preview: dictated text and highlighted microphone beside Send in the DeepSeek Harness composer](docs/preview.webp)
 
-`dsh-tinyasr-voice` adds a microphone button to the DSH message composer. Dictate a task in Russian or English, press Stop, review the editable transcript in the draft, and send it yourself. Audio is processed on your computer and never sent to a cloud service.
+`dsh-tinyasr-voice` is a free, open-source plugin that adds a microphone button to the DSH message composer. Dictate a task in Russian or English, press Stop, review the editable transcript in the draft, and send it yourself. Audio is processed on your computer and never sent to a cloud service.
 
 > Community plugin. Not affiliated with or endorsed by DeepSeek or Telegram Messenger.
+
+## Why TinyASR voice input?
+
+- **Free and open source.** The plugin is licensed under GPL-3.0-or-later. No account, API key, subscription or per-minute cloud fee is required.
+- **Fast on-device recognition.** Loading the bundled models takes about 0.4 seconds on an Apple M1 Pro; a 3.5-second phrase is then transcribed in about 0.7 seconds, and a 125-second recording in about 7.5 seconds.
+- **Clear, accurate text.** TinyASR adds punctuation and capitalization through `tinypar`. The upstream model card reports WER of 5.1% on FLEURS Russian, 7.6% on Common Voice 17 Russian, 7.8% on FLEURS English and 13.5% on Common Voice 17 English. Our reproducible smoke fixtures are transcribed with exact wording.
+- **Choose the speech language.** Recognition supports **Russian and English**, either automatically (`auto`) or explicitly (`ru` / `en`) in the plugin card. The bundled `en-ru-uk` model also contains Ukrainian weights, but this plugin deliberately exposes only Russian and English for recognition.
+- **Interface and documentation in 8 languages.** The plugin card and UI follow DSH's language selection and are localized in English, Russian, Simplified Chinese, Japanese, Spanish, French, German and Portuguese. Use the language switcher above to open the corresponding README.
+- **Private by design.** Audio is processed locally on the machine running DSH and is never uploaded to a cloud service.
 
 ## Compatibility
 
 | Component | Supported |
 |---|---|
+| **Speech recognition** | **Russian and English** (`auto`, `ru`, `en`); bundled TinyASR `en-ru-uk` model |
+| **Interface and documentation** | **8 DSH languages:** English, Russian, Simplified Chinese, Japanese, Spanish, French, German, Portuguese |
 | **DeepSeek Harness** | **0.4.0-rc.1** — built and tested against this exact version |
 | Declared range | `engines.dsh: ^0.4.0-rc.1` (DSH checks it on installation) |
 | Older DSH releases | Not supported: they lack the experimental speech service and voice UI used by this bundle |
@@ -156,7 +167,7 @@ The input must be canonical 16 kHz mono PCM16 WAV. The tests verify: Russian and
 - **TinyASR is ASR, not TTS.** Neither the model nor `dkaraush/tinyasr` can read text aloud. DSH has a separate **Read aloud** feature using DeepSeek TTS, unrelated to this plugin.
 - A single recording uses the duration selected in the plugin card (**1, 2, 3, 5 or 10 minutes; default 10**). At the chosen limit the current recording stops with a prior warning and a post-stop notice; to continue, record another fragment and it will be inserted at the cursor. The server-side maximum is configurable as described above.
 - Switching away from the DSH window or hiding the tab cancels an active recording without a message. Finish dictation before switching apps.
-- Timer, warning, notice, settings and plugin-card strings are localized for all eight DSH UI languages: English, Russian, Simplified Chinese, Japanese, Spanish, French, German and Portuguese. Host error diagnostics from the TinyASR provider are written in Russian and appear under the localized failure prefix.
+- Timer, warning, notice, settings and plugin-card strings are localized for all eight DSH UI languages: English, Russian, Simplified Chinese, Japanese, Spanish, French, German and Portuguese. These are interface languages; speech recognition itself is available for Russian and English only. Host error diagnostics from the TinyASR provider are written in Russian and appear under the localized failure prefix.
 - The plugin uses experimental DSH 0.4.0-rc.1 packages and a compiled client fork. A DSH upgrade requires updating the fork and re-running the checks; `engines.dsh` deliberately prevents an unverified 0.5+ install.
 - Do not enable the stock **Voice Input** bundle (`@deepseek-ai/dsh-experimental-voice-input-bundle`) together with this plugin: both register `speech-to-text` and `api-speech-to-text` rows. If Voice Input is enabled, disable it first.
 - No official DeepSeek or Telegram support is implied. TinyASR and its models are GPL-3.0-or-later; the plugin is also GPL-3.0-or-later.

@@ -2,6 +2,14 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.2] — 2026-12-28
+
+### Changed
+
+- Clarified the language model everywhere: speech recognition supports **Russian and English** with a selectable language (`auto`, `ru`, `en`), while the plugin card, UI and documentation are localized in **8 DSH languages** (English, Russian, Simplified Chinese, Japanese, Spanish, French, German, Portuguese).
+- Added clear benefits to all 8 READMEs: free and open source (no account, API key or cloud fees), fast measured on-device recognition, WER benchmarks and exact smoke-test wording, language choice, interface languages and local privacy.
+- Updated plugin-card descriptions, `package.json`, Discover metadata and GitHub repository description/topics to match the same wording.
+
 ## [1.3.1] — 2026-12-28
 
 ### Fixed

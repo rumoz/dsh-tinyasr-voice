@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR voice input",
-    "description": "Adds local Russian and English speech recognition to the DSH message composer. Click the microphone beside Send, speak, then click the Stop square to put editable text into your draft. Choose the language, microphone and recording duration (1, 2, 3, 5 or 10 minutes) in the plugin card; language is detected automatically by default. A visible timer, a 30-second warning before auto-stop and a notice after auto-stop keep the limit clear while the transcript up to the limit is inserted into the draft. Audio stays on this computer; TinyASR cannot read text aloud.",
+    "description": "Free, fast and accurate local voice input for DeepSeek Harness, powered by TinyASR. Recognizes Russian and English speech; UI, plugin card and docs are available in 8 DSH languages. Click the microphone beside Send, speak, then click Stop to insert editable text into the draft. Choose speech language (auto, ru, en), microphone and recording duration (1, 2, 3, 5 or 10 minutes) in the plugin card. No account, API key or cloud fees; audio stays on this computer. TinyASR cannot read text aloud.",
     "detail": "docs/DETAIL.md"
   }
 }

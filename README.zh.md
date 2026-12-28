@@ -1,6 +1,6 @@
 # dsh-tinyasr-voice
 
-**适用于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 的本地俄语和英语语音输入，由 [TinyASR](https://github.com/dkaraush/tinyasr) 驱动。**
+**免费、快速、准确的本地语音输入，适用于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)，由 [TinyASR](https://github.com/dkaraush/tinyasr) 驱动。可用俄语或英语口述；界面和文档提供 8 种 DSH 语言版本。**
 
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
@@ -11,14 +11,25 @@
 
 ![TinyASR 语音输入预览：在 DeepSeek Harness 消息输入框中显示口述文字和发送按钮旁高亮的麦克风](docs/preview.webp)
 
-`dsh-tinyasr-voice` 为 DSH 的消息输入框添加一个麦克风按钮。用俄语或英语口述任务，按下 Stop，在草稿中检查可编辑的转录文本，然后自行发送。音频在你的计算机上处理，绝不会发送到云服务。
+`dsh-tinyasr-voice` 是一个免费的开源插件，为 DSH 的消息输入框添加一个麦克风按钮。用俄语或英语口述任务，按下 Stop，在草稿中检查可编辑的转录文本，然后自行发送。音频在你的计算机上处理，绝不会发送到云服务。
 
 > 社区插件。与 DeepSeek 或 Telegram Messenger 无关联，也未获其认可。
+
+## 为什么选择 TinyASR 语音输入？
+
+- **免费且开源。** 该插件采用 GPL-3.0-or-later 许可证。无需账户、API 密钥、订阅或按分钟计费的云服务费用。
+- **快速的设备端识别。** 在 Apple M1 Pro 上加载捆绑的模型约需 0.4 秒；随后，一段 3.5 秒的短语约 0.7 秒即可转录完成，而一段 125 秒的录音约需 7.5 秒。
+- **清晰、准确的文本。** TinyASR 通过 `tinypar` 添加标点符号和大小写。上游模型卡片报告称，FLEURS 俄语的 WER 为 5.1%，Common Voice 17 俄语为 7.6%，FLEURS 英语为 7.8%，Common Voice 17 英语为 13.5%。我们的可复现冒烟测试夹具均以与预期完全一致的措辞完成转录。
+- **选择语音语言。** 识别支持**俄语和英语**，可在插件卡片中自动（`auto`）或显式（`ru` / `en`）选择。捆绑的 `en-ru-uk` 模型还包含乌克兰语权重，但本插件有意仅开放俄语和英语用于识别。
+- **界面和文档提供 8 种语言。** 插件卡片和 UI 跟随 DSH 的语言选择，并提供英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语的本地化版本。使用上方的语言切换器打开相应的 README。
+- **设计上注重隐私。** 音频在运行 DSH 的本机上处理，绝不会上传到云服务。
 
 ## 兼容性
 
 | 组件 | 支持情况 |
 |---|---|
+| **语音识别** | **俄语和英语**（`auto`、`ru`、`en`）；捆绑的 TinyASR `en-ru-uk` 模型 |
+| **界面和文档** | **8 种 DSH 语言：**英语、俄语、简体中文、日语、西班牙语、法语、德语、葡萄牙语 |
 | **DeepSeek Harness** | **0.4.0-rc.1** — 针对此精确版本构建并测试 |
 | 声明的范围 | `engines.dsh: ^0.4.0-rc.1`（DSH 在安装时检查） |
 | 较旧的 DSH 版本 | 不支持：它们缺少此捆绑包所使用的实验性语音服务和语音 UI |
@@ -156,7 +167,7 @@ node scripts/transcribe.mjs /absolute/path/recording.wav auto
 - **TinyASR 是 ASR，不是 TTS。** 模型和 `dkaraush/tinyasr` 都不能朗读文本。DSH 有单独的 **Read aloud** 功能，使用 DeepSeek TTS，与此插件无关。
 - 单次录音使用插件卡片中选择的时长（**1、2、3、5 或 10 分钟；默认 10**）。达到所选限制时，当前录音会在事先警告和停止后提示的情况下停止；要继续，请再录一段，它会插入到光标处。服务器端上限可按上文所述进行配置。
 - 切换到其他 DSH 窗口或隐藏标签页会取消正在进行的录音且不会给出消息。请在切换应用前完成口述。
-- 计时器、警告、提示、设置和插件卡片字符串已针对 DSH 的全部八种 UI 语言进行了本地化：英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语。来自 TinyASR 提供程序的宿主错误诊断以俄语书写，并显示在本地化的失败前缀下。
+- 计时器、警告、提示、设置和插件卡片字符串已针对 DSH 的全部八种 UI 语言进行了本地化：英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语。这些是界面语言；语音识别本身仅支持俄语和英语。来自 TinyASR 提供程序的宿主错误诊断以俄语书写，并显示在本地化的失败前缀下。
 - 该插件使用实验性的 DSH 0.4.0-rc.1 包和编译后的客户端 fork。DSH 升级需要更新该 fork 并重新运行检查；`engines.dsh` 有意阻止未经核实的 0.5+ 安装。
 - 请勿同时启用原版 **Voice Input** 捆绑包（`@deepseek-ai/dsh-experimental-voice-input-bundle`）和此插件：两者都会注册 `speech-to-text` 和 `api-speech-to-text` 行。如果 Voice Input 已启用，请先将其禁用。
 - 不暗示获得 DeepSeek 或 Telegram 的官方支持。TinyASR 及其模型采用 GPL-3.0-or-later；该插件同样采用 GPL-3.0-or-later。

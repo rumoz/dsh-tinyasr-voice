@@ -1,6 +1,6 @@
 # dsh-tinyasr-voice
 
-**Entrada de voz local em russo e inglês para o [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), com tecnologia [TinyASR](https://github.com/dkaraush/tinyasr).**
+**Entrada de voz local gratuita, rápida e precisa para o [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), com tecnologia [TinyASR](https://github.com/dkaraush/tinyasr). Dite em russo ou inglês; a interface e a documentação estão disponíveis em 8 idiomas do DSH.**
 
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
@@ -11,14 +11,25 @@
 
 ![Pré-visualização da Entrada de voz TinyASR: texto ditado e microfone destacado junto a Enviar no campo de mensagem do DeepSeek Harness](docs/preview.webp)
 
-`dsh-tinyasr-voice` adiciona um botão de microfone ao campo de mensagem do DSH. Dite uma tarefa em russo ou inglês, prima Parar, reveja a transcrição editável no rascunho e envie-a manualmente. O áudio é processado no seu computador e nunca é enviado a um serviço na nuvem.
+`dsh-tinyasr-voice` é um plugin gratuito e de código aberto que adiciona um botão de microfone ao campo de mensagem do DSH. Dite uma tarefa em russo ou inglês, prima Parar, reveja a transcrição editável no rascunho e envie-a manualmente. O áudio é processado no seu computador e nunca é enviado a um serviço na nuvem.
 
 > Plugin da comunidade. Sem afiliação nem aprovação da DeepSeek ou da Telegram Messenger.
+
+## Por que escolher a Entrada de voz TinyASR?
+
+- **Gratuito e de código aberto.** O plugin está licenciado sob GPL-3.0-or-later. Não é necessária qualquer conta, chave API, subscrição ou taxa de nuvem por minuto.
+- **Reconhecimento rápido no dispositivo.** O carregamento dos modelos incluídos demora cerca de 0,4 segundos num Apple M1 Pro; uma frase de 3,5 segundos é depois transcrita em cerca de 0,7 segundos e uma gravação de 125 segundos em cerca de 7,5 segundos.
+- **Texto claro e preciso.** O TinyASR adiciona pontuação e maiúsculas através do `tinypar`. A ficha do modelo original indica uma taxa de erro de palavras (WER) de 5,1 % em FLEURS russo, 7,6 % em Common Voice 17 russo, 7,8 % em FLEURS inglês e 13,5 % em Common Voice 17 inglês. As nossas fixtures de fumo reproduzíveis são transcritas com a redação exata.
+- **Escolha o idioma de reconhecimento.** O reconhecimento suporta **russo e inglês**, quer automaticamente (`auto`) quer explicitamente (`ru` / `en`) na ficha do plugin. O modelo incluído `en-ru-uk` contém também pesos de ucraniano, mas este plugin expõe deliberadamente apenas russo e inglês para reconhecimento.
+- **Interface e documentação em 8 idiomas.** A ficha do plugin e a UI seguem a seleção de idioma do DSH e estão localizadas em inglês, russo, chinês simplificado, japonês, espanhol, francês, alemão e português. Utilize o seletor de idioma acima para abrir o README correspondente.
+- **Privado desde a conceção.** O áudio é processado localmente no computador que executa o DSH e nunca é carregado para um serviço de nuvem.
 
 ## Compatibilidade
 
 | Componente | Suporte |
 |---|---|
+| **Reconhecimento de fala** | **Russo e inglês** (`auto`, `ru`, `en`); modelo TinyASR `en-ru-uk` incluído |
+| **Interface e documentação** | **8 idiomas do DSH:** inglês, russo, chinês simplificado, japonês, espanhol, francês, alemão, português |
 | **DeepSeek Harness** | **0.4.0-rc.1** — compilado e testado nesta versão exata |
 | Intervalo declarado | `engines.dsh: ^0.4.0-rc.1` (o DSH verifica-o na instalação) |
 | Versões mais antigas do DSH | Não suportadas: não incluem o serviço experimental de fala nem a UI de voz usada por este bundle |
@@ -156,7 +167,7 @@ A entrada tem de ser um WAV PCM16 canónico de 16 kHz mono. Os testes verificam:
 - **O TinyASR é ASR, não TTS.** Nem o modelo nem `dkaraush/tinyasr` conseguem ler texto em voz alta. O DSH tem uma funcionalidade separada **Read aloud** que usa o DeepSeek TTS e não está relacionada com este plugin.
 - Uma única gravação usa a duração selecionada na ficha do plugin (**1, 2, 3, 5 ou 10 minutos; predefinição 10**). Ao atingir o limite escolhido, a gravação atual para com um aviso prévio e uma notificação posterior à paragem; para continuar, grave outro fragmento e este será inserido na posição do cursor. O máximo do lado do servidor é configurável conforme descrito acima.
 - Sair da janela do DSH ou ocultar o separador cancela uma gravação ativa sem qualquer mensagem. Termine o ditado antes de mudar de aplicação.
-- Os textos do temporizador, avisos, notificações, definições e ficha do plugin estão localizados para todos os oito idiomas da UI do DSH: inglês, russo, chinês simplificado, japonês, espanhol, francês, alemão e português. Os diagnósticos de erro do Host do fornecedor TinyASR são escritos em russo e aparecem sob o prefixo de falha localizado.
+- Os textos do temporizador, avisos, notificações, definições e ficha do plugin estão localizados para todos os oito idiomas da UI do DSH: inglês, russo, chinês simplificado, japonês, espanhol, francês, alemão e português. Estes são idiomas da interface; o reconhecimento de fala em si só está disponível em russo e inglês. Os diagnósticos de erro do Host do fornecedor TinyASR são escritos em russo e aparecem sob o prefixo de falha localizado.
 - O plugin utiliza pacotes experimentais do DSH 0.4.0-rc.1 e um fork de cliente compilado. Uma atualização do DSH exige atualizar o fork e voltar a executar as verificações; `engines.dsh` impede deliberadamente uma instalação não verificada em 0.5+.
 - Não ative o bundle **Voice Input** original (`@deepseek-ai/dsh-experimental-voice-input-bundle`) em conjunto com este plugin: ambos registam as linhas `speech-to-text` e `api-speech-to-text`. Se o Voice Input estiver ativado, desative-o primeiro.
 - Não se pressupõe qualquer suporte oficial da DeepSeek ou da Telegram. O TinyASR e os seus modelos são GPL-3.0-or-later; o plugin também é GPL-3.0-or-later.

@@ -1,7 +1,7 @@
 {
   "name": "dsh-tinyasr-voice",
-  "version": "1.3.1",
-  "description": "Local Russian and English voice input for DeepSeek Harness, powered by TinyASR",
+  "version": "1.3.2",
+  "description": "Free, fast and accurate local Russian and English voice input for DeepSeek Harness, powered by TinyASR; UI and docs in 8 DSH languages.",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",
   "homepage": "https://github.com/rumoz/dsh-tinyasr-voice#readme",
@@ -22,7 +22,12 @@
     "asr",
     "russian",
     "english",
-    "local-first"
+    "local-first",
+    "free",
+    "fast",
+    "offline",
+    "open-source",
+    "privacy"
   ],
   "icon": "./icon.svg",
   "type": "module",

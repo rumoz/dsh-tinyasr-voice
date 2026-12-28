@@ -21,6 +21,9 @@ for (const code of languages) {
   const { title, description, detail } = locale.meta ?? {};
   if (typeof title !== 'string' || title.trim() === '') throw new Error(`locale/${code}.json: missing title`);
   if (typeof description !== 'string' || description.trim() === '') throw new Error(`locale/${code}.json: missing description`);
+  if (!description.includes('TinyASR') || !description.includes('8')) {
+    throw new Error(`locale/${code}.json: description must name TinyASR and the 8 interface languages`);
+  }
   if (detail !== `docs/DETAIL${code === 'en' ? '' : `.${code}`}.md`) {
     throw new Error(`locale/${code}.json: unexpected meta.detail ${detail}`);
   }
@@ -38,7 +41,21 @@ for (const code of languages) {
     if (!switcher.includes(file)) throw new Error(`${readmePath}: language switcher does not link ${file}`);
   }
   if (!readme.includes('](docs/preview.webp)')) throw new Error(`${readmePath}: missing preview image for GitHub`);
+  if (!readme.includes('GPL-3.0-or-later')) throw new Error(`${readmePath}: missing free/open-source license reference`);
   if (!readme.includes('0.4.0-rc.1')) throw new Error(`${readmePath}: missing DSH compatibility version`);
+}
+
+const english = readFileSync(join(root, 'README.md'), 'utf8');
+for (const marker of [
+  '## Why TinyASR voice input?',
+  '**Free and open source.**',
+  '**Fast on-device recognition.**',
+  '**Clear, accurate text.**',
+  '**Choose the speech language.**',
+  '**Interface and documentation in 8 languages.**',
+  '**Private by design.**',
+]) {
+  if (!english.includes(marker)) throw new Error(`README.md: missing documentation highlight ${marker}`);
 }
 
 if (statSync(preview).size > 5 * 1024 * 1024) throw new Error('preview exceeds DSH detail image limit');

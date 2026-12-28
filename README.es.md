@@ -1,6 +1,6 @@
 # dsh-tinyasr-voice
 
-**Entrada de voz local en ruso e inglés para [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), impulsada por [TinyASR](https://github.com/dkaraush/tinyasr).**
+**Entrada de voz local gratuita, rápida y precisa para [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), impulsada por [TinyASR](https://github.com/dkaraush/tinyasr). Dicta en ruso o inglés; la interfaz y la documentación están disponibles en los 8 idiomas de DSH.**
 
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
@@ -11,14 +11,25 @@
 
 ![Vista previa de Entrada de voz TinyASR: texto dictado y micrófono resaltado junto a Enviar en el campo de mensaje de DeepSeek Harness](docs/preview.webp)
 
-`dsh-tinyasr-voice` añade un botón de micrófono al campo de redacción de mensajes de DSH. Dicta una tarea en ruso o inglés, pulsa Detener, revisa la transcripción editable en el borrador y envíala tú mismo. El audio se procesa en tu ordenador y nunca se envía a un servicio en la nube.
+`dsh-tinyasr-voice` es un plugin gratuito y de código abierto que añade un botón de micrófono al campo de redacción de mensajes de DSH. Dicta una tarea en ruso o inglés, pulsa Detener, revisa la transcripción editable en el borrador y envíala tú mismo. El audio se procesa en tu ordenador y nunca se envía a un servicio en la nube.
 
 > Plugin comunitario. No está afiliado a DeepSeek ni a Telegram Messenger ni cuenta con el respaldo de ninguno de los dos.
+
+## ¿Por qué TinyASR voice input?
+
+- **Gratuito y de código abierto.** El plugin tiene licencia GPL-3.0-or-later. No se necesita cuenta, clave de API, suscripción ni tarifa cloud por minuto.
+- **Reconocimiento rápido en el dispositivo.** Cargar los modelos incluidos tarda unos 0,4 segundos en un Apple M1 Pro; después, una frase de 3,5 segundos se transcribe en unos 0,7 segundos, y una grabación de 125 segundos en unos 7,5 segundos.
+- **Texto claro y preciso.** TinyASR añade puntuación y mayúsculas mediante `tinypar`. La ficha del modelo original informa de un WER del 5,1 % en FLEURS ruso, 7,6 % en Common Voice 17 ruso, 7,8 % en FLEURS inglés y 13,5 % en Common Voice 17 inglés. Nuestros fixtures de humo reproducibles se transcriben con la redacción exacta.
+- **Elige el idioma de reconocimiento.** El reconocimiento admite **ruso e inglés**, ya sea automáticamente (`auto`) o de forma explícita (`ru` / `en`) en la tarjeta del plugin. El modelo `en-ru-uk` incluido también contiene pesos de ucraniano, pero este plugin expone deliberadamente solo ruso e inglés para el reconocimiento.
+- **Interfaz y documentación en 8 idiomas.** La tarjeta del plugin y la interfaz siguen la selección de idioma de DSH y están localizadas en inglés, ruso, chino simplificado, japonés, español, francés, alemán y portugués. Usa el selector de idioma de arriba para abrir el README correspondiente.
+- **Privado por diseño.** El audio se procesa localmente en el equipo que ejecuta DSH y nunca se sube a un servicio en la nube.
 
 ## Compatibilidad
 
 | Componente | Compatible |
 |---|---|
+| **Reconocimiento de voz** | **Ruso e inglés** (`auto`, `ru`, `en`); modelo `en-ru-uk` de TinyASR incluido |
+| **Interfaz y documentación** | **8 idiomas de DSH:** inglés, ruso, chino simplificado, japonés, español, francés, alemán y portugués |
 | **DeepSeek Harness** | **0.4.0-rc.1** — compilado y probado con esta versión exacta |
 | Rango declarado | `engines.dsh: ^0.4.0-rc.1` (DSH lo comprueba al instalar) |
 | Versiones anteriores de DSH | No compatibles: no incluyen el servicio experimental de voz ni la interfaz de voz que utiliza este bundle |
@@ -156,7 +167,7 @@ La entrada debe ser un WAV PCM16 mono de 16 kHz canónico. Las pruebas verifican
 - **TinyASR es ASR, no TTS.** Ni el modelo ni `dkaraush/tinyasr` pueden leer texto en voz alta. DSH tiene una función independiente **Read aloud** que usa DeepSeek TTS, sin relación con este plugin.
 - Una sola grabación usa la duración seleccionada en la tarjeta del plugin (**1, 2, 3, 5 o 10 minutos; 10 de forma predeterminada**). Al alcanzar el límite elegido, la grabación actual se detiene con una advertencia previa y un aviso posterior; para continuar, graba otro fragmento y se insertará en la posición del cursor. El máximo del lado del servidor se puede configurar como se describe arriba.
 - Cambiar a otra ventana fuera de DSH u ocultar la pestaña cancela una grabación activa sin aviso. Termina el dictado antes de cambiar de aplicación.
-- Las cadenas del temporizador, la advertencia, el aviso, los ajustes y la tarjeta del plugin están localizadas en los ocho idiomas de la interfaz de DSH: inglés, ruso, chino simplificado, japonés, español, francés, alemán y portugués. Los diagnósticos de error del host del proveedor TinyASR están escritos en ruso y aparecen bajo el prefijo de fallo localizado.
+- Las cadenas del temporizador, la advertencia, el aviso, los ajustes y la tarjeta del plugin están localizadas en los ocho idiomas de la interfaz de DSH: inglés, ruso, chino simplificado, japonés, español, francés, alemán y portugués. Estos son idiomas de la interfaz; el reconocimiento de voz solo está disponible en ruso e inglés. Los diagnósticos de error del host del proveedor TinyASR están escritos en ruso y aparecen bajo el prefijo de fallo localizado.
 - El plugin usa paquetes experimentales de DSH 0.4.0-rc.1 y un fork de cliente compilado. Actualizar DSH requiere actualizar el fork y volver a ejecutar las comprobaciones; `engines.dsh` impide deliberadamente una instalación no verificada en 0.5+.
 - No actives el bundle **Voice Input** original (`@deepseek-ai/dsh-experimental-voice-input-bundle`) junto con este plugin: ambos registran las filas `speech-to-text` y `api-speech-to-text`. Si Voice Input está activado, desactívalo primero.
 - No se implica soporte oficial de DeepSeek ni de Telegram. TinyASR y sus modelos son GPL-3.0-or-later; el plugin también es GPL-3.0-or-later.
