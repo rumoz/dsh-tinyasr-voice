@@ -9,6 +9,8 @@
 
 [English](README.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [Español](README.es.md) | Français | [Deutsch](README.de.md) | [Português](README.pt.md)
 
+![Aperçu de Saisie vocale TinyASR : texte dicté et micro mis en évidence à côté d’Envoyer dans le champ de message de DeepSeek Harness](docs/preview.webp)
+
 `dsh-tinyasr-voice` ajoute un bouton micro au champ de rédaction des messages de DSH. Dictez une tâche en russe ou en anglais, appuyez sur Arrêter, relisez la transcription modifiable dans le brouillon et envoyez-la vous-même. L’audio est traité sur votre ordinateur et n’est jamais envoyé à un service cloud.
 
 > Plugin communautaire. Sans affiliation ni approbation de DeepSeek ou de Telegram Messenger.

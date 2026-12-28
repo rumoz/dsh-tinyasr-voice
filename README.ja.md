@@ -9,6 +9,8 @@
 
 [English](README.md) | [Русский](README.ru.md) | [中文](README.zh.md) | 日本語 | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
+![TinyASR 音声入力のプレビュー：DeepSeek Harness の入力欄に音声入力したテキストと送信ボタン横のマイクが表示された様子](docs/preview.webp)
+
 `dsh-tinyasr-voice` は、DSH のメッセージ入力欄にマイクボタンを追加します。ロシア語または英語でタスクを音声入力し、Stop を押して、下書き内の編集可能な文字起こしを確認してから、ご自身で送信します。音声はお使いのコンピューター上で処理され、クラウドサービスに送信されることはありません。
 
 > コミュニティプラグインです。DeepSeek や Telegram Messenger とは提携しておらず、その承認も受けていません。

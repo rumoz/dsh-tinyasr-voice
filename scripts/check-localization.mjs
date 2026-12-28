@@ -37,6 +37,7 @@ for (const code of languages) {
     const file = `README${target === 'en' ? '' : `.${target}`}.md`;
     if (!switcher.includes(file)) throw new Error(`${readmePath}: language switcher does not link ${file}`);
   }
+  if (!readme.includes('](docs/preview.webp)')) throw new Error(`${readmePath}: missing preview image for GitHub`);
   if (!readme.includes('0.4.0-rc.1')) throw new Error(`${readmePath}: missing DSH compatibility version`);
 }
 

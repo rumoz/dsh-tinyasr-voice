@@ -9,6 +9,8 @@
 
 [English](README.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | Deutsch | [Português](README.pt.md)
 
+![Vorschau der TinyASR-Spracheingabe: diktierter Text und hervorgehobenes Mikrofon neben Senden im Nachrichtenfeld von DeepSeek Harness](docs/preview.webp)
+
 `dsh-tinyasr-voice` fügt dem Nachrichtenfeld von DSH eine Mikrofon-Schaltfläche hinzu. Diktieren Sie eine Aufgabe auf Russisch oder Englisch, drücken Sie Stopp, prüfen Sie die bearbeitbare Transkription im Entwurf und senden Sie sie selbst ab. Audio wird auf Ihrem Computer verarbeitet und nie an einen Cloud-Dienst gesendet.
 
 > Community-Plugin. Steht in keiner Verbindung zu DeepSeek oder Telegram Messenger und wird von ihnen nicht unterstützt.

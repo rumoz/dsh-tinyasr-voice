@@ -2,6 +2,13 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.1] — 2026-12-28
+
+### Fixed
+
+- Show the plugin preview image at the top of all eight localized README files, so the GitHub repository landing page displays it without opening the DSH plugin card.
+- `npm run check:i18n` now requires the README preview embed in every locale.
+
 ## [1.3.0] — 2026-12-28
 
 ### Added

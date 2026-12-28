@@ -9,6 +9,8 @@
 
 [English](README.md) | [Русский](README.ru.md) | 中文 | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
+![TinyASR 语音输入预览：在 DeepSeek Harness 消息输入框中显示口述文字和发送按钮旁高亮的麦克风](docs/preview.webp)
+
 `dsh-tinyasr-voice` 为 DSH 的消息输入框添加一个麦克风按钮。用俄语或英语口述任务，按下 Stop，在草稿中检查可编辑的转录文本，然后自行发送。音频在你的计算机上处理，绝不会发送到云服务。
 
 > 社区插件。与 DeepSeek 或 Telegram Messenger 无关联，也未获其认可。
