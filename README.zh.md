@@ -1,6 +1,6 @@
 # dsh-tinyasr-voice
 
-**免费、快速、准确的本地语音输入，适用于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)，由 [TinyASR](https://github.com/dkaraush/tinyasr) 驱动。可用俄语或英语口述；界面和文档提供 8 种 DSH 语言版本。**
+**免费、快速、准确的本地语音识别，适用于 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)，由 [75 种语言的 TinyASR 库](https://github.com/dkaraush/tinyasr) 驱动。此捆绑包可识别俄语和英语；界面和文档提供 8 种 DSH 语言版本。**
 
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
@@ -17,18 +17,36 @@
 
 ## 为什么选择 TinyASR 语音输入？
 
+- **基于强大的多语言引擎。** 上游 TinyASR 覆盖 **75 种语言和文字变体**，分布在 **38 个紧凑的 INT4 语言包**中（每个约 30–38 MiB），采用零依赖的 Rust/WASM 运行时，并具有有竞争力的准确度。此 DSH 捆绑包仅包含一个语言包——`en-ru-uk`——目前开放俄语和英语识别。
 - **免费且开源。** 该插件采用 GPL-3.0-or-later 许可证。无需账户、API 密钥、订阅或按分钟计费的云服务费用。
-- **快速的设备端识别。** 在 Apple M1 Pro 上加载捆绑的模型约需 0.4 秒；随后，一段 3.5 秒的短语约 0.7 秒即可转录完成，而一段 125 秒的录音约需 7.5 秒。
+- **快速的设备端识别。** 上游报告称，在 Apple Silicon M5 Pro（4 线程）上最高可达约 155× 实时速度，而在完整上下文模式下使用单线程 WebAssembly 时约为 65×。在 Apple M1 Pro 上本地实测，加载捆绑的模型约需 0.4 秒，随后一段 3.5 秒的短语约 0.7 秒完成转录，一段 125 秒的录音约需 7.5 秒。
 - **清晰、准确的文本。** TinyASR 通过 `tinypar` 添加标点符号和大小写。上游模型卡片报告称，FLEURS 俄语的 WER 为 5.1%，Common Voice 17 俄语为 7.6%，FLEURS 英语为 7.8%，Common Voice 17 英语为 13.5%。我们的可复现冒烟测试夹具均以与预期完全一致的措辞完成转录。
 - **选择语音语言。** 识别支持**俄语和英语**，可在插件卡片中自动（`auto`）或显式（`ru` / `en`）选择。捆绑的 `en-ru-uk` 模型还包含乌克兰语权重，但本插件有意仅开放俄语和英语用于识别。
 - **界面和文档提供 8 种语言。** 插件卡片和 UI 跟随 DSH 的语言选择，并提供英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语的本地化版本。使用上方的语言切换器打开相应的 README。
 - **设计上注重隐私。** 音频在运行 DSH 的本机上处理，绝不会上传到云服务。
 
+## TinyASR 上游与本插件的对比
+
+以下对比基于[上游 TinyASR README](https://github.com/dkaraush/tinyasr#readme) 以及本仓库中的代码。它明确说明了此 DSH 捆绑包的范围。
+
+| 能力 | TinyASR 上游 | 此 DSH 插件 |
+|---|---|---|
+| 语音识别语言 | 38 个 INT4 语言包（每个约 30–38 MiB）中的 **75 种语言和文字变体** | 通过捆绑的 `en-ru-uk` 语言包支持**俄语和英语**。该语言包中包含乌克兰语权重但未开放；其余 37 个语言包未捆绑，也不会下载。 |
+| 语言识别 | `tinylid`：78 种口语语言，经 Silero VAD 过滤 | `tinylid` 在俄语和英语之间进行选择（另加短片段概率回退）。 |
+| 识别模式 | 实时流式传输，支持部分文本、话语结束检测以及完整上下文的二次处理 | 在浏览器中录音，然后在按下 Stop 后使用完整上下文处理对完整录音进行转录。计时器和自动停止：1、2、3、5 或 10 分钟。 |
+| 输出 | 标点符号、大小写、词级时间戳、段落拆分 | 通过 `tinypar` 提供标点符号、大小写和段落拆分；DSH UI 中不显示词级时间戳。 |
+| 语音活动检测 | 内置 Silero VAD | TinyASR 和 `tinylid` 使用 Silero VAD。 |
+| 速度 | 上游基准测试：Apple M5 Pro（4 线程）上约 155× 实时速度，单线程 WASM 约 65× | 在 Apple M1 Pro 上实测：模型加载约 0.4 秒，3.5 秒的短语约 0.7 秒，125 秒的录音约 7.5 秒。 |
+| 运行时 | 带 C API 的 Rust 库，原生多线程、WebAssembly SIMD 和 relaxed SIMD | Node.js worker 中的官方单线程 WebAssembly 构建；安装时无需 Python、Rust 或编译器。 |
+| 许可证与费用 | GPL-3.0-or-later，免费且开源 | GPL-3.0-or-later；无需账户、API 密钥、订阅或按分钟计费的云服务费用。 |
+
+**这意味着什么：** TinyASR 作为一个项目是多语言的，但此捆绑包目前仅包含 `en-ru-uk`，并且有意只开放俄语和英语。添加更多 TinyASR 语言包是该插件的自然下一步；上表明确列出了当前范围。
+
 ## 兼容性
 
 | 组件 | 支持情况 |
 |---|---|
-| **语音识别** | **俄语和英语**（`auto`、`ru`、`en`）；捆绑的 TinyASR `en-ru-uk` 模型 |
+| **语音识别** | **俄语和英语**（`auto`、`ru`、`en`）；捆绑的 TinyASR `en-ru-uk` 模型。上游 TinyASR 通过额外语言包支持 75 种语言。 |
 | **界面和文档** | **8 种 DSH 语言：**英语、俄语、简体中文、日语、西班牙语、法语、德语、葡萄牙语 |
 | **DeepSeek Harness** | **0.4.0-rc.1** — 针对此精确版本构建并测试 |
 | 声明的范围 | `engines.dsh: ^0.4.0-rc.1`（DSH 在安装时检查） |
@@ -165,6 +183,7 @@ node scripts/transcribe.mjs /absolute/path/recording.wav auto
 ## 限制
 
 - **TinyASR 是 ASR，不是 TTS。** 模型和 `dkaraush/tinyasr` 都不能朗读文本。DSH 有单独的 **Read aloud** 功能，使用 DeepSeek TTS，与此插件无关。
+- **并非所有上游 TinyASR 语言都已捆绑。** 该插件仅附带 `en-ru-uk` 并识别俄语和英语；上游通过另外 37 个语言包支持 75 种语言。添加这些语言需要捆绑或按需下载并验证这些语言包，以及更广泛的语言选择器。实时部分流式传输和词级时间戳也尚未在此 DSH UI 中呈现。
 - 单次录音使用插件卡片中选择的时长（**1、2、3、5 或 10 分钟；默认 10**）。达到所选限制时，当前录音会在事先警告和停止后提示的情况下停止；要继续，请再录一段，它会插入到光标处。服务器端上限可按上文所述进行配置。
 - 切换到其他 DSH 窗口或隐藏标签页会取消正在进行的录音且不会给出消息。请在切换应用前完成口述。
 - 计时器、警告、提示、设置和插件卡片字符串已针对 DSH 的全部八种 UI 语言进行了本地化：英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语。这些是界面语言；语音识别本身仅支持俄语和英语。来自 TinyASR 提供程序的宿主错误诊断以俄语书写，并显示在本地化的失败前缀下。

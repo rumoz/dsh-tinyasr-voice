@@ -2,6 +2,15 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.3] — 2026-12-28
+
+### Changed
+
+- Added a direct, honest comparison **“TinyASR upstream vs this plugin”** to all 8 READMEs: upstream covers 75 languages and script variants in 38 INT4 packs (~30–38 MiB each), while this bundle contains only `en-ru-uk` and exposes Russian and English today.
+- Upgraded the tagline and descriptions to lead with local speech recognition powered by the 75-language TinyASR library, while clearly stating the current bundle scope.
+- Expanded the benefits with upstream speed figures (~155× realtime on Apple M5 Pro with 4 threads, ~65× single-threaded WASM) alongside our measured M1 Pro timings.
+- Explicitly listed upstream features not yet surfaced in the DSH UI: the other 37 language packs, Ukrainian weights already in `en-ru-uk`, live partial streaming, end-of-turn detection and word timestamps.
+
 ## [1.3.2] — 2026-12-28
 
 ### Changed

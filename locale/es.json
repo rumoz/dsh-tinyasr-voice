@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Entrada de voz TinyASR",
-    "description": "Entrada de voz local gratuita, rápida y precisa para DeepSeek Harness, impulsada por TinyASR. Reconoce voz en ruso e inglés; la tarjeta del complemento, la interfaz y la documentación están disponibles en 8 idiomas de DSH. Pulsa el micrófono junto a Enviar, habla y pulsa Detener para insertar texto editable en el borrador. Elige el idioma de reconocimiento (auto, ruso o inglés), el micrófono y la duración de grabación (1, 2, 3, 5 o 10 minutos) en la tarjeta del complemento. Sin cuenta, clave API ni pagos; el audio permanece en este ordenador. TinyASR no puede leer texto en voz alta.",
+    "description": "Reconocimiento de voz local gratuito, rápido y preciso para DeepSeek Harness, impulsado por TinyASR (75 idiomas en upstream). Este paquete reconoce ruso e inglés; la interfaz, la tarjeta del complemento y la documentación están disponibles en 8 idiomas de DSH. Pulsa el micrófono junto a Enviar, habla y pulsa Detener para insertar texto editable en el borrador. Elige el idioma de reconocimiento (auto, ru, en), el micrófono y la duración de grabación (1, 2, 3, 5 o 10 minutos) en la tarjeta del complemento. Sin cuenta, clave API ni pagos; el audio permanece en este ordenador. TinyASR no puede leer texto en voz alta.",
     "detail": "docs/DETAIL.es.md"
   }
 }

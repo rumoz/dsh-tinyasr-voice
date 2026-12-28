@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR-Spracheingabe",
-    "description": "Kostenlose, schnelle und genaue lokale Spracheingabe für DeepSeek Harness auf Basis von TinyASR. Erkennt Russisch und Englisch; Plugin-Karte, Oberfläche und Dokumentation sind in 8 DSH-Sprachen verfügbar. Klicken Sie auf das Mikrofon neben Senden, sprechen Sie und klicken Sie auf Stopp, um bearbeitbaren Text in den Entwurf einzufügen. Wählen Sie in der Plugin-Karte die Erkennungssprache (auto, Russisch oder Englisch), das Mikrofon und die Aufnahmedauer (1, 2, 3, 5 oder 10 Minuten). Kein Konto, kein API-Schlüssel und keine Gebühren; Audio bleibt auf diesem Computer. TinyASR kann Text nicht vorlesen.",
+    "description": "Kostenlose, schnelle und genaue lokale Spracherkennung für DeepSeek Harness auf Basis von TinyASR (75 Sprachen im Upstream). Dieses Bundle erkennt Russisch und Englisch; Oberfläche, Plugin-Karte und Dokumentation sind in 8 DSH-Sprachen verfügbar. Klicken Sie auf das Mikrofon neben Senden, sprechen Sie und klicken Sie auf Stopp, um bearbeitbaren Text in den Entwurf einzufügen. Wählen Sie in der Plugin-Karte die Erkennungssprache (auto, ru, en), das Mikrofon und die Aufnahmedauer (1, 2, 3, 5 oder 10 Minuten). Kein Konto, kein API-Schlüssel und keine Gebühren; Audio bleibt auf diesem Computer. TinyASR kann Text nicht vorlesen.",
     "detail": "docs/DETAIL.de.md"
   }
 }

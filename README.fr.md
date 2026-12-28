@@ -1,6 +1,6 @@
 # dsh-tinyasr-voice
 
-**Saisie vocale locale gratuite, rapide et précise pour [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), propulsée par [TinyASR](https://github.com/dkaraush/tinyasr). Dictez en russe ou en anglais ; l’interface et la documentation sont disponibles dans les 8 langues de DSH.**
+**Reconnaissance vocale locale gratuite, rapide et précise pour [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), propulsée par la [bibliothèque TinyASR de 75 langues](https://github.com/dkaraush/tinyasr). Ce bundle reconnaît le russe et l’anglais ; l’interface et la documentation sont disponibles dans les 8 langues de DSH.**
 
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
@@ -17,18 +17,36 @@
 
 ## Pourquoi TinyASR voice input ?
 
+- **Fondé sur un moteur multilingue sérieux.** TinyASR en amont couvre **75 langues et variantes d’écriture** réparties dans **38 packs INT4 compacts** (~30–38 Mio chacun), avec un runtime Rust/WASM sans dépendances et une précision compétitive. Ce bundle DSH n’intègre qu’un seul pack — `en-ru-uk` — et expose aujourd’hui la reconnaissance du russe et de l’anglais.
 - **Gratuit et open source.** Le plugin est sous licence GPL-3.0-or-later. Aucun compte, clé API, abonnement ou frais cloud à la minute n’est requis.
-- **Reconnaissance rapide sur l’appareil.** Le chargement des modèles intégrés prend environ 0,4 seconde sur un Apple M1 Pro ; une phrase de 3,5 secondes est ensuite transcrite en environ 0,7 seconde, et un enregistrement de 125 secondes en environ 7,5 secondes.
+- **Reconnaissance rapide sur l’appareil.** Les mesures en amont rapportent jusqu’à ~155× le temps réel sur Apple Silicon M5 Pro (4 threads) et ~65× avec WebAssembly mono-thread en mode contexte complet. Mesurés localement sur un Apple M1 Pro, le chargement des modèles intégrés prend environ 0,4 seconde, une phrase de 3,5 secondes est ensuite transcrite en environ 0,7 seconde, et un enregistrement de 125 secondes en environ 7,5 secondes.
 - **Un texte clair et précis.** TinyASR ajoute la ponctuation et les majuscules grâce à `tinypar`. La fiche du modèle en amont indique un WER de 5,1 % sur FLEURS russe, 7,6 % sur Common Voice 17 russe, 7,8 % sur FLEURS anglais et 13,5 % sur Common Voice 17 anglais. Nos fixtures de fumée reproductibles sont transcrites avec la formulation exacte.
 - **Choisissez la langue de reconnaissance.** La reconnaissance prend en charge **le russe et l’anglais**, soit automatiquement (`auto`), soit explicitement (`ru` / `en`) dans la fiche du plugin. Le modèle `en-ru-uk` intégré contient aussi des poids pour l’ukrainien, mais ce plugin n’expose volontairement que le russe et l’anglais pour la reconnaissance.
 - **Interface et documentation en 8 langues.** La fiche du plugin et l’interface suivent la sélection de langue de DSH et sont localisées en anglais, russe, chinois simplifié, japonais, espagnol, français, allemand et portugais. Utilisez le sélecteur de langue ci-dessus pour ouvrir le README correspondant.
 - **Privé par conception.** L’audio est traité localement sur la machine qui exécute DSH et n’est jamais téléversé vers un service cloud.
 
+## TinyASR en amont face à ce plugin
+
+La comparaison ci-dessous s’appuie sur le [README de TinyASR en amont](https://github.com/dkaraush/tinyasr#readme) et sur le code de ce dépôt. Elle rend explicite la portée de ce bundle DSH.
+
+| Capacité | TinyASR en amont | Ce plugin DSH |
+|---|---|---|
+| Langues de reconnaissance vocale | **75 langues et variantes d’écriture** dans 38 packs INT4 (~30–38 Mio chacun) | **Russe et anglais** via le pack `en-ru-uk` intégré. Les poids pour l’ukrainien sont présents dans ce pack mais ne sont pas exposés ; les 37 autres packs ne sont ni intégrés ni téléchargés. |
+| Identification de la langue | `tinylid` : 78 langues parlées, filtrées par Silero VAD | `tinylid` choisit entre le russe et l’anglais (avec un repli par probabilité pour les clips courts). |
+| Mode de reconnaissance | Streaming en direct avec texte partiel, détection de fin de tour et une seconde passe en contexte complet | Enregistre dans le navigateur, puis transcrit l’enregistrement complet après Arrêter avec la passe en contexte complet. Minuteur et arrêt automatique : 1, 2, 3, 5 ou 10 minutes. |
+| Sortie | Ponctuation, majuscules, horodatages par mot, découpage en paragraphes | Ponctuation, majuscules et découpage en paragraphes via `tinypar` ; les horodatages par mot ne sont pas affichés dans l’interface DSH. |
+| Détection d’activité vocale | Silero VAD intégré | Silero VAD est utilisé par TinyASR et `tinylid`. |
+| Vitesse | Benchmarks en amont : ~155× le temps réel sur Apple M5 Pro (4 threads), ~65× avec WASM mono-thread | Mesuré sur Apple M1 Pro : ~0,4 s de chargement des modèles, ~0,7 s pour une phrase de 3,5 secondes, ~7,5 s pour un enregistrement de 125 secondes. |
+| Runtime | Bibliothèque Rust avec API C, multithreading natif, WebAssembly SIMD et SIMD relaxed | Build WebAssembly officiel mono-thread dans un worker Node.js ; aucun Python, Rust ou compilateur n’est nécessaire au moment de l’installation. |
+| Licence et coût | GPL-3.0-or-later, gratuit et open source | GPL-3.0-or-later ; aucun compte, clé API, abonnement ou frais cloud à la minute. |
+
+**Ce que cela signifie :** TinyASR en tant que projet est multilingue, mais ce bundle n’inclut actuellement que `en-ru-uk` et n’expose délibérément que le russe et l’anglais. Ajouter d’autres packs de langues TinyASR est la prochaine étape naturelle pour ce plugin ; le tableau rend explicite la portée actuelle.
+
 ## Compatibilité
 
 | Composant | Prise en charge |
 |---|---|
-| **Reconnaissance vocale** | **Russe et anglais** (`auto`, `ru`, `en`) ; modèle TinyASR `en-ru-uk` intégré |
+| **Reconnaissance vocale** | **Russe et anglais** (`auto`, `ru`, `en`) ; modèle TinyASR `en-ru-uk` intégré. TinyASR en amont prend en charge 75 langues grâce à des packs supplémentaires. |
 | **Interface et documentation** | **8 langues DSH :** anglais, russe, chinois simplifié, japonais, espagnol, français, allemand et portugais |
 | **DeepSeek Harness** | **0.4.0-rc.1** — compilé et testé sur cette version exacte |
 | Plage déclarée | `engines.dsh: ^0.4.0-rc.1` (DSH la vérifie à l’installation) |
@@ -165,6 +183,7 @@ L’entrée doit être un WAV PCM16 mono 16 kHz canonique. Les tests vérifient 
 ## Limitations
 
 - **TinyASR est un ASR, pas un TTS.** Ni le modèle ni `dkaraush/tinyasr` ne peuvent lire du texte à voix haute. DSH dispose d’une fonction distincte **Read aloud** utilisant DeepSeek TTS, sans rapport avec ce plugin.
+- **Toutes les langues de TinyASR en amont ne sont pas intégrées.** Le plugin ne fournit que `en-ru-uk` et reconnaît le russe et l’anglais ; en amont, 75 langues sont prises en charge via 37 autres packs. Les ajouter nécessiterait d’intégrer ou de télécharger et vérifier ces packs à la demande, ainsi qu’un sélecteur de langues plus large. Le streaming en direct avec texte partiel et les horodatages par mot ne sont pas non plus affichés dans cette interface DSH pour l’instant.
 - Un seul enregistrement utilise la durée sélectionnée dans la fiche du plugin (**1, 2, 3, 5 ou 10 minutes ; 10 par défaut**). À la limite choisie, l’enregistrement en cours s’arrête après un avertissement préalable et avec un avis après l’arrêt ; pour continuer, enregistrez un autre fragment qui sera inséré à la position du curseur. Le maximum côté serveur est configurable comme décrit ci-dessus.
 - Changer de fenêtre ou d’onglet de DSH, ou masquer l’onglet, annule un enregistrement actif sans message. Terminez la dictée avant de changer d’application.
 - Les chaînes du minuteur, de l’avertissement, de l’avis, des paramètres et de la fiche du plugin sont localisées dans les huit langues de l’interface DSH : anglais, russe, chinois simplifié, japonais, espagnol, français, allemand et portugais. Il s’agit de langues d’interface ; la reconnaissance vocale elle-même n’est disponible qu’en russe et en anglais. Les diagnostics d’erreur de l’hôte du fournisseur TinyASR sont rédigés en russe et apparaissent sous le préfixe d’échec localisé.

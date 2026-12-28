@@ -21,8 +21,8 @@ for (const code of languages) {
   const { title, description, detail } = locale.meta ?? {};
   if (typeof title !== 'string' || title.trim() === '') throw new Error(`locale/${code}.json: missing title`);
   if (typeof description !== 'string' || description.trim() === '') throw new Error(`locale/${code}.json: missing description`);
-  if (!description.includes('TinyASR') || !description.includes('8')) {
-    throw new Error(`locale/${code}.json: description must name TinyASR and the 8 interface languages`);
+  if (!description.includes('TinyASR') || !description.includes('8') || !description.includes('75')) {
+    throw new Error(`locale/${code}.json: description must name TinyASR, its 75 upstream languages and the 8 interface languages`);
   }
   if (detail !== `docs/DETAIL${code === 'en' ? '' : `.${code}`}.md`) {
     throw new Error(`locale/${code}.json: unexpected meta.detail ${detail}`);
@@ -54,6 +54,11 @@ for (const marker of [
   '**Choose the speech language.**',
   '**Interface and documentation in 8 languages.**',
   '**Private by design.**',
+  '## TinyASR upstream vs this plugin',
+  '**75 languages and script variants**',
+  '**38 compact INT4 language packs**',
+  '| Speech recognition languages |',
+  '**Not all upstream TinyASR languages are bundled.**',
 ]) {
   if (!english.includes(marker)) throw new Error(`README.md: missing documentation highlight ${marker}`);
 }
