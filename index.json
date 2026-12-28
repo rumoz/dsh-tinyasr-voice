@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "title": {
+    "en": "TinyASR voice input for DSH",
+    "ru": "Голосовой ввод TinyASR для DSH"
+  },
+  "description": {
+    "en": "Local Russian and English voice input for DeepSeek Harness, built for DSH 0.4.0-rc.1.",
+    "ru": "Локальный голосовой ввод на русском и английском для DeepSeek Harness, для DSH 0.4.0-rc.1."
+  },
+  "metadata": {
+    "categories": {
+      "voice-input": {
+        "title": {
+          "en": "Voice input",
+          "ru": "Голосовой ввод"
+        }
+      }
+    },
+    "labels": {
+      "local": {
+        "title": {
+          "en": "Local",
+          "ru": "Локально"
+        }
+      },
+      "russian": {
+        "title": {
+          "en": "Russian",
+          "ru": "Русский"
+        }
+      },
+      "english": {
+        "title": {
+          "en": "English",
+          "ru": "Английский"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-tinyasr-voice",
+      "title": {
+        "en": "TinyASR voice input",
+        "ru": "Голосовой ввод TinyASR"
+      },
+      "description": {
+        "en": "Local Russian and English dictation in the DSH composer with a visible 10-minute timer, auto-stop warning and in-app language/microphone settings. Audio stays on this computer.",
+        "ru": "Локальная диктовка на русском и английском в панели ввода DSH: видимый таймер на 10 минут, предупреждение об автостопе и настройки языка и микрофона. Аудио остаётся на компьютере."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "Viktor (rumoz)",
+      "homepage": "https://github.com/rumoz/dsh-tinyasr-voice#readme",
+      "repository": {
+        "url": "https://github.com/rumoz/dsh-tinyasr-voice"
+      },
+      "metadata": {
+        "category": "voice-input",
+        "labels": [
+          "local",
+          "russian",
+          "english"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1798486552,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rumoz/dsh-tinyasr-voice",
+            "commit": "83f20f6bb0bdd48f58129fdc64576d03aad418a6"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
