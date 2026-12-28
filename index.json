@@ -147,6 +147,18 @@
           "engines": {
             "dsh": "^0.4.0-rc.1"
           }
+        },
+        {
+          "version": "1.3.1",
+          "publishTimestamp": 1798489111,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rumoz/dsh-tinyasr-voice",
+            "commit": "0079158366e5394a45f4d933b5d4dc984b88e554"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
         }
       ]
     }
