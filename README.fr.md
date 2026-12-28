@@ -118,7 +118,7 @@ La langue par défaut est `auto`. Pour fixer une langue sans passer par l’inte
   config:
     defaultProvider: tinyasr-local
     autoOrder: [tinyasr-local]
-    language: de
+    language: fr
 ```
 
 ### Cache des packs de langues

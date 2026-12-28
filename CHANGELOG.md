@@ -9,6 +9,7 @@ All notable changes to `dsh-tinyasr-voice` are documented here. This project fol
 ### Changed
 
 - Clarified in all 8 READMEs, this changelog and the GitHub release notes that a preselected pack never removes or disables languages: `en-ru-uk` exposes all three of its languages (`en`, `ru`, `uk`), and every edition can add any other current TinyASR pack.
+- Each README's `cordis.patch.yml` example now pins the language of that document (`en`, `ru`, `zh-Hans`, `ja`, `es`, `fr`, `de`, `pt`); `check:i18n` enforces the match and uses the supported TinyASR code `zh-Hans` for Simplified Chinese.
 - Reworded the 1.3.2 and 1.3.3 history entries so the earlier Russian/English-only scope is explicitly historical and marked as superseded by the universal 1.4.0+ support.
 
 ## [1.4.1] — 2026-12-28

@@ -118,7 +118,7 @@ O idioma predefinido é `auto`. Para fixar um idioma sem a UI, defina `language`
   config:
     defaultProvider: tinyasr-local
     autoOrder: [tinyasr-local]
-    language: de
+    language: pt
 ```
 
 ### Cache de pacotes de idioma

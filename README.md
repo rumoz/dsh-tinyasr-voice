@@ -118,7 +118,7 @@ The default language is `auto`. To pin a language without the UI, set `language`
   config:
     defaultProvider: tinyasr-local
     autoOrder: [tinyasr-local]
-    language: de
+    language: en
 ```
 
 ### Language-pack cache

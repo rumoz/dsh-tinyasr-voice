@@ -6,6 +6,9 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const languages = ['de', 'en', 'es', 'fr', 'ja', 'pt', 'ru', 'zh'];
+// Each README's cordis.patch.yml example must pin the language of that document.
+// zh-Hans is the exact TinyASR code for Simplified Chinese; plain "zh" is not listed by the provider.
+const exampleLanguage = { de: 'de', en: 'en', es: 'es', fr: 'fr', ja: 'ja', pt: 'pt', ru: 'ru', zh: 'zh-Hans' };
 const preview = join(root, 'docs/preview.webp');
 const previewBytes = readFileSync(preview);
 if (previewBytes.length === 0 || previewBytes.length > 5 * 1024 * 1024) {
@@ -43,6 +46,9 @@ for (const code of languages) {
   if (!readme.includes('](docs/preview.webp)')) throw new Error(`${readmePath}: missing preview image for GitHub`);
   if (!readme.includes('GPL-3.0-or-later')) throw new Error(`${readmePath}: missing free/open-source license reference`);
   if (!readme.includes('0.4.0-rc.1')) throw new Error(`${readmePath}: missing DSH compatibility version`);
+  if (!readme.includes(`\n    language: ${exampleLanguage[code]}\n`)) {
+    throw new Error(`${readmePath}: config example must pin language: ${exampleLanguage[code]} for this documentation locale`);
+  }
 }
 
 const english = readFileSync(join(root, 'README.md'), 'utf8');

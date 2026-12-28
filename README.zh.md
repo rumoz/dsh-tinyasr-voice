@@ -118,7 +118,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
   config:
     defaultProvider: tinyasr-local
     autoOrder: [tinyasr-local]
-    language: de
+    language: zh-Hans
 ```
 
 ### 语言包缓存
