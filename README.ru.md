@@ -5,7 +5,7 @@
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or-later-blue.svg)](LICENSE)
-[![DSH 0.4.1-alpha.1](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#совместимость)
+[![DSH 0.4.1-alpha.2](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#совместимость)
 
 [English](README.md) | Русский | [中文](README.zh.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
@@ -51,10 +51,10 @@
 |---|---|
 | **Распознавание речи** | **Все 37 актуальных пакетов TinyASR — 75 языков и вариантов письменности**; выбранный язык и автоматическое определение внутри активного пакета |
 | **Интерфейс и документация** | **8 языков DSH:** английский, русский, упрощённый китайский, японский, испанский, французский, немецкий, португальский |
-| **DeepSeek Harness** | **0.4.1-alpha.1** — сборка создана и проверена на этой версии |
+| **DeepSeek Harness** | **0.4.1-alpha.2** — сборка создана и проверена на этой версии |
 | Заявленный диапазон | `engines.dsh: ^0.4.0-rc.1` (DSH проверяет его при установке) |
 | Старые версии DSH | Не поддерживаются: в них нет экспериментального сервиса распознавания и голосового UI, которые использует bundle |
-| Будущие DSH 0.5+ | Не заявлены: плагин подключает экспериментальные клиентские пакеты 0.4.1-alpha.1 и может потребовать обновления |
+| Будущие DSH 0.5+ | Не заявлены: плагин подключает экспериментальные клиентские пакеты 0.4.1-alpha.2 и может потребовать обновления |
 | Node.js | `>=22`; проверено на Node `24.22.1` |
 | Платформы Host | macOS (проверено на Apple Silicon); Node.js worker и WebAssembly платформонезависимы |
 
@@ -123,7 +123,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 
 ### Кэш языковых пакетов
 
-Метаданные пакетов закреплены в [`packs.json`](packs.json): 37 актуальных пакетов из `TelegramMessenger/TinyASR`, ревизия `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`, с точными размерами и SHA-256. Пакет записывается только после того, как полная загрузка совпала по размеру и SHA-256.
+Метаданные пакетов закреплены в [`packs.json`](packs.json): 37 актуальных пакетов из `TelegramMessenger/TinyASR`, ревизия `688bb321efd4609a4ff1378647faba0a6ce4e48e`, с точными размерами и SHA-256. Пакет записывается только после того, как полная загрузка совпала по размеру и SHA-256.
 
 Кэшированные пакеты лежат в `$DSH_HOME/cache/tinyasr-voice/packs` (обычно `~/.dsh/cache/tinyasr-voice/packs`) и общие для всех установленных вариантов TinyASR. Чтобы добавить пакет, выберите любой из его языков в карточке плагина; после загрузки все языки этого пакета станут доступны без повторного скачивания. Конфиг провайдера `modelOrigins` может ограничить или расширить источники загрузки; по умолчанию принимаются `https://huggingface.co` и `https://hf-mirror.com`.
 
@@ -161,7 +161,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 | [`src/index.js`](src/index.js) | Host-провайдер `tinyasr-local` для `ctx.speechToText`: жизненный цикл worker с учётом пакета, очередь, отмена, состояние подготовки/загрузки, idle-выгрузка, настроенная длительность. |
 | [`src/packs.js`](src/packs.js) | Проверка каталога пакетов, проверка постоянного кэша, HTTP-загрузка с прогрессом, перебор источников, проверка размера и SHA-256. |
 | [`src/worker.js`](src/worker.js) | Мост Node.js `worker_threads` к C/WebAssembly API TinyASR для выбранного пакета: загрузка модели, `tinylid` внутри пакета, `tinyasr_file_*`, проверка WAV, дополнение тишиной. |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Модифицированный MIT-форк клиента DSH `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1: таймер, предупреждение за 30 секунд, уведомление об автостопе, выбор длительности, читаемые названия всех 75 языков, строки на восьми языках, настройки под ключом этого плагина. |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Модифицированный MIT-форк клиента DSH `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2: таймер, предупреждение за 30 секунд, уведомление об автостопе, выбор длительности, читаемые названия всех 75 языков, строки на восьми языках, настройки под ключом этого плагина. |
 | [`lib/`](lib/) | Результат `npm run build`; коммитится, чтобы установка из Git/npm не требовала шага сборки. Экспорты пакета указывают сюда. |
 | [`cordis.patch.yml`](cordis.patch.yml) | Регистрация корневого/core-плагина: конфиг провайдера `defaultPack: en-ru-uk`, `autoDownload: true`, штатные Host-строки `speech-to-text` и `api-speech-to-text`, общая клиентская строка. |
 | [`packs.json`](packs.json) | Закреплённый каталог 37 актуальных пакетов upstream: ID, файлы, коды языков, размеры, SHA-256, ревизия Hugging Face и источники. |
@@ -221,7 +221,7 @@ git add index.json && git commit -m "chore: publish pack index"
 - Переключение приложения или скрытие вкладки отменяют активную запись без сообщения. Завершайте диктовку до переключения.
 - Потоковый промежуточный текст, автостоп по концу реплики и временные метки слов из upstream TinyASR в этом DSH UI пока не выведены. Запись останавливается вручную или по выбранной длительности.
 - Строки таймера, предупреждений, уведомлений, настроек и карточки плагина локализованы для всех восьми языков интерфейса DSH: английского, русского, упрощённого китайского, японского, испанского, французского, немецкого и португальского. Диагностические ошибки Host-провайдера TinyASR написаны по-русски и выводятся под локализованным префиксом ошибки.
-- Плагин использует экспериментальные пакеты DSH 0.4.1-alpha.1 и скомпилированный форк клиента. Обновление DSH требует обновления форка и повторного запуска проверок; `engines.dsh` намеренно не пропускает непроверенную установку на 0.5+.
+- Плагин использует экспериментальные пакеты DSH 0.4.1-alpha.2 и скомпилированный форк клиента. Обновление DSH требует обновления форка и повторного запуска проверок; `engines.dsh` намеренно не пропускает непроверенную установку на 0.5+.
 - Не включайте одновременно штатный bundle **Voice Input** (`@deepseek-ai/dsh-experimental-voice-input-bundle`) и этот плагин: оба регистрируют строки `speech-to-text` и `api-speech-to-text`. Если Voice Input включён, сначала отключите его.
 - Плагин не подразумевает официальную поддержку DeepSeek или Telegram. TinyASR и его модели распространяются по Apache-2.0; плагин лицензирован как GPL-3.0-or-later.
 
@@ -229,6 +229,6 @@ git add index.json && git commit -m "chore: publish pack index"
 
 Плагин распространяется по **GPL-3.0-or-later**. TinyASR и его модели/среда выполнения распространяются по **Apache-2.0**. См. [LICENSE](LICENSE) и [LICENSE.tinyasr](LICENSE.tinyasr). Silero VAD — MIT ([LICENSE.silero-vad](LICENSE.silero-vad)). Браузерная часть — модифицированный форк MIT-клиента голосового ввода DSH ([LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)); изменения перечислены в [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Источник моделей: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), ревизия `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`. Источник среды: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), коммит `caecfc07cc1ebc5cc13337642ae7641c56455a6d`. Хеши пакетов — в [`packs.json`](packs.json); хеши общих ассетов — в [`models/README.md`](models/README.md) и [`runtime/README.md`](runtime/README.md).
+Источник моделей: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), ревизия `688bb321efd4609a4ff1378647faba0a6ce4e48e`. Источник среды: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), коммит `82df8aaa266baacd80f54f80459028dd24e55b31`. Хеши пакетов — в [`packs.json`](packs.json); хеши общих ассетов — в [`models/README.md`](models/README.md) и [`runtime/README.md`](runtime/README.md).
 
 История версий — в [CHANGELOG.md](CHANGELOG.md), процесс разработки — в [CONTRIBUTING.md](CONTRIBUTING.md), приватное сообщение об уязвимостях — в [SECURITY.md](SECURITY.md).

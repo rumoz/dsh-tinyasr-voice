@@ -5,7 +5,7 @@
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or-later-blue.svg)](LICENSE)
-[![DSH 0.4.1-alpha.1](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#compatibility)
+[![DSH 0.4.1-alpha.2](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#compatibility)
 
 English | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
@@ -51,10 +51,10 @@ The comparison is based on the [upstream TinyASR README](https://github.com/dkar
 |---|---|
 | **Speech recognition** | **All 37 current TinyASR packs — 75 languages and script variants**; selected language and automatic detection inside the active pack |
 | **Interface and documentation** | **8 DSH languages:** English, Russian, Simplified Chinese, Japanese, Spanish, French, German, Portuguese |
-| **DeepSeek Harness** | **0.4.1-alpha.1** — built and tested against this exact version |
+| **DeepSeek Harness** | **0.4.1-alpha.2** — built and tested against this exact version |
 | Declared range | `engines.dsh: ^0.4.0-rc.1` (DSH checks it on installation) |
 | Older DSH releases | Not supported: they lack the experimental speech service and voice UI used by this bundle |
-| Future DSH 0.5+ | Not declared; the bundle wires experimental 0.4.1-alpha.1 client packages and may need an update |
+| Future DSH 0.5+ | Not declared; the bundle wires experimental 0.4.1-alpha.2 client packages and may need an update |
 | Node.js | `>=22`; tested on Node `24.22.1` |
 | Host platforms | macOS (tested on Apple Silicon); Node.js worker and WebAssembly are platform-independent |
 
@@ -123,7 +123,7 @@ The default language is `auto`. To pin a language without the UI, set `language`
 
 ### Language-pack cache
 
-Pack metadata is pinned in [`packs.json`](packs.json): 37 current packs from `TelegramMessenger/TinyASR`, revision `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`, with exact byte sizes and SHA-256 digests. A pack is written only after the full download matches both size and SHA-256.
+Pack metadata is pinned in [`packs.json`](packs.json): 37 current packs from `TelegramMessenger/TinyASR`, revision `688bb321efd4609a4ff1378647faba0a6ce4e48e`, with exact byte sizes and SHA-256 digests. A pack is written only after the full download matches both size and SHA-256.
 
 Cached packs live under `$DSH_HOME/cache/tinyasr-voice/packs` (usually `~/.dsh/cache/tinyasr-voice/packs`) and are shared by every installed TinyASR edition. To add a pack, select any of its languages in the plugin card; after it is downloaded, all languages in that pack become available without another download. The `modelOrigins` provider config can restrict or extend the download origins; both `https://huggingface.co` and `https://hf-mirror.com` are accepted by default.
 
@@ -161,7 +161,7 @@ The layout follows DSH package conventions: authored runtime files in `src/`, bu
 | [`src/index.js`](src/index.js) | Host provider `tinyasr-local` for `ctx.speechToText`: pack-aware worker lifecycle, queue, cancellation, preparation/download state, idle release and configured duration. |
 | [`src/packs.js`](src/packs.js) | Pinned pack catalog validation, persistent cache checks, HTTP download with progress, origin fallback, size and SHA-256 verification. |
 | [`src/worker.js`](src/worker.js) | Node.js `worker_threads` bridge to TinyASR C/WebAssembly API for the selected pack: model loading, `tinylid` within the pack, `tinyasr_file_*`, WAV validation, silence padding. |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modified MIT fork of DSH's `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1 client: timer, 30-second warning, auto-stop notice, duration selector, human-readable names for all 75 languages, eight-language strings, settings keyed to this plugin. |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modified MIT fork of DSH's `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2 client: timer, 30-second warning, auto-stop notice, duration selector, human-readable names for all 75 languages, eight-language strings, settings keyed to this plugin. |
 | [`lib/`](lib/) | Build output of `npm run build`; committed so Git/npm installations work without a build step. Package exports point here. |
 | [`cordis.patch.yml`](cordis.patch.yml) | Root/core registration: provider config `defaultPack: en-ru-uk`, `autoDownload: true`, the shipped `speech-to-text` and `api-speech-to-text` hosts, and the shared client row. |
 | [`packs.json`](packs.json) | Pinned catalog of 37 current upstream language packs: IDs, files, language codes, sizes, SHA-256 digests, Hugging Face revision and origins. |
@@ -221,7 +221,7 @@ git add index.json && git commit -m "chore: publish pack index"
 - Switching away from the DSH window or hiding the tab cancels an active recording without a message. Finish dictation before switching apps.
 - Live partial streaming, end-of-turn auto-stop and word timestamps from upstream TinyASR are not surfaced in this DSH UI yet. Recording stops manually or at the selected duration.
 - Timer, warning, notice, settings and plugin-card strings are localized for all eight DSH UI languages: English, Russian, Simplified Chinese, Japanese, Spanish, French, German and Portuguese. Host error diagnostics from the TinyASR provider are written in Russian and appear under the localized failure prefix.
-- The plugin uses experimental DSH 0.4.1-alpha.1 packages and a compiled client fork. A DSH upgrade requires updating the fork and re-running the checks; `engines.dsh` deliberately prevents an unverified 0.5+ install.
+- The plugin uses experimental DSH 0.4.1-alpha.2 packages and a compiled client fork. A DSH upgrade requires updating the fork and re-running the checks; `engines.dsh` deliberately prevents an unverified 0.5+ install.
 - Do not enable the stock **Voice Input** bundle (`@deepseek-ai/dsh-experimental-voice-input-bundle`) together with this plugin: both register `speech-to-text` and `api-speech-to-text` rows. If Voice Input is enabled, disable it first.
 - No official DeepSeek or Telegram support is implied. TinyASR and its models are Apache-2.0; the plugin is GPL-3.0-or-later.
 
@@ -229,6 +229,6 @@ git add index.json && git commit -m "chore: publish pack index"
 
 The plugin is distributed under **GPL-3.0-or-later**. TinyASR and its models/runtime are distributed under **Apache-2.0**. See [LICENSE](LICENSE) and [LICENSE.tinyasr](LICENSE.tinyasr). Silero VAD is MIT ([LICENSE.silero-vad](LICENSE.silero-vad)). The browser half is a modified fork of DSH's MIT-licensed voice-input client ([LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)); the modifications are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Model source: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), revision `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`. Runtime source: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), commit `caecfc07cc1ebc5cc13337642ae7641c56455a6d`. Pack digests are in [`packs.json`](packs.json); shared asset digests are in [`models/README.md`](models/README.md) and [`runtime/README.md`](runtime/README.md).
+Model source: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), revision `688bb321efd4609a4ff1378647faba0a6ce4e48e`. Runtime source: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), commit `82df8aaa266baacd80f54f80459028dd24e55b31`. Pack digests are in [`packs.json`](packs.json); shared asset digests are in [`models/README.md`](models/README.md) and [`runtime/README.md`](runtime/README.md).
 
 See [CHANGELOG.md](CHANGELOG.md) for release history, [CONTRIBUTING.md](CONTRIBUTING.md) for development workflow, and [SECURITY.md](SECURITY.md) for private vulnerability reporting.

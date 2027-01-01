@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-am",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "TinyASR voice input for DeepSeek Harness — Amharic language pack (am.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

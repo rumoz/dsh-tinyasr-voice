@@ -2,7 +2,7 @@
   "schema": 1,
   "source": {
     "repository": "https://huggingface.co/TelegramMessenger/TinyASR",
-    "revision": "e536ec4abc61625b162a37275b9bdb6b23c1cc5d",
+    "revision": "688bb321efd4609a4ff1378647faba0a6ce4e48e",
     "path": "models"
   },
   "origins": [

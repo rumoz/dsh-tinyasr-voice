@@ -5,7 +5,7 @@
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or-later-blue.svg)](LICENSE)
-[![DSH 0.4.1-alpha.1](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#kompatibilität)
+[![DSH 0.4.1-alpha.2](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#kompatibilität)
 
 [English](README.md) | [Русский](README.ru.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | Deutsch | [Português](README.pt.md)
 
@@ -51,10 +51,10 @@ Der Vergleich basiert auf dem [README des Upstream-TinyASR](https://github.com/d
 |---|---|
 | **Spracherkennung** | **Alle 37 aktuellen TinyASR-Pakete — 75 Sprachen und Schriftvarianten**; ausgewählte Sprache und automatische Erkennung innerhalb des aktiven Pakets |
 | **Oberfläche und Dokumentation** | **8 DSH-Sprachen:** Englisch, Russisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Französisch, Deutsch, Portugiesisch |
-| **DeepSeek Harness** | **0.4.1-alpha.1** — mit genau dieser Version erstellt und getestet |
+| **DeepSeek Harness** | **0.4.1-alpha.2** — mit genau dieser Version erstellt und getestet |
 | Angegebener Bereich | `engines.dsh: ^0.4.0-rc.1` (DSH prüft ihn bei der Installation) |
 | Ältere DSH-Versionen | Nicht unterstützt: Ihnen fehlen der experimentelle Sprachdienst und die Sprach-UI, die dieses Bundle verwendet |
-| Zukünftige DSH 0.5+ | Nicht angegeben; das Bundle bindet experimentelle Client-Pakete von 0.4.1-alpha.1 ein und benötigt möglicherweise ein Update |
+| Zukünftige DSH 0.5+ | Nicht angegeben; das Bundle bindet experimentelle Client-Pakete von 0.4.1-alpha.2 ein und benötigt möglicherweise ein Update |
 | Node.js | `>=22`; getestet mit Node `24.22.1` |
 | Host-Plattformen | macOS (getestet auf Apple Silicon); Node.js-Worker und WebAssembly sind plattformunabhängig |
 
@@ -123,7 +123,7 @@ Die Standardsprache ist `auto`. Um eine Sprache ohne die UI festzulegen, setzen 
 
 ### Sprachpaket-Cache
 
-Die Paketmetadaten sind in [`packs.json`](packs.json) angeheftet: 37 aktuelle Pakete von `TelegramMessenger/TinyASR`, Revision `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`, mit exakten Bytegrößen und SHA-256-Digests. Ein Paket wird erst geschrieben, wenn der vollständige Download sowohl in der Größe als auch bei SHA-256 übereinstimmt.
+Die Paketmetadaten sind in [`packs.json`](packs.json) angeheftet: 37 aktuelle Pakete von `TelegramMessenger/TinyASR`, Revision `688bb321efd4609a4ff1378647faba0a6ce4e48e`, mit exakten Bytegrößen und SHA-256-Digests. Ein Paket wird erst geschrieben, wenn der vollständige Download sowohl in der Größe als auch bei SHA-256 übereinstimmt.
 
 Zwischengespeicherte Pakete liegen unter `$DSH_HOME/cache/tinyasr-voice/packs` (normalerweise `~/.dsh/cache/tinyasr-voice/packs`) und werden von allen installierten TinyASR-Editionen gemeinsam genutzt. Um ein Paket hinzuzufügen, wählen Sie eine seiner Sprachen in der Plugin-Karte; nach dem Herunterladen sind alle Sprachen dieses Pakets ohne einen weiteren Download verfügbar. Die Anbieterkonfiguration `modelOrigins` kann die Download-Quellen einschränken oder erweitern; standardmäßig werden sowohl `https://huggingface.co` als auch `https://hf-mirror.com` akzeptiert.
 
@@ -161,7 +161,7 @@ Die Struktur folgt den DSH-Paketkonventionen: erstellte Runtime-Dateien in `src/
 | [`src/index.js`](src/index.js) | Host-Anbieter `tinyasr-local` für `ctx.speechToText`: paketbewusster Worker-Lebenszyklus, Warteschlange, Abbruch, Vorbereitungs-/Downloadstatus, Freigabe bei Leerlauf und konfigurierte Dauer. |
 | [`src/packs.js`](src/packs.js) | Validierung des angehefteten Paketkatalogs, Prüfungen des persistenten Caches, HTTP-Download mit Fortschritt, Quellen-Fallback, Größen- und SHA-256-Verifizierung. |
 | [`src/worker.js`](src/worker.js) | Node.js-`worker_threads`-Brücke zur TinyASR-C/WebAssembly-API für das ausgewählte Paket: Modellladen, `tinylid` innerhalb des Pakets, `tinyasr_file_*`, WAV-Validierung, Stille-Auffüllung. |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modifizierter MIT-Fork des DSH-Clients `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1: Timer, 30-Sekunden-Warnung, Auto-Stopp-Hinweis, Auswahl der Aufnahmedauer, menschenlesbare Namen für alle 75 Sprachen, Zeichenketten in acht Sprachen, auf dieses Plugin abgestimmte Einstellungen. |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | Modifizierter MIT-Fork des DSH-Clients `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2: Timer, 30-Sekunden-Warnung, Auto-Stopp-Hinweis, Auswahl der Aufnahmedauer, menschenlesbare Namen für alle 75 Sprachen, Zeichenketten in acht Sprachen, auf dieses Plugin abgestimmte Einstellungen. |
 | [`lib/`](lib/) | Build-Ausgabe von `npm run build`; eingecheckt, damit Git-/npm-Installationen ohne Build-Schritt funktionieren. Die Paketexporte zeigen hierher. |
 | [`cordis.patch.yml`](cordis.patch.yml) | Root-/Core-Registrierung: Anbieterkonfiguration `defaultPack: en-ru-uk`, `autoDownload: true`, die mitgelieferten Hosts `speech-to-text` und `api-speech-to-text` und die gemeinsame Client-Zeile. |
 | [`packs.json`](packs.json) | Angehefteter Katalog der 37 aktuellen Upstream-Sprachpakete: IDs, Dateien, Sprachcodes, Größen, SHA-256-Digests, Hugging-Face-Revision und Quellen. |
@@ -221,7 +221,7 @@ git add index.json && git commit -m "chore: publish pack index"
 - Wenn Sie aus dem DSH-Fenster wechseln oder den Tab ausblenden, wird eine aktive Aufnahme ohne Meldung abgebrochen. Schließen Sie das Diktat ab, bevor Sie die Anwendung wechseln.
 - Live-Streaming mit Teiltext, Auto-Stopp am Ende der Sprechrunde und Wort-Zeitstempel aus dem Upstream-TinyASR werden in dieser DSH-UI noch nicht angezeigt. Die Aufnahme wird manuell oder nach der ausgewählten Dauer beendet.
 - Timer-, Warnungs-, Hinweis-, Einstellungs- und Plugin-Karten-Zeichenketten sind für alle acht DSH-UI-Sprachen lokalisiert: Englisch, Russisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Französisch, Deutsch und Portugiesisch. Die Host-Fehlerdiagnosen des TinyASR-Anbieters sind auf Russisch verfasst und erscheinen unter dem lokalisierten Fehlerpräfix.
-- Das Plugin verwendet experimentelle DSH-0.4.1-alpha.1-Pakete und einen kompilierten Client-Fork. Ein DSH-Upgrade erfordert die Aktualisierung des Forks und das erneute Ausführen der Prüfungen; `engines.dsh` verhindert absichtlich eine ungeprüfte Installation auf 0.5+.
+- Das Plugin verwendet experimentelle DSH-0.4.1-alpha.2-Pakete und einen kompilierten Client-Fork. Ein DSH-Upgrade erfordert die Aktualisierung des Forks und das erneute Ausführen der Prüfungen; `engines.dsh` verhindert absichtlich eine ungeprüfte Installation auf 0.5+.
 - Aktivieren Sie das mitgelieferte Bundle **Voice Input** (`@deepseek-ai/dsh-experimental-voice-input-bundle`) nicht zusammen mit diesem Plugin: Beide registrieren die Zeilen `speech-to-text` und `api-speech-to-text`. Wenn Voice Input aktiviert ist, deaktivieren Sie es zuerst.
 - Es wird keine offizielle Unterstützung durch DeepSeek oder Telegram impliziert. TinyASR und seine Modelle stehen unter Apache-2.0; das Plugin steht unter GPL-3.0-or-later.
 
@@ -229,6 +229,6 @@ git add index.json && git commit -m "chore: publish pack index"
 
 Das Plugin wird unter **GPL-3.0-or-later** vertrieben. TinyASR sowie seine Modelle und Laufzeit stehen unter **Apache-2.0**. Siehe [LICENSE](LICENSE) und [LICENSE.tinyasr](LICENSE.tinyasr). Silero VAD ist MIT ([LICENSE.silero-vad](LICENSE.silero-vad)). Die Browserhälfte ist ein modifizierter Fork des MIT-lizenzierten Voice-Input-Clients von DSH ([LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)); die Änderungen sind in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) aufgeführt.
 
-Modellquelle: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), Revision `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`. Laufzeitquelle: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), Commit `caecfc07cc1ebc5cc13337642ae7641c56455a6d`. Paket-Digests stehen in [`packs.json`](packs.json); Digests gemeinsamer Assets stehen in [`models/README.md`](models/README.md) und [`runtime/README.md`](runtime/README.md).
+Modellquelle: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), Revision `688bb321efd4609a4ff1378647faba0a6ce4e48e`. Laufzeitquelle: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), Commit `82df8aaa266baacd80f54f80459028dd24e55b31`. Paket-Digests stehen in [`packs.json`](packs.json); Digests gemeinsamer Assets stehen in [`models/README.md`](models/README.md) und [`runtime/README.md`](runtime/README.md).
 
 Die Versionsgeschichte finden Sie in [CHANGELOG.md](CHANGELOG.md), den Entwicklungsablauf in [CONTRIBUTING.md](CONTRIBUTING.md) und die private Meldung von Sicherheitslücken in [SECURITY.md](SECURITY.md).

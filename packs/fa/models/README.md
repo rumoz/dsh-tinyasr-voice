@@ -17,7 +17,7 @@
 ## Языковые пакеты
 
 - Каталог: [`../packs.json`](../packs.json), формат `schema: 1`.
-- Источник: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), ревизия **`e536ec4abc61625b162a37275b9bdb6b23c1cc5d`**, каталог `models/`.
+- Источник: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), ревизия **`688bb321efd4609a4ff1378647faba0a6ce4e48e`**, каталог `models/`.
 - В каталоге **37 актуальных языковых пакетов**, которые предлагает текущий веб-клиент TinyASR: 75 языков и вариантов письменности, 94 уникальных языковых тега (пакет `gu-bn-pa-si-or-as` и отдельный `bn` перекрываются по бенгальскому). В upstream-репозитории есть 38-й файл `.tzf.gz` — устаревший `en-fa`, которого нет в текущем списке веб-клиента; плагин его не предлагает.
 - У каждого пакета закреплены имя файла, размер, SHA-256 и список языков. Пакет записывается в кэш только после того, как загрузка совпала по размеру и SHA-256; рядом создаётся `.sha256`-маркер.
 - Кэш по умолчанию: `$DSH_HOME/cache/tinyasr-voice/packs` (обычно `~/.dsh/cache/tinyasr-voice/packs`).

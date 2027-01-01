@@ -4,6 +4,14 @@ All notable changes to `dsh-tinyasr-voice` are documented here. This project fol
 
 > **Current releases are universal.** Since 1.4.0, all 37 current TinyASR language packs (75 languages and script variants) are supported, and every language inside a selected pack is available — a preselected pack only decides what is downloaded first. Earlier 1.3.x notes below describe historical limitations that have been removed.
 
+## [1.4.3] — 2027-01-01
+
+### Changed
+
+- Updated the TinyASR source pins to Hugging Face revision `688bb321efd4609a4ff1378647faba0a6ce4e48e` and runtime commit `82df8aaa266baacd80f54f80459028dd24e55b31`. All 41 files under Hugging Face `models/` and both WebAssembly builds are byte-identical to 1.4.2, so asset sizes, SHA-256 digests and cached language packs remain valid; upstream changes since the previous pin touched only training code and native Rust sources.
+- Rebased the browser client fork onto `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2, whose `mountVoiceInput` now uses `fiber.settle()` and `FIBER_FAILED` instead of awaiting the fiber. The fork keeps the `fiber.settle()` path for DSH 0.4.1-alpha.2+ and falls back to the previous `try { await fiber }` cleanup when the host Cordis has no `settle()` (DSH 0.4.0-rc.x), so the declared `engines.dsh: ^0.4.0-rc.1` range stays valid.
+- Updated all 8 READMEs, badges, compatibility notes, `check:i18n`, `check:client` and third-party notices to DSH 0.4.1-alpha.2 and the new TinyASR pins. The bundle was loaded in an isolated DSH 0.4.1-alpha.2 web profile and transcribed a real Russian fixture through the DSH speech service.
+
 ## [1.4.2] — 2027-01-01
 
 ### Changed

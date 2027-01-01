@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-ka-hy",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "TinyASR voice input for DeepSeek Harness — Georgian, Armenian language pack (ka-hy.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

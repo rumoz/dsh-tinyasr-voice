@@ -5,7 +5,7 @@
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or-later-blue.svg)](LICENSE)
-[![DSH 0.4.1-alpha.1](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#互換性)
+[![DSH 0.4.1-alpha.2](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#互換性)
 
 [English](README.md) | [Русский](README.ru.md) | [中文](README.zh.md) | 日本語 | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
@@ -51,10 +51,10 @@
 |---|---|
 | **音声認識** | **現行の TinyASR パック 37 個すべて（75 言語と文字体系のバリアント）**；アクティブなパック内での選択言語と自動検出 |
 | **インターフェースとドキュメント** | **8 つの DSH 言語：**英語、ロシア語、簡体字中国語、日本語、スペイン語、フランス語、ドイツ語、ポルトガル語 |
-| **DeepSeek Harness** | **0.4.1-alpha.1** — この正確なバージョンに対してビルドおよびテスト済み |
+| **DeepSeek Harness** | **0.4.1-alpha.2** — この正確なバージョンに対してビルドおよびテスト済み |
 | 宣言された範囲 | `engines.dsh: ^0.4.0-rc.1`（DSH がインストール時にチェックします） |
 | 旧バージョンの DSH リリース | 非対応：このバンドルが使用する実験的な音声サービスと音声 UI がありません |
-| 将来の DSH 0.5+ | 宣言されていません。このバンドルは実験的な 0.4.1-alpha.1 クライアントパッケージに接続しているため、更新が必要になる場合があります |
+| 将来の DSH 0.5+ | 宣言されていません。このバンドルは実験的な 0.4.1-alpha.2 クライアントパッケージに接続しているため、更新が必要になる場合があります |
 | Node.js | `>=22`；Node `24.22.1` でテスト済み |
 | ホストプラットフォーム | macOS（Apple Silicon でテスト済み）；Node.js ワーカーと WebAssembly はプラットフォーム非依存です |
 
@@ -123,7 +123,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 
 ### 言語パックのキャッシュ
 
-パックのメタデータは [`packs.json`](packs.json) に固定されています：`TelegramMessenger/TinyASR` の現行パック 37 個、リビジョン `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`、正確なバイトサイズと SHA-256 ダイジェスト付きです。パックは、ダウンロード全体がサイズと SHA-256 の両方に一致した後にのみ書き込まれます。
+パックのメタデータは [`packs.json`](packs.json) に固定されています：`TelegramMessenger/TinyASR` の現行パック 37 個、リビジョン `688bb321efd4609a4ff1378647faba0a6ce4e48e`、正確なバイトサイズと SHA-256 ダイジェスト付きです。パックは、ダウンロード全体がサイズと SHA-256 の両方に一致した後にのみ書き込まれます。
 
 キャッシュされたパックは `$DSH_HOME/cache/tinyasr-voice/packs`（通常は `~/.dsh/cache/tinyasr-voice/packs`）に置かれ、インストールされているすべての TinyASR エディションで共有されます。パックを追加するには、プラグインカードでその言語のいずれかを選択します。ダウンロード後は、そのパック内のすべての言語が追加のダウンロードなしで利用可能になります。`modelOrigins` プロバイダー設定でダウンロード元を制限または拡張できます。デフォルトでは `https://huggingface.co` と `https://hf-mirror.com` の両方が受け入れられます。
 
@@ -161,7 +161,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 | [`src/index.js`](src/index.js) | `ctx.speechToText` 用のホストプロバイダー `tinyasr-local`：パックを認識するワーカーのライフサイクル、キュー、キャンセル、準備/ダウンロード状態、アイドル時の解放、設定された時間。 |
 | [`src/packs.js`](src/packs.js) | 固定パックカタログの検証、永続キャッシュの確認、進捗付き HTTP ダウンロード、ダウンロード元のフォールバック、サイズと SHA-256 の検証。 |
 | [`src/worker.js`](src/worker.js) | 選択したパック用の TinyASR C/WebAssembly API への Node.js `worker_threads` ブリッジ：モデルの読み込み、パック内の `tinylid`、`tinyasr_file_*`、WAV 検証、無音パディング。 |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | DSH の `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1 クライアントの改変 MIT フォーク：タイマー、30 秒の警告、自動停止の通知、録音時間セレクター、75 言語すべての人間が読める名前、8 言語の文字列、このプラグインにキー付けされた設定。 |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | DSH の `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2 クライアントの改変 MIT フォーク：タイマー、30 秒の警告、自動停止の通知、録音時間セレクター、75 言語すべての人間が読める名前、8 言語の文字列、このプラグインにキー付けされた設定。 |
 | [`lib/`](lib/) | `npm run build` のビルド出力。ビルド手順なしで Git/npm からのインストールが動作するようコミットされています。パッケージのエクスポートはここを指します。 |
 | [`cordis.patch.yml`](cordis.patch.yml) | ルート/コアの登録：プロバイダー設定 `defaultPack: en-ru-uk`、`autoDownload: true`、同梱の `speech-to-text` と `api-speech-to-text` のホスト、および共有クライアント行。 |
 | [`packs.json`](packs.json) | 現行の上流言語パック 37 個の固定カタログ：ID、ファイル、言語コード、サイズ、SHA-256 ダイジェスト、Hugging Face リビジョン、ダウンロード元。 |
@@ -221,7 +221,7 @@ git add index.json && git commit -m "chore: publish pack index"
 - DSH のウィンドウから別のアプリに切り替えたり、タブを隠したりすると、アクティブな録音はメッセージなしでキャンセルされます。アプリを切り替える前に音声入力を終えてください。
 - 上流 TinyASR のライブ部分ストリーミング、発話ターン終了による自動停止、単語タイムスタンプは、この DSH UI ではまだ表示されていません。録音は手動で、または選択した時間に達すると停止します。
 - タイマー、警告、通知、設定、プラグインカードの文字列は、DSH の 8 つの UI 言語すべて（英語、ロシア語、簡体字中国語、日本語、スペイン語、フランス語、ドイツ語、ポルトガル語）向けにローカライズされています。TinyASR プロバイダーからのホストエラー診断はロシア語で書かれており、ローカライズされた失敗プレフィックスの下に表示されます。
-- このプラグインは実験的な DSH 0.4.1-alpha.1 パッケージとコンパイル済みのクライアントフォークを使用しています。DSH をアップグレードするには、フォークを更新してチェックを再実行する必要があります。`engines.dsh` は、検証されていない 0.5+ へのインストールを意図的に防ぎます。
+- このプラグインは実験的な DSH 0.4.1-alpha.2 パッケージとコンパイル済みのクライアントフォークを使用しています。DSH をアップグレードするには、フォークを更新してチェックを再実行する必要があります。`engines.dsh` は、検証されていない 0.5+ へのインストールを意図的に防ぎます。
 - 標準の **Voice Input** バンドル（`@deepseek-ai/dsh-experimental-voice-input-bundle`）とこのプラグインを同時に有効にしないでください。どちらも `speech-to-text` と `api-speech-to-text` の行を登録します。Voice Input が有効な場合は、先に無効にしてください。
 - DeepSeek や Telegram による公式サポートは一切示唆されません。TinyASR とそのモデルは Apache-2.0 であり、プラグインは GPL-3.0-or-later です。
 
@@ -229,6 +229,6 @@ git add index.json && git commit -m "chore: publish pack index"
 
 プラグインは **GPL-3.0-or-later** の下で配布されています。TinyASR とそのモデル/ランタイムは **Apache-2.0** の下で配布されています。[LICENSE](LICENSE) と [LICENSE.tinyasr](LICENSE.tinyasr) を参照してください。Silero VAD は MIT です（[LICENSE.silero-vad](LICENSE.silero-vad)）。ブラウザー側は、MIT ライセンスの DSH 音声入力クライアントの改変フォークです（[LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)）。改変内容は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) に記載されています。
 
-モデルの出典：[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)、リビジョン `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`。ランタイムの出典：[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)、コミット `caecfc07cc1ebc5cc13337642ae7641c56455a6d`。パックのダイジェストは [`packs.json`](packs.json)、共有アセットのダイジェストは [`models/README.md`](models/README.md) と [`runtime/README.md`](runtime/README.md) にあります。
+モデルの出典：[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)、リビジョン `688bb321efd4609a4ff1378647faba0a6ce4e48e`。ランタイムの出典：[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)、コミット `82df8aaa266baacd80f54f80459028dd24e55b31`。パックのダイジェストは [`packs.json`](packs.json)、共有アセットのダイジェストは [`models/README.md`](models/README.md) と [`runtime/README.md`](runtime/README.md) にあります。
 
 リリース履歴については [CHANGELOG.md](CHANGELOG.md)、開発ワークフローについては [CONTRIBUTING.md](CONTRIBUTING.md)、非公開での脆弱性報告については [SECURITY.md](SECURITY.md) を参照してください。

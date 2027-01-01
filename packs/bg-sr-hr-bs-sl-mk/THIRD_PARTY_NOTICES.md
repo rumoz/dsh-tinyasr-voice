@@ -4,8 +4,8 @@
 
 - Project: https://github.com/dkaraush/tinyasr
 - Model: https://huggingface.co/TelegramMessenger/TinyASR
-- Source revision used for the WASM runtime: `caecfc07cc1ebc5cc13337642ae7641c56455a6d`
-- Model revision used for the language pack and auxiliary models: `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`
+- Source revision used for the WASM runtime: `82df8aaa266baacd80f54f80459028dd24e55b31`
+- Model revision used for the language pack and auxiliary models: `688bb321efd4609a4ff1378647faba0a6ce4e48e`
 - Upstream license: Apache License 2.0 (Apache-2.0) for the runtime, models and language packs. See `LICENSE.tinyasr`.
 - The plugin's own integration code in `src/index.js` and `src/worker.js` is licensed under GPL-3.0-or-later; see `LICENSE`.
 
@@ -34,10 +34,10 @@ The bundle wires the speech service and Remote already shipped with DeepSeek Har
 
 Those packages remain the property of their respective authors and are not copied into this bundle.
 
-`lib/voice-ui.client.js` is a modified copy of the compiled browser module from `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1:
+`lib/voice-ui.client.js` is a modified copy of the compiled browser module from `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2:
 
 - Copyright (c) 2026 DeepSeek.
 - License: MIT; the full upstream license is in `LICENSE.dsh-client-ui-voice-input`.
-- Modifications for TinyASR: own module id and settings key (`dsh-tinyasr-voice`), visible elapsed/limit timer, 30-second auto-stop warning, explicit auto-stop notice that preserves the inserted transcript, recording-duration selector, readable language names, eight-language interface strings, and a settings action that opens this plugin's card. The upstream microphone capture, waveform, resampling and draft insertion logic are unchanged.
+- Modifications for TinyASR: own module id and settings key (`dsh-tinyasr-voice`), visible elapsed/limit timer, 30-second auto-stop warning, explicit auto-stop notice that preserves the inserted transcript, recording-duration selector, readable language names, eight-language interface strings, and a settings action that opens this plugin's card. `mountVoiceInput` uses `fiber.settle()` when the host Cordis provides it (DSH 0.4.1-alpha.2+) and falls back to awaiting the fiber on 0.4.0-rc.x Cordis runtimes, keeping the declared `engines.dsh` range working. The upstream microphone capture, waveform, resampling and draft insertion logic are unchanged.
 
 The small microphone icon (`icon.svg`) and the remaining plugin code were created for this integration.

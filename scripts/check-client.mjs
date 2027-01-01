@@ -12,7 +12,11 @@ if (source !== built) throw new Error('lib/voice-ui.client.js is stale; run npm 
 
 const required = [
   'Modified fork of @deepseek-ai/dsh-experimental-client-ui-voice-input',
-  '@deepseek-ai/dsh-experimental-client-ui-voice-input 0.4.1-alpha.1',
+  '@deepseek-ai/dsh-experimental-client-ui-voice-input 0.4.1-alpha.2',
+  'const FIBER_FAILED=3;',
+  'typeof ui.settle===`function`',
+  'settled.state===FIBER_FAILED',
+  'try{await ui}catch(error){await ui.dispose();await disposeRemote();throw error}',
   `id:\`${pkg.name}\``,
   `key:\`${pkg.name}\``,
   `openBundle(\`${pkg.name}\`)`,

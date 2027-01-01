@@ -1,6 +1,6 @@
 # Среда выполнения TinyASR
 
-Официальные неизменённые WebAssembly-сборки из [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), коммит **`caecfc07cc1ebc5cc13337642ae7641c56455a6d`**, каталог `web/`. Сборка содержит C API распознавания (`tinyasr_*`) и определения языка (`tinylid_*`); TinyASR сообщает версию API **10**.
+Официальные неизменённые WebAssembly-сборки из [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), коммит **`82df8aaa266baacd80f54f80459028dd24e55b31`**, каталог `web/`. Сборка содержит C API распознавания (`tinyasr_*`) и определения языка (`tinylid_*`); TinyASR сообщает версию API **10**.
 
 | Файл | Назначение | Размер, байт | SHA-256 |
 |---|---|---:|---|

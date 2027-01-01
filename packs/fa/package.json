@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-fa",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "TinyASR voice input for DeepSeek Harness — Persian language pack (fa.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

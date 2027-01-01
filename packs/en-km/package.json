@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-en-km",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "TinyASR voice input for DeepSeek Harness — Khmer language pack (en-km.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

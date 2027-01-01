@@ -5,7 +5,7 @@
 [![CI](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml/badge.svg)](https://github.com/rumoz/dsh-tinyasr-voice/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/rumoz/dsh-tinyasr-voice)](https://github.com/rumoz/dsh-tinyasr-voice/releases)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or-later-blue.svg)](LICENSE)
-[![DSH 0.4.1-alpha.1](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#兼容性)
+[![DSH 0.4.1-alpha.2](https://img.shields.io/badge/DSH-0.4.1--alpha.1-6f7cf6.svg)](#兼容性)
 
 [English](README.md) | [Русский](README.ru.md) | 中文 | [日本語](README.ja.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português](README.pt.md)
 
@@ -51,10 +51,10 @@
 |---|---|
 | **语音识别** | **全部 37 个当前 TinyASR 语言包——75 种语言和文字变体**；在当前语言包内支持所选语言和自动检测 |
 | **界面和文档** | **8 种 DSH 语言：**英语、俄语、简体中文、日语、西班牙语、法语、德语、葡萄牙语 |
-| **DeepSeek Harness** | **0.4.1-alpha.1** — 针对此精确版本构建并测试 |
+| **DeepSeek Harness** | **0.4.1-alpha.2** — 针对此精确版本构建并测试 |
 | 声明的范围 | `engines.dsh: ^0.4.0-rc.1`（DSH 在安装时检查） |
 | 较旧的 DSH 版本 | 不支持：它们缺少此捆绑包所使用的实验性语音服务和语音 UI |
-| 未来的 DSH 0.5+ | 未声明；该捆绑包连接的是实验性的 0.4.1-alpha.1 客户端包，可能需要更新 |
+| 未来的 DSH 0.5+ | 未声明；该捆绑包连接的是实验性的 0.4.1-alpha.2 客户端包，可能需要更新 |
 | Node.js | `>=22`；已在 Node `24.22.1` 上测试 |
 | 宿主平台 | macOS（已在 Apple Silicon 上测试）；Node.js worker 和 WebAssembly 与平台无关 |
 
@@ -123,7 +123,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 
 ### 语言包缓存
 
-语言包元数据固定在 [`packs.json`](packs.json) 中：来自 `TelegramMessenger/TinyASR` 的 37 个当前语言包，修订版 `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`，包含确切的字节大小和 SHA-256 摘要。只有完整下载同时匹配大小和 SHA-256 后，语言包才会被写入。
+语言包元数据固定在 [`packs.json`](packs.json) 中：来自 `TelegramMessenger/TinyASR` 的 37 个当前语言包，修订版 `688bb321efd4609a4ff1378647faba0a6ce4e48e`，包含确切的字节大小和 SHA-256 摘要。只有完整下载同时匹配大小和 SHA-256 后，语言包才会被写入。
 
 缓存的语言包位于 `$DSH_HOME/cache/tinyasr-voice/packs`（通常为 `~/.dsh/cache/tinyasr-voice/packs`），并由每个已安装的 TinyASR 版本共享。要添加语言包，请在插件卡片中选择其任意一种语言；下载后，该语言包中的所有语言都可用，无需再次下载。`modelOrigins` 提供程序配置可以限制或扩展下载来源；默认接受 `https://huggingface.co` 和 `https://hf-mirror.com`。
 
@@ -161,7 +161,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 | [`src/index.js`](src/index.js) | 用于 `ctx.speechToText` 的宿主提供程序 `tinyasr-local`：感知语言包的 worker 生命周期、队列、取消、准备/下载状态、空闲释放和配置的时长。 |
 | [`src/packs.js`](src/packs.js) | 固定的语言包目录校验、持久缓存检查、带进度的 HTTP 下载、来源回退、大小和 SHA-256 校验。 |
 | [`src/worker.js`](src/worker.js) | 用于所选语言包的 TinyASR C/WebAssembly API 的 Node.js `worker_threads` 桥接：模型加载、语言包内的 `tinylid`、`tinyasr_file_*`、WAV 校验、静音填充。 |
-| [`src/voice-ui.client.js`](src/voice-ui.client.js) | 基于 DSH 的 `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1 客户端的修改版 MIT fork：计时器、30 秒警告、自动停止提示、时长选择器、全部 75 种语言的人类可读名称、八种语言的字符串、按此插件键控的设置。 |
+| [`src/voice-ui.client.js`](src/voice-ui.client.js) | 基于 DSH 的 `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2 客户端的修改版 MIT fork：计时器、30 秒警告、自动停止提示、时长选择器、全部 75 种语言的人类可读名称、八种语言的字符串、按此插件键控的设置。 |
 | [`lib/`](lib/) | `npm run build` 的构建输出；已提交，因此 Git/npm 安装无需构建步骤即可工作。包导出指向此处。 |
 | [`cordis.patch.yml`](cordis.patch.yml) | 根/核心注册：提供程序配置 `defaultPack: en-ru-uk`、`autoDownload: true`、随附的 `speech-to-text` 和 `api-speech-to-text` 主机以及共享客户端行。 |
 | [`packs.json`](packs.json) | 37 个当前上游语言包的固定目录：ID、文件、语言代码、大小、SHA-256 摘要、Hugging Face 修订版和来源。 |
@@ -221,7 +221,7 @@ git add index.json && git commit -m "chore: publish pack index"
 - 切换到其他 DSH 窗口或隐藏标签页会取消正在进行的录音且不会给出消息。请在切换应用前完成口述。
 - 上游 TinyASR 的实时部分流式传输、话语结束自动停止和词级时间戳尚未在此 DSH UI 中呈现。录音会手动停止，或在所选时长结束时停止。
 - 计时器、警告、提示、设置和插件卡片字符串已针对 DSH 的全部八种 UI 语言进行了本地化：英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语。来自 TinyASR 提供程序的宿主错误诊断以俄语书写，并显示在本地化的失败前缀下。
-- 该插件使用实验性的 DSH 0.4.1-alpha.1 包和编译后的客户端 fork。DSH 升级需要更新该 fork 并重新运行检查；`engines.dsh` 有意阻止未经核实的 0.5+ 安装。
+- 该插件使用实验性的 DSH 0.4.1-alpha.2 包和编译后的客户端 fork。DSH 升级需要更新该 fork 并重新运行检查；`engines.dsh` 有意阻止未经核实的 0.5+ 安装。
 - 请勿同时启用原版 **Voice Input** 捆绑包（`@deepseek-ai/dsh-experimental-voice-input-bundle`）和此插件：两者都会注册 `speech-to-text` 和 `api-speech-to-text` 行。如果 Voice Input 已启用，请先将其禁用。
 - 不暗示获得 DeepSeek 或 Telegram 的官方支持。TinyASR 及其模型采用 Apache-2.0；该插件采用 GPL-3.0-or-later。
 
@@ -229,6 +229,6 @@ git add index.json && git commit -m "chore: publish pack index"
 
 该插件在 **GPL-3.0-or-later** 下分发。TinyASR 及其模型/运行时在 **Apache-2.0** 下分发。参见 [LICENSE](LICENSE) 和 [LICENSE.tinyasr](LICENSE.tinyasr)。Silero VAD 为 MIT（[LICENSE.silero-vad](LICENSE.silero-vad)）。浏览器部分是基于 DSH 采用 MIT 许可的语音输入客户端的修改版 fork（[LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)）；修改内容列于 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
-模型来源：[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)，修订版 `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`。运行时来源：[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)，提交 `caecfc07cc1ebc5cc13337642ae7641c56455a6d`。语言包摘要位于 [`packs.json`](packs.json)；共享资产摘要位于 [`models/README.md`](models/README.md) 和 [`runtime/README.md`](runtime/README.md)。
+模型来源：[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)，修订版 `688bb321efd4609a4ff1378647faba0a6ce4e48e`。运行时来源：[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)，提交 `82df8aaa266baacd80f54f80459028dd24e55b31`。语言包摘要位于 [`packs.json`](packs.json)；共享资产摘要位于 [`models/README.md`](models/README.md) 和 [`runtime/README.md`](runtime/README.md)。
 
 有关发布历史，请参见 [CHANGELOG.md](CHANGELOG.md)；有关开发工作流，请参见 [CONTRIBUTING.md](CONTRIBUTING.md)；有关私下报告漏洞，请参见 [SECURITY.md](SECURITY.md)。
