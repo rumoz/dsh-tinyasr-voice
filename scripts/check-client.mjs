@@ -12,6 +12,7 @@ if (source !== built) throw new Error('lib/voice-ui.client.js is stale; run npm 
 
 const required = [
   'Modified fork of @deepseek-ai/dsh-experimental-client-ui-voice-input',
+  '@deepseek-ai/dsh-experimental-client-ui-voice-input 0.4.1-alpha.1',
   `id:\`${pkg.name}\``,
   `key:\`${pkg.name}\``,
   `openBundle(\`${pkg.name}\`)`,
@@ -48,6 +49,9 @@ const required = [
   'recordingAutoStopped:`Limite d’enregistrement atteinte.',
   'recordingAutoStopped:`Aufnahmelimit erreicht.',
   'recordingAutoStopped:`Limite de gravação atingido.',
+  'border-radius:var(--dsw-radius-md)',
+  'border-radius:var(--dsw-radius-xl)',
+  'border-radius:var(--dsw-radius-sm)',
 ];
 for (const marker of required) {
   if (!built.includes(marker)) throw new Error(`Client fork is missing marker: ${marker}`);

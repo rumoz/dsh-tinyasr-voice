@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-ja",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "TinyASR voice input for DeepSeek Harness — Japanese (Standard, Hiragana, Katakana) language pack (ja.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

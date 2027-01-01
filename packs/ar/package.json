@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-ar",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "TinyASR voice input for DeepSeek Harness — Arabic (standard + 11 dialects) language pack (ar.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

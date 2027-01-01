@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-nl-sv-no-da-is-af",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "description": "TinyASR voice input for DeepSeek Harness — Dutch, Swedish, Norwegian, Danish, Icelandic, Afrikaans language pack (nl-sv-no-da-is-af.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

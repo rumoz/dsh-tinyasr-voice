@@ -17,7 +17,7 @@
 ## Языковые пакеты
 
 - Каталог: [`../packs.json`](../packs.json), формат `schema: 1`.
-- Источник: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), ревизия **`7a22af6ecb5b28aab96afb92be6b528b079a4d7d`**, каталог `models/`.
+- Источник: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), ревизия **`e536ec4abc61625b162a37275b9bdb6b23c1cc5d`**, каталог `models/`.
 - В каталоге **37 актуальных языковых пакетов**, которые предлагает текущий веб-клиент TinyASR: 75 языков и вариантов письменности, 94 уникальных языковых тега (пакет `gu-bn-pa-si-or-as` и отдельный `bn` перекрываются по бенгальскому). В upstream-репозитории есть 38-й файл `.tzf.gz` — устаревший `en-fa`, которого нет в текущем списке веб-клиента; плагин его не предлагает.
 - У каждого пакета закреплены имя файла, размер, SHA-256 и список языков. Пакет записывается в кэш только после того, как загрузка совпала по размеру и SHA-256; рядом создаётся `.sha256`-маркер.
 - Кэш по умолчанию: `$DSH_HOME/cache/tinyasr-voice/packs` (обычно `~/.dsh/cache/tinyasr-voice/packs`).
@@ -38,4 +38,4 @@
 
 ## Лицензия
 
-Модели TinyASR распространяются по GPL-3.0-or-later; см. `../LICENSE`, `../LICENSE.tinyasr` и `../THIRD_PARTY_NOTICES.md`. Атрибуция обучающих данных (преимущественно YODAS v3, CC BY 3.0) приведена в карточке модели.
+Модели TinyASR распространяются по Apache-2.0; см. `../LICENSE.tinyasr` и `../THIRD_PARTY_NOTICES.md`. Атрибуция обучающих данных (преимущественно YODAS v3, CC BY 3.0) приведена в карточке модели.

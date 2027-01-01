@@ -4,10 +4,13 @@ All notable changes to `dsh-tinyasr-voice` are documented here. This project fol
 
 > **Current releases are universal.** Since 1.4.0, all 37 current TinyASR language packs (75 languages and script variants) are supported, and every language inside a selected pack is available — a preselected pack only decides what is downloaded first. Earlier 1.3.x notes below describe historical limitations that have been removed.
 
-## [Unreleased]
+## [1.4.2] — 2027-01-01
 
 ### Changed
 
+- Updated the TinyASR source pins to Hugging Face revision `e536ec4abc61625b162a37275b9bdb6b23c1cc5d` and runtime commit `caecfc07cc1ebc5cc13337642ae7641c56455a6d`. All 41 files under Hugging Face `models/` (the 37 current packs, the legacy `en-fa` pack and three helper models) and both WebAssembly builds are byte-identical to 1.4.1, so asset sizes, SHA-256 digests and cached packs remain valid.
+- Updated TinyASR licensing references to Apache-2.0 after upstream relicensed its runtime, models and language packs. The plugin's own code remains GPL-3.0-or-later.
+- Rebased the browser client fork onto `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1 (CSS radius tokens only) and verified the bundle with DSH 0.4.1-alpha.1 in an isolated profile. The declared `engines.dsh: ^0.4.0-rc.1` range is retained: DSH's prerelease matching accepts 0.4.1-alpha.1 and 0.4.0-rc.2 without dropping 0.4.0 support.
 - Clarified in all 8 READMEs, this changelog and the GitHub release notes that a preselected pack never removes or disables languages: `en-ru-uk` exposes all three of its languages (`en`, `ru`, `uk`), and every edition can add any other current TinyASR pack.
 - Each README's `cordis.patch.yml` example now pins the language of that document (`en`, `ru`, `zh-Hans`, `ja`, `es`, `fr`, `de`, `pt`); `check:i18n` enforces the match and uses the supported TinyASR code `zh-Hans` for Simplified Chinese.
 - Reworded the 1.3.2 and 1.3.3 history entries so the earlier Russian/English-only scope is explicitly historical and marked as superseded by the universal 1.4.0+ support.

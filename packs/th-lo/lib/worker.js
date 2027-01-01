@@ -4,8 +4,8 @@
  * Runs the upstream single-threaded WebAssembly build of TinyASR (SIMD; relaxed SIMD when
  * available) inside Node's worker_threads. Audio never leaves this machine.
  *
- * Source: https://github.com/dkaraush/tinyasr (GPL-3.0-or-later)
- * Model:  https://huggingface.co/TelegramMessenger/TinyASR (GPL-3.0-or-later)
+ * Source: https://github.com/dkaraush/tinyasr (Apache-2.0)
+ * Model:  https://huggingface.co/TelegramMessenger/TinyASR (Apache-2.0)
  */
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';

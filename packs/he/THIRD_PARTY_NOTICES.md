@@ -4,10 +4,10 @@
 
 - Project: https://github.com/dkaraush/tinyasr
 - Model: https://huggingface.co/TelegramMessenger/TinyASR
-- Source revision used for the WASM runtime: `39021c5372df3d311c9968583c60331e03ab097b`
-- Model revision used for the language pack and auxiliary models: `7a22af6ecb5b28aab96afb92be6b528b079a4d7d`
-- License: GNU General Public License v3.0 or later (GPL-3.0-or-later). See `LICENSE` and `LICENSE.tinyasr`.
-- The integration in `src/index.js` and `src/worker.js` is also licensed under GPL-3.0-or-later.
+- Source revision used for the WASM runtime: `caecfc07cc1ebc5cc13337642ae7641c56455a6d`
+- Model revision used for the language pack and auxiliary models: `e536ec4abc61625b162a37275b9bdb6b23c1cc5d`
+- Upstream license: Apache License 2.0 (Apache-2.0) for the runtime, models and language packs. See `LICENSE.tinyasr`.
+- The plugin's own integration code in `src/index.js` and `src/worker.js` is licensed under GPL-3.0-or-later; see `LICENSE`.
 
 Included TinyASR assets:
 
@@ -34,10 +34,10 @@ The bundle wires the speech service and Remote already shipped with DeepSeek Har
 
 Those packages remain the property of their respective authors and are not copied into this bundle.
 
-`lib/voice-ui.client.js` is a modified copy of the compiled browser module from `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.0-rc.1:
+`lib/voice-ui.client.js` is a modified copy of the compiled browser module from `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.1:
 
 - Copyright (c) 2026 DeepSeek.
 - License: MIT; the full upstream license is in `LICENSE.dsh-client-ui-voice-input`.
-- Modifications for TinyASR: own module id and settings key (`dsh-tinyasr-voice`), visible elapsed/limit timer, 30-second auto-stop warning, explicit auto-stop notice that preserves the inserted transcript, and new Russian/English strings for those states. The upstream microphone capture, waveform, resampling and draft insertion logic are unchanged.
+- Modifications for TinyASR: own module id and settings key (`dsh-tinyasr-voice`), visible elapsed/limit timer, 30-second auto-stop warning, explicit auto-stop notice that preserves the inserted transcript, recording-duration selector, readable language names, eight-language interface strings, and a settings action that opens this plugin's card. The upstream microphone capture, waveform, resampling and draft insertion logic are unchanged.
 
 The small microphone icon (`icon.svg`) and the remaining plugin code were created for this integration.

@@ -45,7 +45,8 @@ for (const code of languages) {
   }
   if (!readme.includes('](docs/preview.webp)')) throw new Error(`${readmePath}: missing preview image for GitHub`);
   if (!readme.includes('GPL-3.0-or-later')) throw new Error(`${readmePath}: missing free/open-source license reference`);
-  if (!readme.includes('0.4.0-rc.1')) throw new Error(`${readmePath}: missing DSH compatibility version`);
+  if (!readme.includes('0.4.1-alpha.1')) throw new Error(`${readmePath}: missing DSH compatibility version`);
+  if (!readme.includes('engines.dsh: ^0.4.0-rc.1')) throw new Error(`${readmePath}: missing declared DSH range`);
   if (!readme.includes(`\n    language: ${exampleLanguage[code]}\n`)) {
     throw new Error(`${readmePath}: config example must pin language: ${exampleLanguage[code]} for this documentation locale`);
   }
