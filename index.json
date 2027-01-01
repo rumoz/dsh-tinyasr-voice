@@ -126,12 +126,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/en-ru-uk"
           },
           "engines": {
@@ -179,12 +179,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/en-es-it-pt"
           },
           "engines": {
@@ -232,12 +232,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/uz"
           },
           "engines": {
@@ -285,12 +285,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/fa"
           },
           "engines": {
@@ -338,12 +338,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/en-km"
           },
           "engines": {
@@ -391,12 +391,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/ar"
           },
           "engines": {
@@ -444,12 +444,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/id-ms"
           },
           "engines": {
@@ -497,12 +497,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/fr-de"
           },
           "engines": {
@@ -550,12 +550,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/zh"
           },
           "engines": {
@@ -603,12 +603,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/tr-az"
           },
           "engines": {
@@ -656,12 +656,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/hi-mr-ur"
           },
           "engines": {
@@ -709,12 +709,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/pl-cs-sk"
           },
           "engines": {
@@ -762,12 +762,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/bg-sr-hr-bs-sl-mk"
           },
           "engines": {
@@ -815,12 +815,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/ko"
           },
           "engines": {
@@ -868,12 +868,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/vi"
           },
           "engines": {
@@ -921,12 +921,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/nl-sv-no-da-is-af"
           },
           "engines": {
@@ -974,12 +974,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/ja"
           },
           "engines": {
@@ -1027,12 +1027,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/he"
           },
           "engines": {
@@ -1080,12 +1080,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/kk-ky"
           },
           "engines": {
@@ -1133,12 +1133,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/th-lo"
           },
           "engines": {
@@ -1186,12 +1186,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/my"
           },
           "engines": {
@@ -1239,12 +1239,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/gu-bn-pa-si-or-as"
           },
           "engines": {
@@ -1292,12 +1292,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/ta-te-kn-ml"
           },
           "engines": {
@@ -1345,12 +1345,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/hu-fi-et"
           },
           "engines": {
@@ -1398,12 +1398,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/ro-sq"
           },
           "engines": {
@@ -1451,12 +1451,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/el"
           },
           "engines": {
@@ -1504,12 +1504,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/ka-hy"
           },
           "engines": {
@@ -1557,12 +1557,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/yue"
           },
           "engines": {
@@ -1610,12 +1610,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/lt-lv"
           },
           "engines": {
@@ -1663,12 +1663,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/ku"
           },
           "engines": {
@@ -1716,12 +1716,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/tt-ba"
           },
           "engines": {
@@ -1769,12 +1769,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/mn"
           },
           "engines": {
@@ -1822,12 +1822,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/tg"
           },
           "engines": {
@@ -1875,12 +1875,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/tk"
           },
           "engines": {
@@ -1928,12 +1928,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/am"
           },
           "engines": {
@@ -1981,12 +1981,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/be"
           },
           "engines": {
@@ -2034,12 +2034,12 @@
       },
       "versions": [
         {
-          "version": "1.4.1",
-          "publishTimestamp": 1798491753,
+          "version": "1.4.2",
+          "publishTimestamp": 1798790900,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "9b02f6cc0879741a3dc7a4ad9b3cd0a72ef7ae86",
+            "commit": "8144af47d551b77583bdd2e129858d19144ed459",
             "path": "packs/bn"
           },
           "engines": {
