@@ -11,14 +11,14 @@
     "pt": "Entrada de voz TinyASR — pacotes de idioma"
   },
   "description": {
-    "en": "Choose a TinyASR language pack before installation. 37 packs cover 75 languages and script variants; more packs can be added in the plugin card after install.",
-    "ru": "Выберите языковой пакет TinyASR ещё до установки. 37 пакетов охватывают 75 языков и вариантов письменности; другие пакеты можно добавить в карточке плагина после установки.",
-    "zh": "安装前选择 TinyASR 语言包。37 个语言包覆盖 75 种语言和文字变体；安装后可在插件卡片中添加更多语言包。",
-    "ja": "インストール前に TinyASR の言語パックを選択できます。37 のパックが 75 言語と文字体系の変種に対応し、追加のパックはインストール後にプラグインカードから追加できます。",
-    "es": "Elige un paquete de idioma TinyASR antes de instalar. 37 paquetes cubren 75 idiomas y variantes de escritura; se pueden añadir más paquetes en la tarjeta del complemento después de instalar.",
-    "fr": "Choisissez un pack de langue TinyASR avant l’installation. 37 packs couvrent 75 langues et variantes d’écriture ; d’autres packs peuvent être ajoutés dans la fiche du plugin après installation.",
-    "de": "Wählen Sie vor der Installation ein TinyASR-Sprachpaket. 37 Pakete decken 75 Sprachen und Schreibvarianten ab; weitere Pakete können nach der Installation in der Plugin-Karte hinzugefügt werden.",
-    "pt": "Escolha um pacote de idioma TinyASR antes de instalar. 37 pacotes cobrem 75 idiomas e variantes de escrita; mais pacotes podem ser adicionados no cartão do plugin após a instalação."
+    "en": "Choose a TinyASR language pack before installation. 38 packs cover 75 languages and script variants; more packs can be added in the plugin card after install.",
+    "ru": "Выберите языковой пакет TinyASR ещё до установки. 38 пакетов охватывают 75 языков и вариантов письменности; другие пакеты можно добавить в карточке плагина после установки.",
+    "zh": "安装前选择 TinyASR 语言包。38 个语言包覆盖 75 种语言和文字变体；安装后可在插件卡片中添加更多语言包。",
+    "ja": "インストール前に TinyASR の言語パックを選択できます。38 のパックが 75 言語と文字体系の変種に対応し、追加のパックはインストール後にプラグインカードから追加できます。",
+    "es": "Elige un paquete de idioma TinyASR antes de instalar. 38 paquetes cubren 75 idiomas y variantes de escritura; se pueden añadir más paquetes en la tarjeta del complemento después de instalar.",
+    "fr": "Choisissez un pack de langue TinyASR avant l’installation. 38 packs couvrent 75 langues et variantes d’écriture ; d’autres packs peuvent être ajoutés dans la fiche du plugin après installation.",
+    "de": "Wählen Sie vor der Installation ein TinyASR-Sprachpaket. 38 Pakete decken 75 Sprachen und Schreibvarianten ab; weitere Pakete können nach der Installation in der Plugin-Karte hinzugefügt werden.",
+    "pt": "Escolha um pacote de idioma TinyASR antes de instalar. 38 pacotes cobrem 75 idiomas e variantes de escrita; mais pacotes podem ser adicionados no cartão do plugin após a instalação."
   },
   "metadata": {
     "categories": {
@@ -88,26 +88,26 @@
   },
   "plugins": [
     {
-      "name": "dsh-tinyasr-voice-en-ru-uk",
+      "name": "dsh-tinyasr-voice-en",
       "title": {
-        "en": "TinyASR voice input — English, Russian, and Ukrainian",
-        "ru": "Голосовой ввод TinyASR — Английский, Русский и Украинский",
-        "zh": "TinyASR 语音输入 — 英语、俄语和乌克兰语",
-        "ja": "TinyASR 音声入力 — 英語、ロシア語、ウクライナ語",
-        "es": "Entrada de voz TinyASR — Inglés, Ruso y Ucraniano",
-        "fr": "Saisie vocale TinyASR — Anglais, Russe et Ukrainien",
-        "de": "TinyASR-Spracheingabe — Englisch, Russisch und Ukrainisch",
-        "pt": "Entrada de voz TinyASR — Inglês, Russo e Ucraniano"
+        "en": "TinyASR voice input — English",
+        "ru": "Голосовой ввод TinyASR — Английский",
+        "zh": "TinyASR 语音输入 — 英语",
+        "ja": "TinyASR 音声入力 — 英語",
+        "es": "Entrada de voz TinyASR — Inglés",
+        "fr": "Saisie vocale TinyASR — Anglais",
+        "de": "TinyASR-Spracheingabe — Englisch",
+        "pt": "Entrada de voz TinyASR — Inglês"
       },
       "description": {
-        "en": "TinyASR voice input with the English, Russian, and Ukrainian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
-        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Английский, Русский и Украинский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
-        "zh": "预选 英语、俄语和乌克兰语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
-        "ja": "英語、ロシア語、ウクライナ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
-        "es": "Entrada de voz TinyASR con el paquete de idioma Inglés, Ruso y Ucraniano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
-        "fr": "Saisie vocale TinyASR avec le pack de langue Anglais, Russe et Ukrainien présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
-        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Englisch, Russisch und Ukrainisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
-        "pt": "Entrada de voz TinyASR com o pacote de idioma Inglês, Russo e Ucraniano pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+        "en": "TinyASR voice input with the English language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Английский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 英语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "英語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Inglés preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Anglais présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Englisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Inglês pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
       },
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
       "author": "Viktor (rumoz)",
@@ -126,12 +126,65 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
+            "path": "packs/en"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-tinyasr-voice-en-ru-uk",
+      "title": {
+        "en": "TinyASR voice input — Russian and Ukrainian",
+        "ru": "Голосовой ввод TinyASR — Русский и Украинский",
+        "zh": "TinyASR 语音输入 — 俄语和乌克兰语",
+        "ja": "TinyASR 音声入力 — ロシア語、ウクライナ語",
+        "es": "Entrada de voz TinyASR — Ruso y Ucraniano",
+        "fr": "Saisie vocale TinyASR — Russe et Ukrainien",
+        "de": "TinyASR-Spracheingabe — Russisch und Ukrainisch",
+        "pt": "Entrada de voz TinyASR — Russo e Ucraniano"
+      },
+      "description": {
+        "en": "TinyASR voice input with the Russian and Ukrainian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+        "ru": "Голосовой ввод TinyASR с предварительно выбранным языковым пакетом: Русский и Украинский. Устанавливает самодостаточный плагин и автоматически скачивает этот пакет; другие языки TinyASR можно добавить позже в карточке плагина.",
+        "zh": "预选 俄语和乌克兰语 语言包的 TinyASR 语音输入。安装自包含插件并自动下载此语言包；之后可在插件卡片中添加其他 TinyASR 语言。",
+        "ja": "ロシア語、ウクライナ語 の言語パックを選択した TinyASR 音声入力です。自己完結型のプラグインをインストールし、このパックを自動的にダウンロードします。他の TinyASR 言語は後からプラグインカードで追加できます。",
+        "es": "Entrada de voz TinyASR con el paquete de idioma Ruso y Ucraniano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+        "fr": "Saisie vocale TinyASR avec le pack de langue Russe et Ukrainien présélectionné. Installe le plugin autonome et télécharge automatiquement ce pack ; d’autres langues TinyASR peuvent être ajoutées plus tard dans la fiche du plugin.",
+        "de": "TinyASR-Spracheingabe mit vorausgewähltem Sprachpaket Russisch und Ukrainisch. Installiert das eigenständige Plugin und lädt dieses Paket automatisch herunter; weitere TinyASR-Sprachen können später in der Plugin-Karte hinzugefügt werden.",
+        "pt": "Entrada de voz TinyASR com o pacote de idioma Russo e Ucraniano pré-selecionado. Instala o plugin autónomo e descarrega automaticamente este pacote; outras línguas TinyASR podem ser adicionadas mais tarde no cartão do plugin."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0idGlueWFzci1taWMiIHgxPSIxMCIgeTE9IjUiIHgyPSIyNyIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJGNkZERSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxNzhBODQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjEzLjI1IiB5PSI0Ljc1IiB3aWR0aD0iOS41IiBoZWlnaHQ9IjE2IiByeD0iNC43NSIgZmlsbD0idXJsKCN0aW55YXNyLW1pYykiLz4KICA8cGF0aCBkPSJNOS43NSAxNy4yNXYxLjVhOC4yNSA4LjI1IDAgMCAwIDE2LjUgMHYtMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyNDVFQkEiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggMjd2NC4yNU0xMy43NSAzMS4yNWg4LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0NUVCQSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0yOS45IDkuNzVjMS4xNSAxLjkgMS4xNSA0LjMgMCA2LjJNNi4xIDkuNzVjLTEuMTUgMS45LTEuMTUgNC4zIDAgNi4yIiBmaWxsPSJub25lIiBzdHJva2U9IiMzMkE3QTAiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==",
+      "author": "Viktor (rumoz)",
+      "homepage": "https://github.com/rumoz/dsh-tinyasr-voice#readme",
+      "repository": {
+        "url": "https://github.com/rumoz/dsh-tinyasr-voice"
+      },
+      "metadata": {
+        "category": "voice-input",
+        "labels": [
+          "local",
+          "multilingual",
+          "free",
+          "offline"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rumoz/dsh-tinyasr-voice",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/en-ru-uk"
           },
           "engines": {
@@ -179,12 +232,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/en-es-it-pt"
           },
           "engines": {
@@ -232,12 +285,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/uz"
           },
           "engines": {
@@ -285,12 +338,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/fa"
           },
           "engines": {
@@ -338,12 +391,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/en-km"
           },
           "engines": {
@@ -391,12 +444,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/ar"
           },
           "engines": {
@@ -444,12 +497,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/id-ms"
           },
           "engines": {
@@ -497,12 +550,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/fr-de"
           },
           "engines": {
@@ -550,12 +603,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/zh"
           },
           "engines": {
@@ -603,12 +656,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/tr-az"
           },
           "engines": {
@@ -656,12 +709,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/hi-mr-ur"
           },
           "engines": {
@@ -709,12 +762,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/pl-cs-sk"
           },
           "engines": {
@@ -762,12 +815,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/bg-sr-hr-bs-sl-mk"
           },
           "engines": {
@@ -815,12 +868,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/ko"
           },
           "engines": {
@@ -868,12 +921,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/vi"
           },
           "engines": {
@@ -921,12 +974,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/nl-sv-no-da-is-af"
           },
           "engines": {
@@ -974,12 +1027,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/ja"
           },
           "engines": {
@@ -1027,12 +1080,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/he"
           },
           "engines": {
@@ -1080,12 +1133,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/kk-ky"
           },
           "engines": {
@@ -1133,12 +1186,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/th-lo"
           },
           "engines": {
@@ -1186,12 +1239,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/my"
           },
           "engines": {
@@ -1239,12 +1292,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/gu-bn-pa-si-or-as"
           },
           "engines": {
@@ -1292,12 +1345,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/ta-te-kn-ml"
           },
           "engines": {
@@ -1345,12 +1398,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/hu-fi-et"
           },
           "engines": {
@@ -1398,12 +1451,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/ro-sq"
           },
           "engines": {
@@ -1451,12 +1504,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/el"
           },
           "engines": {
@@ -1504,12 +1557,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/ka-hy"
           },
           "engines": {
@@ -1557,12 +1610,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/yue"
           },
           "engines": {
@@ -1610,12 +1663,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/lt-lv"
           },
           "engines": {
@@ -1663,12 +1716,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/ku"
           },
           "engines": {
@@ -1716,12 +1769,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/tt-ba"
           },
           "engines": {
@@ -1769,12 +1822,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/mn"
           },
           "engines": {
@@ -1822,12 +1875,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/tg"
           },
           "engines": {
@@ -1875,12 +1928,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/tk"
           },
           "engines": {
@@ -1928,12 +1981,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/am"
           },
           "engines": {
@@ -1981,12 +2034,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/be"
           },
           "engines": {
@@ -2034,12 +2087,12 @@
       },
       "versions": [
         {
-          "version": "1.4.3",
-          "publishTimestamp": 1798821945,
+          "version": "1.5.0",
+          "publishTimestamp": 1798889647,
           "source": {
             "type": "git",
             "url": "https://github.com/rumoz/dsh-tinyasr-voice",
-            "commit": "111df6d64f2f9c555896327c9bf1d9e9069fc47e",
+            "commit": "bc7f3d439e7b3a30ee1f4a4b5d938b40a645d70c",
             "path": "packs/bn"
           },
           "engines": {
