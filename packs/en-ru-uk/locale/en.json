@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "TinyASR voice input — English, Russian, and Ukrainian",
-    "description": "TinyASR voice input with the English, Russian, and Ukrainian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
+    "title": "TinyASR voice input — Russian and Ukrainian",
+    "description": "TinyASR voice input with the Russian and Ukrainian language pack preselected. Installs the self-contained plugin and downloads this pack automatically; other TinyASR languages can be added later in the plugin card.",
     "detail": "docs/DETAIL.md"
   }
 }

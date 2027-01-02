@@ -20,17 +20,25 @@ const shortRu = new Uint8Array(readFileSync(join(root, 'tests/fixtures/short_ru.
 const shortEn = new Uint8Array(readFileSync(join(root, 'tests/fixtures/short_en.wav')));
 const catalog = loadPackCatalog(root);
 const dataDir = defaultPackDataDir();
-const pack = catalog.packs.find(item => item.id === 'en-ru-uk');
+const russianPack = catalog.packs.find(item => item.id === 'en-ru-uk');
+const englishPack = catalog.packs.find(item => item.id === 'en');
 
-assert.equal(catalog.packs.length, 37, 'catalog must list the 37 current upstream language packs');
-assert.ok(catalog.packs.flatMap(item => item.languages).length >= 94, 'all upstream language variants must be exposed');
+assert.equal(catalog.packs.length, 38, 'catalog must list the 38 current upstream language packs');
+const uniqueTags = new Set(catalog.packs.flatMap(item => item.languages.map(code => code.toLowerCase())));
+assert.equal(uniqueTags.size, 97, 'catalog must expose all 97 unique upstream language tags');
+assert.ok(russianPack, 'en-ru-uk pack must exist');
+assert.ok(englishPack, 'dedicated English pack must exist');
+assert.deepEqual(russianPack.languages, ['ru', 'uk'], 'English must move to its dedicated v11 pack');
+assert.deepEqual(englishPack.languages, ['en-US', 'en-CA', 'en-GB', 'en-AU']);
 
-if (!packInstalled(catalog, pack, dataDir)) {
-  console.log('Downloading en-ru-uk test pack into', dataDir);
-  await downloadPack(catalog, pack, { dataDir });
+for (const needed of [russianPack, englishPack]) {
+  if (!packInstalled(catalog, needed, dataDir)) {
+    console.log(`Downloading ${needed.id} test pack into`, dataDir);
+    await downloadPack(catalog, needed, { dataDir });
+  }
 }
 
-let currentLanguage = 'auto';
+let currentLanguage = 'ru';
 const ctx = { speechToText: { config: { language: { get: () => currentLanguage } } } };
 const engine = new TinyASREngine({ packageDir: root, idleTimeoutMs: 100 });
 const runtime = new PackRuntime({ ctx, config: { dataDir, autoDownload: false }, catalog, engine });
@@ -38,30 +46,42 @@ const signal = new AbortController().signal;
 
 try {
   assert.equal(runtime.snapshot().phase, 'standby');
-  assert.ok(runtime.languages.includes('auto') && runtime.languages.includes('uk') && runtime.languages.includes('ja-Hira'));
-  assert.equal(packFilePath(catalog, pack, dataDir), join(dataDir, 'en-ru-uk.tzf.gz'));
+  assert.ok(runtime.languages.includes('auto') && runtime.languages.includes('ru') && runtime.languages.includes('uk'));
+  assert.ok(runtime.languages.includes('en-US') && runtime.languages.includes('ja-Hira'));
+  assert.equal(runtime.desiredPack().id, 'en-ru-uk');
+  assert.equal(packFilePath(catalog, russianPack, dataDir), join(dataDir, 'en-ru-uk.tzf.gz'));
 
   const [russian, english] = await Promise.all([
     runtime.transcribe({ audio: ru, language: 'auto' }, signal),
-    runtime.transcribe({ audio: en, language: 'auto' }, signal),
+    runtime.transcribe({ audio: en, language: 'en' }, signal),
   ]);
   assert.equal(russian.text, 'Создай файл отчёт и добавь в него результаты тестирования.');
   assert.ok(english.text.toLowerCase().includes('create a file called'));
   assert.ok(english.text.toLowerCase().includes('test results'));
   assert.ok(russian.inferenceSeconds > 0 && russian.audioSeconds > 3);
   console.log('PASS auto RU:', russian.text);
-  console.log('PASS auto EN:', english.text);
+  console.log('PASS explicit EN (legacy alias en -> en-US):', english.text);
+  assert.equal(engine.workerPackId, 'en');
 
-  const [shortRussian, shortEnglish] = await Promise.all([
-    runtime.transcribe({ audio: shortRu, language: 'auto' }, signal),
-    runtime.transcribe({ audio: shortEn, language: 'auto' }, signal),
-  ]);
+  assert.equal(runtime.desiredPack().id, 'en-ru-uk');
+  currentLanguage = 'en-US';
+  assert.equal(runtime.desiredPack().id, 'en');
+  const autoEnglish = await runtime.transcribe({ audio: en, language: 'auto' }, signal);
+  assert.ok(autoEnglish.text.toLowerCase().includes('create a file called'));
+  assert.ok(autoEnglish.text.toLowerCase().includes('test results'));
+  console.log('PASS auto EN:', autoEnglish.text);
+
+  currentLanguage = 'ru';
+  const shortRussian = await runtime.transcribe({ audio: shortRu, language: 'auto' }, signal);
   assert.equal(shortRussian.text, 'Привет!');
-  assert.equal(shortEnglish.text, 'Hello!');
+  currentLanguage = 'en';
+  assert.equal(runtime.desiredPack().id, 'en');
+  const shortEnglish = await runtime.transcribe({ audio: shortEn, language: 'auto' }, signal);
+  assert.equal(shortEnglish.text, 'Hello.');
   console.log('PASS short RU:', shortRussian.text, '(audio', shortRussian.audioSeconds.toFixed(2), 's)');
   console.log('PASS short EN:', shortEnglish.text, '(audio', shortEnglish.audioSeconds.toFixed(2), 's)');
 
-  assert.equal(engine.workerPackId, 'en-ru-uk');
+  assert.equal(engine.workerPackId, 'en');
   await new Promise(resolveDelay => setTimeout(resolveDelay, 300));
   assert.equal(engine.worker, undefined, 'idle worker must release resources');
   console.log('PASS idle worker release');

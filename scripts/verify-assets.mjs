@@ -10,8 +10,8 @@ const expected = {
   'models/silero_vad.onnx.gz': '4f4fd094f7d05a852d037c5c190c91fd2c0b87047f4f788da63ad7322e7fbc13',
   'models/tinypar.tpar.gz': 'cc84c450dd4e4fd84932e09f1e4154cced22ce2026a2e949d26ceeca072a4d50',
   'models/tinylid.bin.gz': '40237963d6012b31ac8a62a3efe887f0a1a1a07ed6dd99bf0b3e48b739029876',
-  'runtime/tinyasr-relaxed.wasm': '02f5b68c069a71596817992adfdfeb1657e979b39fdb9463c48ecbef7acf1e1d',
-  'runtime/tinyasr.wasm': 'feaf674f85b66ff80243397f3c10f103d5eef92ffae277490601ea45af2eb0e7',
+  'runtime/tinyasr-relaxed.wasm': 'e153915b0398af07b7c86c4335186bb874a1e2923022d00ced53fc6175411074',
+  'runtime/tinyasr.wasm': 'db364aff66b3dfee701b678f1e87f44bdf838897ad719aa4cbd183fc2509cbeb',
 };
 let failed = false;
 for (const [relative, wanted] of Object.entries(expected)) {

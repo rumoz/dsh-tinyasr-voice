@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR voice input",
-    "description": "Free, fast and accurate local speech recognition for DeepSeek Harness, powered by TinyASR (75 languages across 37 on-demand packs). Choose a language pack before installation in Discover or add more packs in the plugin card; UI, plugin card and docs are available in 8 DSH languages. Click the microphone beside Send, speak, then click Stop to insert editable text into the draft. No account, API key or cloud fees; audio stays on this computer. TinyASR cannot read text aloud.",
+    "description": "Free, fast and accurate local speech recognition for DeepSeek Harness, powered by TinyASR (75 languages across 38 on-demand packs). Choose a language pack before installation in Discover or add more packs in the plugin card; UI, plugin card and docs are available in 8 DSH languages. Click the microphone beside Send, speak, then click Stop to insert editable text into the draft. No account, API key or cloud fees; audio stays on this computer. TinyASR cannot read text aloud.",
     "detail": "docs/DETAIL.md"
   }
 }

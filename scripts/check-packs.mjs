@@ -8,7 +8,7 @@ import { loadPackCatalog } from '../lib/packs.js';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 const catalog = loadPackCatalog(root);
-if (catalog.packs.length !== 37) throw new Error(`Expected 37 current upstream language packs, got ${catalog.packs.length}`);
+if (catalog.packs.length !== 38) throw new Error(`Expected 38 current upstream language packs, got ${catalog.packs.length}`);
 
 const expectedIds = catalog.packs.map(pack => pack.id).sort();
 const actualIds = readdirSync(join(root, 'packs')).sort();
@@ -45,7 +45,7 @@ const sharedModels = readdirSync(join(root, 'models')).filter(name => name.endsW
 if (sharedModels.length !== 0) throw new Error(`Language packs must not be committed in models/: ${sharedModels.join(', ')}`);
 
 const index = JSON.parse(readFileSync(join(root, 'index.json'), 'utf8'));
-if (index.plugins.length !== 37) throw new Error(`Expected 37 Discover editions, got ${index.plugins.length}`);
+if (index.plugins.length !== 38) throw new Error(`Expected 38 Discover editions, got ${index.plugins.length}`);
 const names = new Set();
 for (const plugin of index.plugins) {
   if (names.has(plugin.name)) throw new Error(`Duplicate index plugin ${plugin.name}`);

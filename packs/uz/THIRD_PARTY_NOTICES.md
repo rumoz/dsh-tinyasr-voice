@@ -4,8 +4,8 @@
 
 - Project: https://github.com/dkaraush/tinyasr
 - Model: https://huggingface.co/TelegramMessenger/TinyASR
-- Source revision used for the WASM runtime: `82df8aaa266baacd80f54f80459028dd24e55b31`
-- Model revision used for the language pack and auxiliary models: `688bb321efd4609a4ff1378647faba0a6ce4e48e`
+- Source revision used for the WASM runtime: `8fe38ebb62eb4a3e20956a19eebe41331d333bcf`
+- Model revision used for the language pack and auxiliary models: `cff162d1ec1a8cd3bd18ad1ac893c5718f9a4f98`
 - Upstream license: Apache License 2.0 (Apache-2.0) for the runtime, models and language packs. See `LICENSE.tinyasr`.
 - The plugin's own integration code in `src/index.js` and `src/worker.js` is licensed under GPL-3.0-or-later; see `LICENSE`.
 
@@ -15,7 +15,7 @@ Included TinyASR assets:
 - `models/tinylid.bin.gz` — spoken-language identification model.
 - `runtime/tinyasr-relaxed.wasm`, `runtime/tinyasr.wasm` — unmodified upstream WebAssembly builds.
 
-TinyASR language packs (`*.tzf.gz`) are **not stored in this repository**. `packs.json` pins 37 current packs from the same TinyASR revision; each pack is downloaded on demand from Hugging Face / HF-Mirror, verified by exact size and SHA-256, and cached under `$DSH_HOME/cache/tinyasr-voice/packs`. The upstream repository also contains a 38th legacy `en-fa.tzf.gz` file that is not offered by its current web client and is not listed by this plugin.
+TinyASR language packs (`*.tzf.gz`) are **not stored in this repository**. `packs.json` pins 38 current packs from the same TinyASR revision; each pack is downloaded on demand from Hugging Face / HF-Mirror, verified by exact size and SHA-256, and cached under `$DSH_HOME/cache/tinyasr-voice/packs`. The upstream repository also contains a 39th legacy `en-fa.tzf.gz` file that is not offered by its current web client and is not listed by this plugin.
 
 The model card states that the models were trained primarily on YODAS v3 (ESPnet, CC BY 3.0), a corpus of Creative Commons-licensed YouTube audio. See the model card for per-source attribution.
 

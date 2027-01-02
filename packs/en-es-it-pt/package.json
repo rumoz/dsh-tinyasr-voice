@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-en-es-it-pt",
-  "version": "1.4.3",
+  "version": "1.5.0",
   "description": "TinyASR voice input for DeepSeek Harness — Spanish, Italian, Portuguese language pack (en-es-it-pt.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

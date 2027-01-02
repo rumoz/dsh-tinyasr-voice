@@ -27,14 +27,14 @@ const topTitle = {
   pt: 'Entrada de voz TinyASR — pacotes de idioma',
 };
 const topDescription = {
-  en: 'Choose a TinyASR language pack before installation. 37 packs cover 75 languages and script variants; more packs can be added in the plugin card after install.',
-  ru: 'Выберите языковой пакет TinyASR ещё до установки. 37 пакетов охватывают 75 языков и вариантов письменности; другие пакеты можно добавить в карточке плагина после установки.',
-  zh: '安装前选择 TinyASR 语言包。37 个语言包覆盖 75 种语言和文字变体；安装后可在插件卡片中添加更多语言包。',
-  ja: 'インストール前に TinyASR の言語パックを選択できます。37 のパックが 75 言語と文字体系の変種に対応し、追加のパックはインストール後にプラグインカードから追加できます。',
-  es: 'Elige un paquete de idioma TinyASR antes de instalar. 37 paquetes cubren 75 idiomas y variantes de escritura; se pueden añadir más paquetes en la tarjeta del complemento después de instalar.',
-  fr: 'Choisissez un pack de langue TinyASR avant l’installation. 37 packs couvrent 75 langues et variantes d’écriture ; d’autres packs peuvent être ajoutés dans la fiche du plugin après installation.',
-  de: 'Wählen Sie vor der Installation ein TinyASR-Sprachpaket. 37 Pakete decken 75 Sprachen und Schreibvarianten ab; weitere Pakete können nach der Installation in der Plugin-Karte hinzugefügt werden.',
-  pt: 'Escolha um pacote de idioma TinyASR antes de instalar. 37 pacotes cobrem 75 idiomas e variantes de escrita; mais pacotes podem ser adicionados no cartão do plugin após a instalação.',
+  en: 'Choose a TinyASR language pack before installation. 38 packs cover 75 languages and script variants; more packs can be added in the plugin card after install.',
+  ru: 'Выберите языковой пакет TinyASR ещё до установки. 38 пакетов охватывают 75 языков и вариантов письменности; другие пакеты можно добавить в карточке плагина после установки.',
+  zh: '安装前选择 TinyASR 语言包。38 个语言包覆盖 75 种语言和文字变体；安装后可在插件卡片中添加更多语言包。',
+  ja: 'インストール前に TinyASR の言語パックを選択できます。38 のパックが 75 言語と文字体系の変種に対応し、追加のパックはインストール後にプラグインカードから追加できます。',
+  es: 'Elige un paquete de idioma TinyASR antes de instalar. 38 paquetes cubren 75 idiomas y variantes de escritura; se pueden añadir más paquetes en la tarjeta del complemento después de instalar.',
+  fr: 'Choisissez un pack de langue TinyASR avant l’installation. 38 packs couvrent 75 langues et variantes d’écriture ; d’autres packs peuvent être ajoutés dans la fiche du plugin après installation.',
+  de: 'Wählen Sie vor der Installation ein TinyASR-Sprachpaket. 38 Pakete decken 75 Sprachen und Schreibvarianten ab; weitere Pakete können nach der Installation in der Plugin-Karte hinzugefügt werden.',
+  pt: 'Escolha um pacote de idioma TinyASR antes de instalar. 38 pacotes cobrem 75 idiomas e variantes de escrita; mais pacotes podem ser adicionados no cartão do plugin após a instalação.',
 };
 const label = {
   local: { en: 'Local', ru: 'Локально', zh: '本地', ja: 'ローカル', es: 'Local', fr: 'Local', de: 'Lokal', pt: 'Local' },

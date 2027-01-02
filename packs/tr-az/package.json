@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-tr-az",
-  "version": "1.4.3",
+  "version": "1.5.0",
   "description": "TinyASR voice input for DeepSeek Harness — Turkish, Azerbaijani language pack (tr-az.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

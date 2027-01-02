@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Entrada de voz TinyASR — Inglés, Ruso y Ucraniano",
-    "description": "Entrada de voz TinyASR con el paquete de idioma Inglés, Ruso y Ucraniano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+    "title": "Entrada de voz TinyASR — Ruso y Ucraniano",
+    "description": "Entrada de voz TinyASR con el paquete de idioma Ruso y Ucraniano preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
     "detail": "docs/DETAIL.md"
   }
 }

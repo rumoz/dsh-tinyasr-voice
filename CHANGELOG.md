@@ -2,7 +2,21 @@
 
 All notable changes to `dsh-tinyasr-voice` are documented here. This project follows [Semantic Versioning](https://semver.org/).
 
-> **Current releases are universal.** Since 1.4.0, all 37 current TinyASR language packs (75 languages and script variants) are supported, and every language inside a selected pack is available — a preselected pack only decides what is downloaded first. Earlier 1.3.x notes below describe historical limitations that have been removed.
+> **Current releases are universal.** Since 1.5.0, all 38 current TinyASR language packs (75 languages and script variants) are supported, and every language inside a selected pack is available — a preselected pack only decides what is downloaded first. Earlier 1.4.x and 1.3.x notes below describe historical pack counts and limitations that have been removed.
+
+## [1.5.0] — 2027-01-02
+
+### Added
+
+- **Dedicated English language pack `en`** (35 370 459 bytes, `en-US`, `en-CA`, `en-GB`, `en-AU`) from the new TinyASR model version 11. It is the upstream TZF8 model with an embedded punctuation and capitalization transformer; the upstream model card reports English WER of 5.8% on FLEURS and 9.9% on Common Voice 17. The catalog now contains **38 current packs** and 97 unique upstream language tags (plus a compatibility alias for bare `en`). Existing 37 packs are byte-identical; `en-ru-uk` now lists Russian and Ukrainian, and saved `en` selections are routed to the dedicated pack as `en-US`.
+- **38 self-contained Discover editions**, one per current pack, with localized titles and descriptions, refreshed `index.json`, READMEs in all 8 languages, `check-packs`/`check-localization`, and the CI test-pack cache key.
+
+### Changed
+
+- Updated the TinyASR pins to Hugging Face revision `cff162d1ec1a8cd3bd18ad1ac893c5718f9a4f98` and runtime commit `8fe38ebb62eb4a3e20956a19eebe41331d333bcf`. Both official single-thread WebAssembly builds now report API **11** and read TZF8 models alongside the existing version 10 packs; their sizes, SHA-256 digests and `verify-assets` expectations are updated.
+- Updated `packs.json`, `models/README.md`, `runtime/README.md`, third-party notices, package metadata and the versioned download user agent. Cached language packs remain valid because their sizes and SHA-256 values did not change.
+- Provider smoke tests now exercise both packs: Russian auto-detection on `en-ru-uk`, English explicit and auto-detection on the new v11 `en` pack (including the legacy `en` alias), short commands, pack switching, idle release, unprepared state and cancellation. The new English model transcribes the short fixture as “Hello.” (period) instead of “Hello!”; the expected punctuation was updated and the other fixture texts are unchanged.
+- Version bumped to `1.5.0`; declared DeepSeek Harness compatibility remains `engines.dsh: ^0.4.0-rc.1`. No DSH runtime or profile was changed.
 
 ## [1.4.3] — 2027-01-01
 

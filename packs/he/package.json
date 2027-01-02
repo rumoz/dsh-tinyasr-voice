@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-he",
-  "version": "1.4.3",
+  "version": "1.5.0",
   "description": "TinyASR voice input for DeepSeek Harness — Hebrew language pack (he.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

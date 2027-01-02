@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TinyASR-Spracheingabe",
-    "description": "Kostenlose, schnelle und genaue lokale Spracherkennung für DeepSeek Harness auf Basis von TinyASR (75 Sprachen in 37 Bedarfs-Paketen). Wählen Sie vor der Installation in Discover ein Sprachpaket oder fügen Sie weitere Pakete in der Plugin-Karte hinzu; Oberfläche, Plugin-Karte und Dokumentation sind in 8 DSH-Sprachen verfügbar. Klicken Sie auf das Mikrofon neben Senden, sprechen Sie und klicken Sie auf Stopp, um bearbeitbaren Text in den Entwurf einzufügen. Kein Konto, kein API-Schlüssel und keine Gebühren; Audio bleibt auf diesem Computer. TinyASR kann Text nicht vorlesen.",
+    "description": "Kostenlose, schnelle und genaue lokale Spracherkennung für DeepSeek Harness auf Basis von TinyASR (75 Sprachen in 38 Bedarfs-Paketen). Wählen Sie vor der Installation in Discover ein Sprachpaket oder fügen Sie weitere Pakete in der Plugin-Karte hinzu; Oberfläche, Plugin-Karte und Dokumentation sind in 8 DSH-Sprachen verfügbar. Klicken Sie auf das Mikrofon neben Senden, sprechen Sie und klicken Sie auf Stopp, um bearbeitbaren Text in den Entwurf einzufügen. Kein Konto, kein API-Schlüssel und keine Gebühren; Audio bleibt auf diesem Computer. TinyASR kann Text nicht vorlesen.",
     "detail": "docs/DETAIL.de.md"
   }
 }

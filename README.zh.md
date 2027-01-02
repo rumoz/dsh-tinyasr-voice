@@ -11,36 +11,36 @@
 
 ![TinyASR 语音输入预览：在 DeepSeek Harness 消息输入框中显示口述文字和发送按钮旁高亮的麦克风](docs/preview.webp)
 
-`dsh-tinyasr-voice` 是一个免费的开源插件，为 DSH 的消息输入框添加一个麦克风按钮。**支持全部 37 个当前 TinyASR 语言包——75 种语言和文字变体。** 安装前在 Discover 中选择一个语言包版本，或者安装任意版本后再在插件卡片中添加更多语言包。使用已安装的语言口述，按下 Stop，在草稿中检查可编辑的转录文本，然后自行发送。
+`dsh-tinyasr-voice` 是一个免费的开源插件，为 DSH 的消息输入框添加一个麦克风按钮。**支持全部 38 个当前 TinyASR 语言包——75 种语言和文字变体。** 安装前在 Discover 中选择一个语言包版本，或者安装任意版本后再在插件卡片中添加更多语言包。使用已安装的语言口述，按下 Stop，在草稿中检查可编辑的转录文本，然后自行发送。
 
-**预先选定的语言包绝不会移除或禁用任何语言。** 它只决定首先下载哪个语言包。该语言包中的每种语言都会保持可用，并可在插件卡片中选择。例如，`en-ru-uk` 提供英语、俄语和乌克兰语；在它们之间切换无需额外下载。任何版本都可以用同样的方式添加所有其他语言包。
+**预先选定的语言包绝不会移除或禁用任何语言。** 它只决定首先下载哪个语言包。该语言包中的每种语言都会保持可用，并可在插件卡片中选择。例如，`en-ru-uk` 提供俄语和乌克兰语，英语则位于独立的 `en` 语言包中；语言包缓存后，切换语言无需额外下载。任何版本都可以用同样的方式添加所有其他语言包。
 
 > 社区插件。与 DeepSeek 或 Telegram Messenger 无关联，也未获其认可。
 
 ## 为什么选择 TinyASR 语音输入？
 
-- **75 种语言，一个插件。** 上游 TinyASR 提供 37 个当前的 INT4 语言包（每个约 30–38 MiB），覆盖 75 种语言和文字变体。此 DSH 插件提供所有这些语言包：在安装前选择版本，或在插件卡片中切换语言并下载额外的语言包。
+- **75 种语言，一个插件。** 上游 TinyASR 提供 38 个当前的 INT4 语言包（每个约 30–38 MiB），覆盖 75 种语言和文字变体。此 DSH 插件提供所有这些语言包：在安装前选择版本，或在插件卡片中切换语言并下载额外的语言包。
 - **免费且开源。** 该插件采用 GPL-3.0-or-later 许可证。无需账户、API 密钥、订阅或按分钟计费的云服务费用。
 - **快速的设备端识别。** 上游报告称，在 Apple Silicon M5 Pro（4 线程）上最高可达约 155× 实时速度，而在完整上下文模式下使用单线程 WebAssembly 时约为 65×。在 Apple M1 Pro 上本地实测，加载一个语言包约需 0.4 秒，随后一段 3.5 秒的短语约 0.7 秒完成转录，一段 125 秒的录音约需 7.5 秒。
-- **清晰、准确的文本。** TinyASR 通过 `tinypar` 添加标点符号和大小写。上游模型卡片报告称，FLEURS 俄语的 WER 为 5.1%，Common Voice 17 俄语为 7.6%，FLEURS 英语为 7.8%，Common Voice 17 英语为 13.5%；上游[基准测试](https://dkaraush.github.io/tinyasr/benchmark.html)覆盖每个语言包。
+- **清晰、准确的文本。** TinyASR 通过 `tinypar` 添加标点符号和大小写。上游模型卡片报告称，FLEURS 俄语的 WER 为 5.1%，Common Voice 17 俄语为 7.6%，FLEURS 英语为 5.8%，Common Voice 17 英语为 9.9%；上游[基准测试](https://dkaraush.github.io/tinyasr/benchmark.html)覆盖每个语言包。
 - **选择任何受支持的语言。** 插件卡片列出了全部 75 种语言和变体。选择尚未缓存其语言包的语言时，提供程序卡片中会显示 **Download and prepare**，并可选择来源（Hugging Face / HF-Mirror）、查看实测进度和取消。语言包经过 SHA-256 校验、缓存并重复使用。
 - **界面和文档提供 8 种语言。** 插件卡片和 UI 跟随 DSH 的语言选择，并提供英语、俄语、简体中文、日语、西班牙语、法语、德语和葡萄牙语的本地化版本。使用上方的语言切换器打开相应的 README。
 - **设计上注重隐私。** 音频在运行 DSH 的机器上本地处理，绝不会上传。只有模型语言包会在识别前从固定的 Hugging Face 修订版下载；之后所选语言包即可离线工作。
 
 ## TinyASR 上游与本插件的对比
 
-以下对比基于[上游 TinyASR README](https://github.com/dkaraush/tinyasr#readme) 和本仓库。上游存储了 38 个 `.tzf.gz` 文件；其当前 Web 客户端提供 37 个语言包，覆盖 75 种语言和变体，这正是本插件支持的集合。
+以下对比基于[上游 TinyASR README](https://github.com/dkaraush/tinyasr#readme) 和本仓库。上游存储了 39 个 `.tzf.gz` 文件；其当前 Web 客户端提供 38 个语言包，覆盖 75 种语言和变体，这正是本插件支持的集合。
 
 | 能力 | TinyASR 上游 | 此 DSH 插件 |
 |---|---|---|
-| 语音识别语言 | 37 个当前语言包，覆盖 **75 种语言和文字变体**（仓库中有 38 个 `.tzf.gz` 文件，其中包括当前 Web 客户端未列出的旧版 `en-fa` 语言包） | 通过 37 个 Discover 版本和卡片内下载支持**全部 37 个当前语言包**。安装前选择一个语言包，然后在插件卡片中选择语言即可添加任何其他语言包。 |
+| 语音识别语言 | 38 个当前语言包，覆盖 **75 种语言和文字变体**（仓库中有 39 个 `.tzf.gz` 文件，其中包括当前 Web 客户端未列出的旧版 `en-fa` 语言包） | 通过 38 个 Discover 版本和卡片内下载支持**全部 38 个当前语言包**。安装前选择一个语言包，然后在插件卡片中选择语言即可添加任何其他语言包。 |
 | 语言识别 | `tinylid`：78 种口语语言，经 Silero VAD 过滤 | `tinylid` 在当前语言包所含语言之间进行选择，并为极短片段提供原始音频概率回退。 |
 | 识别模式 | 实时流式传输，支持部分文本、话语结束检测以及完整上下文的二次处理 | 在浏览器中录音，然后在按下 Stop 后使用完整上下文处理对完整录音进行转录。计时器和自动停止：1、2、3、5 或 10 分钟。 |
 | 输出 | 标点符号、大小写、词级时间戳、段落拆分 | 通过 `tinypar` 提供标点符号、大小写和段落拆分；DSH UI 中不显示词级时间戳。 |
 | 语音活动检测 | 内置 Silero VAD | Silero VAD 随包提供，并由 TinyASR 和 `tinylid` 使用。 |
 | 速度 | 上游基准测试：Apple M5 Pro（4 线程）上约 155× 实时速度，单线程 WASM 约 65× | 在 Apple M1 Pro 上实测：语言包加载约 0.4 秒，3.5 秒的短语约 0.7 秒，125 秒的录音约 7.5 秒。 |
 | 运行时 | 带 C API 的 Rust 库，原生多线程、WebAssembly SIMD 和 relaxed SIMD | Node.js worker 中的官方单线程 WebAssembly 构建；安装时无需 Python、Rust 或编译器。 |
-| 语言包交付 | 语言包位于仓库 / Hugging Face 中 | 37 个自包含的 Discover 版本携带共享插件代码和资产；所选 `~30–38 MiB` 语言包在激活时或在插件卡片中选择时下载，经 SHA-256 校验并缓存。 |
+| 语言包交付 | 语言包位于仓库 / Hugging Face 中 | 38 个自包含的 Discover 版本携带共享插件代码和资产；所选 `~30–38 MiB` 语言包在激活时或在插件卡片中选择时下载，经 SHA-256 校验并缓存。 |
 | 许可证与费用 | Apache-2.0，免费且开源 | GPL-3.0-or-later；无需账户、API 密钥、订阅或按分钟计费的云服务费用。 |
 
 **仍存在的差异：** 此 DSH 集成尚未呈现 TinyASR 的实时部分流式传输、话语结束事件或词级时间戳，并且使用的是单线程 WebAssembly 运行时而非原生多线程。这些是 UI/运行时层面的增强，而非缺少语言覆盖。
@@ -49,7 +49,7 @@
 
 | 组件 | 支持情况 |
 |---|---|
-| **语音识别** | **全部 37 个当前 TinyASR 语言包——75 种语言和文字变体**；在当前语言包内支持所选语言和自动检测 |
+| **语音识别** | **全部 38 个当前 TinyASR 语言包——75 种语言和文字变体**；在当前语言包内支持所选语言和自动检测 |
 | **界面和文档** | **8 种 DSH 语言：**英语、俄语、简体中文、日语、西班牙语、法语、德语、葡萄牙语 |
 | **DeepSeek Harness** | **0.4.1-alpha.2** — 针对此精确版本构建并测试 |
 | 声明的范围 | `engines.dsh: ^0.4.0-rc.1`（DSH 在安装时检查） |
@@ -75,7 +75,7 @@
    ```
 
    DSH 从默认分支读取 `index.json`。
-4. 搜索 **TinyASR**。Discover 会显示 **37 个语言包版本**，每个版本以其包含的语言命名，例如 **TinyASR voice input — English, Russian, and Ukrainian** 或 **TinyASR voice input — Chinese**。
+4. 搜索 **TinyASR**。Discover 会显示 **38 个语言包版本**，每个版本以其包含的语言命名，例如 **TinyASR voice input — English** 或 **TinyASR voice input — Chinese**。
 5. 选择包含所需语言的版本并点击 **Install**。确认信息会固定该版本的提交和 `packs/<pack-id>` 源目录。
 
 每个版本都是一个自包含的包，包含共享插件代码和资产以及预先选定的语言包。激活后，所选语言包会自动从固定的 Hugging Face 修订版（或 HF-Mirror）下载，按其 SHA-256 校验并缓存。进度和取消会显示在插件卡片中。无需手动下载。
@@ -90,7 +90,7 @@
 git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 ```
 
-根包安装共享核心，并默认使用 `en-ru-uk` 语言包，该语言包会在激活时自动下载。核心安装大小约为 8 MiB；所选语言包（约 30–38 MiB）会在激活后下载并缓存到包外。若要使用本地克隆从另一个语言包开始，请改为添加 [`packs/`](packs/) 下的相应目录。
+根包安装共享核心，并默认使用 `en-ru-uk` 语言包，该语言包会在激活时自动下载。核心安装大小约为 8 MiB；所选语言包（约 30–38 MiB）会在激活后下载并缓存到包外。若要使用本地克隆从另一个语言包开始，请改为添加 [`packs/`](packs/) 下的相应目录。 英语由独立的 `en` 语言包提供。
 
 最新的打包核心归档附在 [GitHub Releases](https://github.com/rumoz/dsh-tinyasr-voice/releases) 上。请使用已发布的 `SHA256SUMS.txt` 进行校验。
 
@@ -123,7 +123,7 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 
 ### 语言包缓存
 
-语言包元数据固定在 [`packs.json`](packs.json) 中：来自 `TelegramMessenger/TinyASR` 的 37 个当前语言包，修订版 `688bb321efd4609a4ff1378647faba0a6ce4e48e`，包含确切的字节大小和 SHA-256 摘要。只有完整下载同时匹配大小和 SHA-256 后，语言包才会被写入。
+语言包元数据固定在 [`packs.json`](packs.json) 中：来自 `TelegramMessenger/TinyASR` 的 38 个当前语言包，修订版 `cff162d1ec1a8cd3bd18ad1ac893c5718f9a4f98`，包含确切的字节大小和 SHA-256 摘要。只有完整下载同时匹配大小和 SHA-256 后，语言包才会被写入。
 
 缓存的语言包位于 `$DSH_HOME/cache/tinyasr-voice/packs`（通常为 `~/.dsh/cache/tinyasr-voice/packs`），并由每个已安装的 TinyASR 版本共享。要添加语言包，请在插件卡片中选择其任意一种语言；下载后，该语言包中的所有语言都可用，无需再次下载。`modelOrigins` 提供程序配置可以限制或扩展下载来源；默认接受 `https://huggingface.co` 和 `https://hf-mirror.com`。
 
@@ -164,28 +164,28 @@ git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 | [`src/voice-ui.client.js`](src/voice-ui.client.js) | 基于 DSH 的 `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2 客户端的修改版 MIT fork：计时器、30 秒警告、自动停止提示、时长选择器、全部 75 种语言的人类可读名称、八种语言的字符串、按此插件键控的设置。 |
 | [`lib/`](lib/) | `npm run build` 的构建输出；已提交，因此 Git/npm 安装无需构建步骤即可工作。包导出指向此处。 |
 | [`cordis.patch.yml`](cordis.patch.yml) | 根/核心注册：提供程序配置 `defaultPack: en-ru-uk`、`autoDownload: true`、随附的 `speech-to-text` 和 `api-speech-to-text` 主机以及共享客户端行。 |
-| [`packs.json`](packs.json) | 37 个当前上游语言包的固定目录：ID、文件、语言代码、大小、SHA-256 摘要、Hugging Face 修订版和来源。 |
-| [`packs/<id>/`](packs/) | 37 个生成的自包含 Discover 版本。每个版本都携带共享插件代码和资产，以及本地化元数据、预览、图标和一个选择 `defaultPack` 以自动下载的补丁。 |
+| [`packs.json`](packs.json) | 38 个当前上游语言包的固定目录：ID、文件、语言代码、大小、SHA-256 摘要、Hugging Face 修订版和来源。 |
+| [`packs/<id>/`](packs/) | 38 个生成的自包含 Discover 版本。每个版本都携带共享插件代码和资产，以及本地化元数据、预览、图标和一个选择 `defaultPack` 以自动下载的补丁。 |
 | [`models/`](models/) | 捆绑在核心中的共享 TinyASR 资产：Silero VAD、`tinypar` 和 `tinylid`（gzip，已验证 SHA-256）。语言包不存储在 Git 中。 |
 | [`runtime/`](runtime/) | 未修改的上游 TinyASR 10 WebAssembly 构建（SIMD relaxed 和 SIMD fallback）。 |
 | [`locale/*.json`](locale/) | 插件管理器中全部八种 DSH 语言的标题与描述：`en`、`ru`、`zh`、`ja`、`es`、`fr`、`de`、`pt`。 |
 | [`docs/`](docs/) | 插件预览图片（`preview.webp`）以及由 `meta.detail` 引用的本地化单图详情文档。 |
 | [`scripts/build.mjs`](scripts/build.mjs) | 将 `src/*.js` 复制到 `lib/*.js`，并检查客户端标识。 |
-| [`scripts/build-variants.mjs`](scripts/build-variants.mjs) | 根据 `packs.json` 重新生成全部 37 个 `packs/<id>/` 版本。 |
+| [`scripts/build-variants.mjs`](scripts/build-variants.mjs) | 根据 `packs.json` 重新生成全部 38 个 `packs/<id>/` 版本。 |
 | [`scripts/build-index.mjs`](scripts/build-index.mjs) | 从生成的版本和固定的提交构建 Discover `index.json`。 |
 | [`scripts/check-client.mjs`](scripts/check-client.mjs) | 对客户端 fork 标记和构建产物新鲜度的静态契约检查。 |
-| [`scripts/check-packs.mjs`](scripts/check-packs.mjs) | 校验 37 个语言包的目录、生成的版本、共享核心资产和包含 37 个条目的索引。 |
+| [`scripts/check-packs.mjs`](scripts/check-packs.mjs) | 校验 38 个语言包的目录、生成的版本、共享核心资产和包含 38 个条目的索引。 |
 | [`scripts/check-localization.mjs`](scripts/check-localization.mjs) | 校验八个 locale 文件、八种 README 翻译、语言切换器和单图详情文档。 |
 | [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | 验证共享模型和 WASM 文件的 SHA-256。 |
 | [`scripts/transcribe.mjs`](scripts/transcribe.mjs) | 使用与提供程序相同的 `lib/worker.js` 和语言包缓存的 CLI 诊断工具。 |
 | [`tests/provider-smoke.mjs`](tests/provider-smoke.mjs) | 可复现的 RU/EN 测试、语言包路由/未准备状态、排队、空闲释放和取消。 |
 | [`tests/pack-download-smoke.mjs`](tests/pack-download-smoke.mjs) | 针对进度、来源回退、SHA-256 拒绝和缓存复用的本地 HTTP 测试。 |
-| [`index.json`](index.json) | 用于 Discover 的 DSH 插件市场索引格式 1：37 个固定到某个提交并包含 `engines.dsh` 的语言包版本。 |
+| [`index.json`](index.json) | 用于 Discover 的 DSH 插件市场索引格式 1：38 个固定到某个提交并包含 `engines.dsh` 的语言包版本。 |
 | [`.github/workflows/`](.github/workflows/) | 推送/PR 上的 CI 以及标签驱动的发布资产（`.tgz` + `SHA256SUMS.txt`）。 |
 
 ### 构建与测试
 
-要求：Node.js 22 或更新版本以及 npm。共享核心没有 npm 运行时依赖。测试套件需要 `en-ru-uk` 语言包；如果存在缓存副本则使用它，否则从固定修订版下载。
+要求：Node.js 22 或更新版本以及 npm。共享核心没有 npm 运行时依赖。测试套件需要 `en-ru-uk` 和 `en` 语言包；如果存在缓存副本则使用它们，否则从固定修订版下载。
 
 ```bash
 npm ci
@@ -215,7 +215,7 @@ git add index.json && git commit -m "chore: publish pack index"
 ## 限制
 
 - **TinyASR 是 ASR，不是 TTS。** 模型和 `dkaraush/tinyasr` 都不能朗读文本。DSH 有单独的 **Read aloud** 功能，使用 DeepSeek TTS，与此插件无关。
-- **每次安装只使用一个 Discover 版本。** 安装一个语言包版本；在其插件卡片中添加更多语言包，而不是再安装第二个版本。全部 37 个当前上游语言包均可用。仓库中的第 38 个旧版 `en-fa.tzf.gz` 文件未被上游当前 Web 客户端列出，也未提供。
+- **每次安装只使用一个 Discover 版本。** 安装一个语言包版本；在其插件卡片中添加更多语言包，而不是再安装第二个版本。全部 38 个当前上游语言包均可用。仓库中的第 39 个旧版 `en-fa.tzf.gz` 文件未被上游当前 Web 客户端列出，也未提供。
 - **首次使用新语言包需要下载。** 共享核心很小；每个语言包约 30–38 MiB，会在激活时或在卡片中选择时下载。在语言包缓存之前，需要连接 Hugging Face 或 HF-Mirror 的网络；缓存的语言包可离线工作。所有下载都固定到某个修订版，并通过大小和 SHA-256 校验。
 - 单次录音使用插件卡片中选择的时长（**1、2、3、5 或 10 分钟；默认 10**）。达到所选限制时，当前录音会在事先警告和停止后提示的情况下停止；要继续，请再录一段，它会插入到光标处。服务器端上限可按上文所述进行配置。
 - 切换到其他 DSH 窗口或隐藏标签页会取消正在进行的录音且不会给出消息。请在切换应用前完成口述。
@@ -229,6 +229,6 @@ git add index.json && git commit -m "chore: publish pack index"
 
 该插件在 **GPL-3.0-or-later** 下分发。TinyASR 及其模型/运行时在 **Apache-2.0** 下分发。参见 [LICENSE](LICENSE) 和 [LICENSE.tinyasr](LICENSE.tinyasr)。Silero VAD 为 MIT（[LICENSE.silero-vad](LICENSE.silero-vad)）。浏览器部分是基于 DSH 采用 MIT 许可的语音输入客户端的修改版 fork（[LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)）；修改内容列于 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
-模型来源：[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)，修订版 `688bb321efd4609a4ff1378647faba0a6ce4e48e`。运行时来源：[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)，提交 `82df8aaa266baacd80f54f80459028dd24e55b31`。语言包摘要位于 [`packs.json`](packs.json)；共享资产摘要位于 [`models/README.md`](models/README.md) 和 [`runtime/README.md`](runtime/README.md)。
+模型来源：[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)，修订版 `cff162d1ec1a8cd3bd18ad1ac893c5718f9a4f98`。运行时来源：[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)，提交 `8fe38ebb62eb4a3e20956a19eebe41331d333bcf`。语言包摘要位于 [`packs.json`](packs.json)；共享资产摘要位于 [`models/README.md`](models/README.md) 和 [`runtime/README.md`](runtime/README.md)。
 
 有关发布历史，请参见 [CHANGELOG.md](CHANGELOG.md)；有关开发工作流，请参见 [CONTRIBUTING.md](CONTRIBUTING.md)；有关私下报告漏洞，请参见 [SECURITY.md](SECURITY.md)。

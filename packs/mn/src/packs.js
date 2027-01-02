@@ -94,7 +94,7 @@ export async function downloadPack(catalog, pack, options) {
       const response = await fetch(packUrl(catalog, pack, source), {
         redirect: 'follow',
         signal,
-        headers: { 'user-agent': 'dsh-tinyasr-voice/1.4' },
+        headers: { 'user-agent': 'dsh-tinyasr-voice/1.5' },
       });
       if (!response.ok || !response.body) {
         throw new Error(`HTTP ${response.status} ${response.statusText} from ${source}`);

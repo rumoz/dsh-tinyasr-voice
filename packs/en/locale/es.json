@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Entrada de voz TinyASR — Inglés",
+    "description": "Entrada de voz TinyASR con el paquete de idioma Inglés preseleccionado. Instala el complemento autocontenido y descarga este paquete automáticamente; otros idiomas de TinyASR pueden añadirse después en la tarjeta del complemento.",
+    "detail": "docs/DETAIL.md"
+  }
+}

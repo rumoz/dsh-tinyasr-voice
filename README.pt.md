@@ -11,36 +11,36 @@
 
 ![Pré-visualização da Entrada de voz TinyASR: texto ditado e microfone destacado junto a Enviar no campo de mensagem do DeepSeek Harness](docs/preview.webp)
 
-`dsh-tinyasr-voice` é um plugin gratuito e de código aberto que adiciona um botão de microfone ao campo de mensagem do DSH. **Todos os 37 pacotes de idioma atuais do TinyASR — 75 idiomas e variantes de escrita — são suportados.** Escolha uma edição de pacote de idioma no Discover antes de instalar, ou instale qualquer edição e adicione mais pacotes posteriormente na ficha do plugin. Dite num idioma instalado, prima Parar, reveja a transcrição editável no rascunho e envie-a manualmente.
+`dsh-tinyasr-voice` é um plugin gratuito e de código aberto que adiciona um botão de microfone ao campo de mensagem do DSH. **Todos os 38 pacotes de idioma atuais do TinyASR — 75 idiomas e variantes de escrita — são suportados.** Escolha uma edição de pacote de idioma no Discover antes de instalar, ou instale qualquer edição e adicione mais pacotes posteriormente na ficha do plugin. Dite num idioma instalado, prima Parar, reveja a transcrição editável no rascunho e envie-a manualmente.
 
-**Um pacote pré-selecionado nunca remove nem desativa idiomas.** Decide apenas qual pacote é transferido primeiro. Todos os idiomas desse pacote continuam disponíveis e selecionáveis na ficha do plugin. Por exemplo, `en-ru-uk` disponibiliza inglês, russo e ucraniano; alternar entre eles não requer qualquer transferência adicional. Qualquer edição pode adicionar todos os outros pacotes da mesma forma.
+**Um pacote pré-selecionado nunca remove nem desativa idiomas.** Decide apenas qual pacote é transferido primeiro. Todos os idiomas desse pacote continuam disponíveis e selecionáveis na ficha do plugin. Por exemplo, `en-ru-uk` disponibiliza russo e ucraniano, enquanto o inglês tem o seu próprio pacote `en`; depois de os pacotes estarem em cache, alternar de idioma não exige transferências adicionais. Qualquer edição pode adicionar todos os outros pacotes da mesma forma.
 
 > Plugin da comunidade. Sem afiliação nem aprovação da DeepSeek ou da Telegram Messenger.
 
 ## Por que escolher a Entrada de voz TinyASR?
 
-- **75 idiomas, um plugin.** O TinyASR upstream disponibiliza 37 pacotes de idioma INT4 atuais (cerca de 30–38 MiB cada) que abrangem 75 idiomas e variantes de escrita. Este plugin DSH oferece todos esses pacotes: escolha uma edição antes da instalação ou mude de idioma e transfira pacotes adicionais na ficha do plugin.
+- **75 idiomas, um plugin.** O TinyASR upstream disponibiliza 38 pacotes de idioma INT4 atuais (cerca de 30–38 MiB cada) que abrangem 75 idiomas e variantes de escrita. Este plugin DSH oferece todos esses pacotes: escolha uma edição antes da instalação ou mude de idioma e transfira pacotes adicionais na ficha do plugin.
 - **Gratuito e de código aberto.** O plugin está licenciado sob GPL-3.0-or-later. Não é necessária qualquer conta, chave API, subscrição ou taxa de nuvem por minuto.
 - **Reconhecimento rápido no dispositivo.** O upstream indica até ~155× em tempo real num Apple Silicon M5 Pro (4 threads) e ~65× com WebAssembly de thread única em modo de contexto completo. Medido localmente num Apple M1 Pro, o carregamento de um pacote demora cerca de 0,4 segundos, uma frase de 3,5 segundos é depois transcrita em cerca de 0,7 segundos e uma gravação de 125 segundos em cerca de 7,5 segundos.
-- **Texto claro e preciso.** O TinyASR adiciona pontuação e maiúsculas através do `tinypar`. A ficha do modelo original indica uma taxa de erro de palavras (WER) de 5,1 % em FLEURS russo, 7,6 % em Common Voice 17 russo, 7,8 % em FLEURS inglês e 13,5 % em Common Voice 17 inglês; o [benchmark upstream](https://dkaraush.github.io/tinyasr/benchmark.html) abrange todos os pacotes de idioma.
+- **Texto claro e preciso.** O TinyASR adiciona pontuação e maiúsculas através do `tinypar`. A ficha do modelo original indica uma taxa de erro de palavras (WER) de 5,1 % em FLEURS russo, 7,6 % em Common Voice 17 russo, 5,8 % em FLEURS inglês e 9,9 % em Common Voice 17 inglês; o [benchmark upstream](https://dkaraush.github.io/tinyasr/benchmark.html) abrange todos os pacotes de idioma.
 - **Escolha qualquer idioma suportado.** A ficha do plugin lista todos os 75 idiomas e variantes. Ao selecionar um idioma cujo pacote ainda não está em cache, é apresentado **Baixe e prepare** na ficha do fornecedor, com seleção da origem (Hugging Face / HF-Mirror), progresso medido e cancelamento. Os pacotes são verificados por SHA-256, colocados em cache e reutilizados.
 - **Interface e documentação em 8 idiomas.** A ficha do plugin e a UI seguem a seleção de idioma do DSH e estão localizadas em inglês, russo, chinês simplificado, japonês, espanhol, francês, alemão e português. Utilize o seletor de idioma acima para abrir o README correspondente.
 - **Privado desde a conceção.** O áudio é processado localmente no computador que executa o DSH e nunca é carregado. Apenas os pacotes de modelos são transferidos, a partir da revisão fixada do Hugging Face, antes do reconhecimento; depois disso, o pacote selecionado funciona offline.
 
 ## TinyASR upstream em comparação com este plugin
 
-A comparação baseia-se no [README do TinyASR upstream](https://github.com/dkaraush/tinyasr#readme) e neste repositório. O upstream armazena 38 ficheiros `.tzf.gz`; o seu cliente web atual expõe 37 pacotes que abrangem 75 idiomas e variantes, que é o conjunto suportado por este plugin.
+A comparação baseia-se no [README do TinyASR upstream](https://github.com/dkaraush/tinyasr#readme) e neste repositório. O upstream armazena 39 ficheiros `.tzf.gz`; o seu cliente web atual expõe 38 pacotes que abrangem 75 idiomas e variantes, que é o conjunto suportado por este plugin.
 
 | Capacidade | TinyASR upstream | Este plugin DSH |
 |---|---|---|
-| Idiomas de reconhecimento de fala | 37 pacotes atuais que abrangem **75 idiomas e variantes de escrita** (38 ficheiros `.tzf.gz` no repositório, incluindo o pacote legado `en-fa` não listado pelo cliente web atual) | **Todos os 37 pacotes atuais** através de 37 edições Discover e transferências na ficha do plugin. Escolha um pacote antes da instalação e depois adicione quaisquer outros pacotes selecionando um idioma na ficha do plugin. |
+| Idiomas de reconhecimento de fala | 38 pacotes atuais que abrangem **75 idiomas e variantes de escrita** (39 ficheiros `.tzf.gz` no repositório, incluindo o pacote legado `en-fa` não listado pelo cliente web atual) | **Todos os 38 pacotes atuais** através de 38 edições Discover e transferências na ficha do plugin. Escolha um pacote antes da instalação e depois adicione quaisquer outros pacotes selecionando um idioma na ficha do plugin. |
 | Identificação de idioma | `tinylid`: 78 idiomas falados, filtrados pelo Silero VAD | `tinylid` escolhe entre os idiomas do pacote ativo, com uma alternativa baseada na probabilidade do áudio bruto para gravações muito curtas. |
 | Modo de reconhecimento | Streaming em direto com texto parcial, deteção do fim da intervenção e uma segunda passagem de contexto completo | Grava no navegador e depois transcreve a gravação completa após Parar com a passagem de contexto completo. Temporizador e paragem automática: 1, 2, 3, 5 ou 10 minutos. |
 | Saída | Pontuação, maiúsculas, marcas temporais das palavras, divisão em parágrafos | Pontuação, maiúsculas e divisão em parágrafos através do `tinypar`; as marcas temporais das palavras não são mostradas na UI do DSH. |
 | Deteção de atividade de voz | Silero VAD integrado | O Silero VAD está incluído e é utilizado pelo TinyASR e pelo `tinylid`. |
 | Velocidade | Benchmarks upstream: ~155× em tempo real num Apple M5 Pro (4 threads), ~65× com WASM de thread única | Medido num Apple M1 Pro: ~0,4 s para carregar o pacote, ~0,7 s para uma frase de 3,5 segundos, ~7,5 s para uma gravação de 125 segundos. |
 | Runtime | Biblioteca Rust com API C, multi-threading nativo, WebAssembly SIMD e relaxed SIMD | Build WebAssembly oficial de thread única num worker Node.js; não é necessário Python, Rust nem compilador na instalação. |
-| Distribuição dos pacotes | Os pacotes de idioma residem no repositório / Hugging Face | 37 edições Discover autónomas incluem o código e os recursos partilhados do plugin; o pacote selecionado `~30–38 MiB` é transferido na ativação ou quando escolhido na ficha do plugin, verificado por SHA-256 e colocado em cache. |
+| Distribuição dos pacotes | Os pacotes de idioma residem no repositório / Hugging Face | 38 edições Discover autónomas incluem o código e os recursos partilhados do plugin; o pacote selecionado `~30–38 MiB` é transferido na ativação ou quando escolhido na ficha do plugin, verificado por SHA-256 e colocado em cache. |
 | Licença e custo | Apache-2.0, gratuito e de código aberto | GPL-3.0-or-later; sem conta, chave API, subscrição ou taxa de nuvem por minuto. |
 
 **Diferenças restantes:** Esta integração DSH ainda não apresenta o streaming em direto com texto parcial, os eventos de fim de intervenção nem as marcas temporais por palavra do TinyASR, e utiliza o runtime WebAssembly de thread única em vez de multi-threading nativo. Trata-se de melhorias de UI/runtime, não de cobertura de idiomas em falta.
@@ -49,7 +49,7 @@ A comparação baseia-se no [README do TinyASR upstream](https://github.com/dkar
 
 | Componente | Suporte |
 |---|---|
-| **Reconhecimento de fala** | **Todos os 37 pacotes atuais do TinyASR — 75 idiomas e variantes de escrita**; idioma selecionado e deteção automática dentro do pacote ativo |
+| **Reconhecimento de fala** | **Todos os 38 pacotes atuais do TinyASR — 75 idiomas e variantes de escrita**; idioma selecionado e deteção automática dentro do pacote ativo |
 | **Interface e documentação** | **8 idiomas do DSH:** inglês, russo, chinês simplificado, japonês, espanhol, francês, alemão, português |
 | **DeepSeek Harness** | **0.4.1-alpha.2** — compilado e testado nesta versão exata |
 | Intervalo declarado | `engines.dsh: ^0.4.0-rc.1` (o DSH verifica-o na instalação) |
@@ -75,7 +75,7 @@ O repositório é simultaneamente o pacote central partilhado, um conjunto de ed
    ```
 
    O DSH lê o `index.json` a partir do ramo predefinido.
-4. Pesquise por **TinyASR**. O Discover mostra **37 edições de pacotes de idioma**, cada uma com os seus idiomas no título, por exemplo **Entrada de voz TinyASR — Inglês, Russo e Ucraniano** ou **Entrada de voz TinyASR — Chinês**.
+4. Pesquise por **TinyASR**. O Discover mostra **38 edições de pacotes de idioma**, cada uma com os seus idiomas no título, por exemplo **Entrada de voz TinyASR — Inglês** ou **Entrada de voz TinyASR — Chinês**.
 5. Selecione a edição para os idiomas de que necessita e clique em **Install**. A confirmação fixa o commit dessa edição e o diretório de origem `packs/<pack-id>`.
 
 Cada edição é um pacote autónomo com o código e os recursos partilhados do plugin e um pacote pré-selecionado. Após a ativação, o pacote escolhido é transferido automaticamente da revisão fixada do Hugging Face (ou HF-Mirror), verificado em relação ao seu SHA-256 e colocado em cache. O progresso e o cancelamento são apresentados na ficha do plugin. Não é necessária qualquer transferência manual.
@@ -90,7 +90,7 @@ Clone o repositório (ou extraia o arquivo da versão) e selecione o respetivo d
 git clone https://github.com/rumoz/dsh-tinyasr-voice.git
 ```
 
-O pacote raiz instala o núcleo partilhado e usa por predefinição o pacote `en-ru-uk`, que é transferido automaticamente na ativação. A instalação do núcleo ocupa cerca de 8 MiB; o pacote de idioma selecionado (~30–38 MiB) é transferido após a ativação e colocado em cache fora do pacote. Para começar com outro pacote a partir de um clone local, adicione em vez disso o diretório correspondente em [`packs/`](packs/).
+O pacote raiz instala o núcleo partilhado e usa por predefinição o pacote `en-ru-uk`, que é transferido automaticamente na ativação. A instalação do núcleo ocupa cerca de 8 MiB; o pacote de idioma selecionado (~30–38 MiB) é transferido após a ativação e colocado em cache fora do pacote. Para começar com outro pacote a partir de um clone local, adicione em vez disso o diretório correspondente em [`packs/`](packs/). O inglês é disponibilizado pelo pacote dedicado `en`.
 
 O arquivo mais recente do pacote central está anexado às [GitHub Releases](https://github.com/rumoz/dsh-tinyasr-voice/releases). Verifique-o com o `SHA256SUMS.txt` publicado.
 
@@ -123,7 +123,7 @@ O idioma predefinido é `auto`. Para fixar um idioma sem a UI, defina `language`
 
 ### Cache de pacotes de idioma
 
-Os metadados dos pacotes estão fixados em [`packs.json`](packs.json): 37 pacotes atuais de `TelegramMessenger/TinyASR`, revisão `688bb321efd4609a4ff1378647faba0a6ce4e48e`, com tamanhos exatos em bytes e resumos SHA-256. Um pacote só é escrito depois de a transferência completa corresponder tanto ao tamanho como ao SHA-256.
+Os metadados dos pacotes estão fixados em [`packs.json`](packs.json): 38 pacotes atuais de `TelegramMessenger/TinyASR`, revisão `cff162d1ec1a8cd3bd18ad1ac893c5718f9a4f98`, com tamanhos exatos em bytes e resumos SHA-256. Um pacote só é escrito depois de a transferência completa corresponder tanto ao tamanho como ao SHA-256.
 
 Os pacotes em cache residem em `$DSH_HOME/cache/tinyasr-voice/packs` (normalmente `~/.dsh/cache/tinyasr-voice/packs`) e são partilhados por todas as edições TinyASR instaladas. Para adicionar um pacote, selecione qualquer um dos seus idiomas na ficha do plugin; depois de transferido, todos os idiomas desse pacote ficam disponíveis sem outra transferência. A configuração `modelOrigins` do fornecedor pode restringir ou alargar as origens de transferência; tanto `https://huggingface.co` como `https://hf-mirror.com` são aceites por predefinição.
 
@@ -164,28 +164,28 @@ A estrutura segue as convenções de pacotes do DSH: ficheiros de runtime criado
 | [`src/voice-ui.client.js`](src/voice-ui.client.js) | Fork MIT modificado do cliente DSH `@deepseek-ai/dsh-experimental-client-ui-voice-input` 0.4.1-alpha.2: temporizador, aviso de 30 segundos, aviso de paragem automática, seletor de duração, nomes legíveis de todos os 75 idiomas, textos em oito idiomas, definições associadas a este plugin. |
 | [`lib/`](lib/) | Resultado de `npm run build`; versionado para que as instalações Git/npm funcionem sem uma etapa de compilação. As exportações do pacote apontam para aqui. |
 | [`cordis.patch.yml`](cordis.patch.yml) | Registo da raiz/núcleo: configuração do fornecedor `defaultPack: en-ru-uk`, `autoDownload: true`, os Hosts `speech-to-text` e `api-speech-to-text` fornecidos e a linha de cliente partilhada. |
-| [`packs.json`](packs.json) | Catálogo fixado dos 37 pacotes de idioma upstream atuais: IDs, ficheiros, códigos de idioma, tamanhos, resumos SHA-256, revisão do Hugging Face e origens. |
-| [`packs/<id>/`](packs/) | 37 edições Discover autónomas geradas. Cada uma inclui o código e os recursos partilhados do plugin, além de metadados localizados, pré-visualização, ícone e um patch que seleciona `defaultPack` para transferência automática. |
+| [`packs.json`](packs.json) | Catálogo fixado dos 38 pacotes de idioma upstream atuais: IDs, ficheiros, códigos de idioma, tamanhos, resumos SHA-256, revisão do Hugging Face e origens. |
+| [`packs/<id>/`](packs/) | 38 edições Discover autónomas geradas. Cada uma inclui o código e os recursos partilhados do plugin, além de metadados localizados, pré-visualização, ícone e um patch que seleciona `defaultPack` para transferência automática. |
 | [`models/`](models/) | Recursos TinyASR partilhados incluídos no núcleo: Silero VAD, `tinypar` e `tinylid` (gzip, SHA-256 verificado). Os pacotes de idioma não são armazenados no Git. |
 | [`runtime/`](runtime/) | Builds WebAssembly originais do TinyASR 10, sem alterações (SIMD relaxed e fallback SIMD). |
 | [`locale/*.json`](locale/) | Título e descrição do Plugin Manager em todos os oito idiomas do DSH: `en`, `ru`, `zh`, `ja`, `es`, `fr`, `de`, `pt`. |
 | [`docs/`](docs/) | Imagem de pré-visualização do plugin (`preview.webp`) e documentos de detalhe localizados com uma única imagem, referenciados por `meta.detail`. |
 | [`scripts/build.mjs`](scripts/build.mjs) | Copia `src/*.js` para `lib/*.js` e verifica a identidade do cliente. |
-| [`scripts/build-variants.mjs`](scripts/build-variants.mjs) | Regenera todas as 37 edições `packs/<id>/` a partir de `packs.json`. |
+| [`scripts/build-variants.mjs`](scripts/build-variants.mjs) | Regenera todas as 38 edições `packs/<id>/` a partir de `packs.json`. |
 | [`scripts/build-index.mjs`](scripts/build-index.mjs) | Cria o `index.json` do Discover a partir das edições geradas e de um commit fixado. |
 | [`scripts/check-client.mjs`](scripts/check-client.mjs) | Verificações estáticas do contrato dos marcadores do fork de cliente e da atualidade do artefacto compilado. |
-| [`scripts/check-packs.mjs`](scripts/check-packs.mjs) | Valida o catálogo de 37 pacotes, as edições geradas, os recursos partilhados do núcleo e o índice com 37 entradas. |
+| [`scripts/check-packs.mjs`](scripts/check-packs.mjs) | Valida o catálogo de 38 pacotes, as edições geradas, os recursos partilhados do núcleo e o índice com 38 entradas. |
 | [`scripts/check-localization.mjs`](scripts/check-localization.mjs) | Valida os oito ficheiros de locale, as oito traduções do README, os seletores de idioma e os documentos de detalhe com uma única imagem. |
 | [`scripts/verify-assets.mjs`](scripts/verify-assets.mjs) | Verifica o SHA-256 dos ficheiros partilhados de modelos e WASM. |
 | [`scripts/transcribe.mjs`](scripts/transcribe.mjs) | CLI de diagnóstico que utiliza o mesmo `lib/worker.js` e o mesmo cache de pacotes que o fornecedor. |
 | [`tests/provider-smoke.mjs`](tests/provider-smoke.mjs) | Testes reproduzíveis RU/EN, encaminhamento de pacotes/estado não preparado, fila, libertação em inatividade e cancelamento. |
 | [`tests/pack-download-smoke.mjs`](tests/pack-download-smoke.mjs) | Testes HTTP locais para progresso, alternativa entre origens, rejeição por SHA-256 e reutilização do cache. |
-| [`index.json`](index.json) | Formato 1 do índice de mercado de plugins do DSH para Discover: 37 edições de pacotes de idioma fixadas a um commit e a `engines.dsh`. |
+| [`index.json`](index.json) | Formato 1 do índice de mercado de plugins do DSH para Discover: 38 edições de pacotes de idioma fixadas a um commit e a `engines.dsh`. |
 | [`.github/workflows/`](.github/workflows/) | CI em pushes/PRs e artefactos de lançamento acionados por tags (`.tgz` + `SHA256SUMS.txt`). |
 
 ### Compilação e testes
 
-Requisitos: Node.js 22 ou mais recente e npm. O núcleo partilhado não tem dependências de runtime npm. O conjunto de testes necessita do pacote `en-ru-uk`; utiliza uma cópia em cache se existir ou transfere-o da revisão fixada.
+Requisitos: Node.js 22 ou mais recente e npm. O núcleo partilhado não tem dependências de runtime npm. O conjunto de testes necessita dos pacotes `en-ru-uk` e `en`; utiliza cópias em cache se existirem ou transfere-os da revisão fixada.
 
 ```bash
 npm ci
@@ -215,7 +215,7 @@ git add index.json && git commit -m "chore: publish pack index"
 ## Limitações
 
 - **O TinyASR é ASR, não TTS.** Nem o modelo nem `dkaraush/tinyasr` conseguem ler texto em voz alta. O DSH tem uma funcionalidade separada **Read aloud** que usa o DeepSeek TTS e não está relacionada com este plugin.
-- **Uma edição Discover por instalação.** Instale uma edição de pacote de idioma; adicione mais pacotes na respetiva ficha do plugin em vez de instalar uma segunda edição. Todos os 37 pacotes upstream atuais estão disponíveis. O 38.º ficheiro legado `en-fa.tzf.gz` do repositório não é listado pelo cliente web atual do upstream e não é disponibilizado aqui.
+- **Uma edição Discover por instalação.** Instale uma edição de pacote de idioma; adicione mais pacotes na respetiva ficha do plugin em vez de instalar uma segunda edição. Todos os 38 pacotes upstream atuais estão disponíveis. O 39.º ficheiro legado `en-fa.tzf.gz` do repositório não é listado pelo cliente web atual do upstream e não é disponibilizado aqui.
 - **A primeira utilização de um novo pacote requer uma transferência.** O núcleo partilhado é pequeno; cada pacote ocupa ~30–38 MiB e é transferido na ativação ou quando selecionado na ficha. É necessária uma ligação de rede ao Hugging Face ou ao HF-Mirror até o pacote estar em cache; os pacotes em cache funcionam offline. Todas as transferências estão fixadas a uma revisão e são verificadas por tamanho e SHA-256.
 - Uma única gravação usa a duração selecionada na ficha do plugin (**1, 2, 3, 5 ou 10 minutos; predefinição 10**). Ao atingir o limite escolhido, a gravação atual para com um aviso prévio e uma notificação posterior à paragem; para continuar, grave outro fragmento e este será inserido na posição do cursor. O máximo do lado do servidor é configurável conforme descrito acima.
 - Sair da janela do DSH ou ocultar o separador cancela uma gravação ativa sem qualquer mensagem. Termine o ditado antes de mudar de aplicação.
@@ -229,6 +229,6 @@ git add index.json && git commit -m "chore: publish pack index"
 
 O plugin é distribuído sob **GPL-3.0-or-later**. O TinyASR e os seus modelos/runtime são distribuídos sob **Apache-2.0**. Consulte [LICENSE](LICENSE) e [LICENSE.tinyasr](LICENSE.tinyasr). O Silero VAD é MIT ([LICENSE.silero-vad](LICENSE.silero-vad)). A parte do navegador é um fork modificado do cliente de entrada de voz do DSH licenciado sob MIT ([LICENSE.dsh-client-ui-voice-input](LICENSE.dsh-client-ui-voice-input)); as modificações estão listadas em [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-Origem dos modelos: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), revisão `688bb321efd4609a4ff1378647faba0a6ce4e48e`. Origem do runtime: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), commit `82df8aaa266baacd80f54f80459028dd24e55b31`. Os resumos dos pacotes estão em [`packs.json`](packs.json); os resumos dos recursos partilhados estão em [`models/README.md`](models/README.md) e [`runtime/README.md`](runtime/README.md).
+Origem dos modelos: [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), revisão `cff162d1ec1a8cd3bd18ad1ac893c5718f9a4f98`. Origem do runtime: [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr), commit `8fe38ebb62eb4a3e20956a19eebe41331d333bcf`. Os resumos dos pacotes estão em [`packs.json`](packs.json); os resumos dos recursos partilhados estão em [`models/README.md`](models/README.md) e [`runtime/README.md`](runtime/README.md).
 
 Consulte [CHANGELOG.md](CHANGELOG.md) para o histórico de versões, [CONTRIBUTING.md](CONTRIBUTING.md) para o fluxo de desenvolvimento e [SECURITY.md](SECURITY.md) para a comunicação privada de vulnerabilidades.

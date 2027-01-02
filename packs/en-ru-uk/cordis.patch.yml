@@ -1,4 +1,4 @@
-# Generated TinyASR language-pack edition: English, Russian, Ukrainian (en-ru-uk.tzf.gz).
+# Generated TinyASR language-pack edition: Russian, Ukrainian (en-ru-uk.tzf.gz).
 - insert:
     - id: tinyasr-voice
       name: 'dsh-tinyasr-voice-en-ru-uk'

@@ -279,6 +279,7 @@ export class PackRuntime {
     this.dataDir = defaultPackDataDir(config.dataDir);
     this.packsById = new Map(catalog.packs.map(pack => [pack.id, pack]));
     this.packsByLanguage = new Map();
+    this.languageAliases = new Map();
     const languages = [];
     for (const pack of catalog.packs) {
       for (const code of pack.languages) {
@@ -289,6 +290,17 @@ export class PackRuntime {
           this.packsByLanguage.set(key, pack);
           languages.push(code);
         }
+      }
+    }
+    // Releases through 1.4.x offered bare `en` through en-ru-uk. Keep that saved
+    // selection working while routing English to the dedicated upstream pack.
+    if (!this.packsByLanguage.has('en')) {
+      const english = catalog.packs.find(pack => pack.languages.some(code => code.toLowerCase() === 'en-us'));
+      const defaultVariant = english?.languages.find(code => code.toLowerCase() === 'en-us');
+      if (english && defaultVariant) {
+        this.packsByLanguage.set('en', english);
+        this.languageAliases.set('en', defaultVariant);
+        languages.push('en');
       }
     }
     this.defaultPackId = config.defaultPack || DEFAULT_PACK_ID;
@@ -441,15 +453,18 @@ export class PackRuntime {
       ? this.desiredPack()
       : this.packsByLanguage.get(String(input.language).toLowerCase());
     if (!pack) throw new Error(`TinyASR: язык ${String(input.language)} не поддерживается`);
-    if (input.language !== 'auto' && !pack.languages.some(code => code.toLowerCase() === String(input.language).toLowerCase())) {
-      throw new Error(`TinyASR: язык ${String(input.language)} не входит в пакет ${pack.id}`);
+    let language = 'auto';
+    if (input.language !== 'auto') {
+      const requested = String(input.language).toLowerCase();
+      language = pack.languages.find(code => code.toLowerCase() === requested)
+        ?? this.languageAliases.get(requested);
+      if (!language || !pack.languages.includes(language)) {
+        throw new Error(`TinyASR: язык ${String(input.language)} не входит в пакет ${pack.id}`);
+      }
     }
     if (!packInstalled(this.catalog, pack, this.dataDir)) {
       throw new Error(`TinyASR: языковой пакет «${pack.name}» не установлен. Выберите язык в карточке плагина и нажмите «Скачать и подготовить».`);
     }
-    const language = input.language === 'auto'
-      ? 'auto'
-      : pack.languages.find(code => code.toLowerCase() === String(input.language).toLowerCase());
     this.activePackId = pack.id;
     return await this.engine.transcribe({
       audio: input.audio,

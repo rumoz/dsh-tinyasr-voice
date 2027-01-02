@@ -35,7 +35,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.dsh/cache/tinyasr-voice/packs
-          key: tinyasr-pack-en-ru-uk-7a22af6e
+          key: tinyasr-packs-en-en-ru-uk-cff162d1
 
       - name: Install tooling
         run: npm ci --ignore-scripts

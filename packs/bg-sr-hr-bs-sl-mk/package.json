@@ -1,6 +1,6 @@
 {
   "name": "dsh-tinyasr-voice-bg-sr-hr-bs-sl-mk",
-  "version": "1.4.3",
+  "version": "1.5.0",
   "description": "TinyASR voice input for DeepSeek Harness — Bulgarian, Serbian, Croatian, Bosnian, Slovenian, Macedonian language pack (bg-sr-hr-bs-sl-mk.tzf.gz)",
   "license": "GPL-3.0-or-later",
   "author": "Viktor (rumoz)",

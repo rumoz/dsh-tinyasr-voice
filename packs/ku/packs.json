@@ -2,7 +2,7 @@
   "schema": 1,
   "source": {
     "repository": "https://huggingface.co/TelegramMessenger/TinyASR",
-    "revision": "688bb321efd4609a4ff1378647faba0a6ce4e48e",
+    "revision": "cff162d1ec1a8cd3bd18ad1ac893c5718f9a4f98",
     "path": "models"
   },
   "origins": [
@@ -11,11 +11,23 @@
   ],
   "packs": [
     {
+      "id": "en",
+      "file": "en.tzf.gz",
+      "name": "English",
+      "languages": [
+        "en-US",
+        "en-CA",
+        "en-GB",
+        "en-AU"
+      ],
+      "size": 35370459,
+      "sha256": "90099a89382206519d84202a902d818cac6779187932e2b1f4571c48ba314574"
+    },
+    {
       "id": "en-ru-uk",
       "file": "en-ru-uk.tzf.gz",
-      "name": "English, Russian, Ukrainian",
+      "name": "Russian, Ukrainian",
       "languages": [
-        "en",
         "ru",
         "uk"
       ],

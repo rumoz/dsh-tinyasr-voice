@@ -24,8 +24,8 @@ for (const code of languages) {
   const { title, description, detail } = locale.meta ?? {};
   if (typeof title !== 'string' || title.trim() === '') throw new Error(`locale/${code}.json: missing title`);
   if (typeof description !== 'string' || description.trim() === '') throw new Error(`locale/${code}.json: missing description`);
-  if (!description.includes('TinyASR') || !description.includes('8') || !description.includes('75') || !description.includes('37')) {
-    throw new Error(`locale/${code}.json: description must name TinyASR, its 37 packs / 75 languages and the 8 interface languages`);
+  if (!description.includes('TinyASR') || !description.includes('8') || !description.includes('75') || !description.includes('38')) {
+    throw new Error(`locale/${code}.json: description must name TinyASR, its 38 packs / 75 languages and the 8 interface languages`);
   }
   if (detail !== `docs/DETAIL${code === 'en' ? '' : `.${code}`}.md`) {
     throw new Error(`locale/${code}.json: unexpected meta.detail ${detail}`);
@@ -68,10 +68,10 @@ for (const marker of [
   '**Private by design.**',
   '## TinyASR upstream vs this plugin',
   '**75 languages and script variants**',
-  '37 current INT4 language packs',
+  '38 current INT4 language packs',
   '| Speech recognition languages |',
   '### Language-pack cache',
-  '37 language-pack editions',
+  '38 language-pack editions',
   '**One Discover edition per installation.**',
   '**First use of a new pack needs a download.**',
 ]) {
